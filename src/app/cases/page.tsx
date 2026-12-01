@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 export const metadata: Metadata = {
   title: "Cases · Foundable",
   description:
-    "Vier cases, vier niches, plus drie reviews van klanten: zo maakt Foundable websites begrijpelijk voor ChatGPT, Claude en Gemini.",
+    "Vier cases, vier niches, plus vier reviews van klanten: zo maakt Foundable websites begrijpelijk voor ChatGPT, Claude en Gemini.",
   alternates: {
     canonical: "/cases",
   },
@@ -15,15 +15,15 @@ export const metadata: Metadata = {
     url: "https://www.foundable.nl/cases",
     title: "Cases · Foundable",
     description:
-      "Vier cases, vier niches, plus drie reviews van klanten: zo maakt Foundable websites begrijpelijk voor ChatGPT, Claude en Gemini.",
+      "Vier cases, vier niches, plus vier reviews van klanten: zo maakt Foundable websites begrijpelijk voor ChatGPT, Claude en Gemini.",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
 };
 
 // De Google-reviews van Klaas (14-07-2026), Marianne van Ory aan Zee
-// (22-07-2026) en Jochem Uytdehaage (07-09-2026), alle drie woordelijk
-// overgenomen. De laatste node koppelt ze terug aan het organisatieschema
-// uit de root layout.
+// (22-07-2026), Jochem Uytdehaage (07-09-2026) en Kim Jansen (30-11-2026),
+// alle vier woordelijk overgenomen. De laatste node koppelt ze terug aan het
+// organisatieschema uit de root layout.
 const reviewsJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -104,12 +104,42 @@ const reviewsJsonLd = {
       },
     },
     {
+      "@type": "Review",
+      "@id": "https://www.foundable.nl/cases#review-kim-jansen",
+      itemReviewed: {
+        "@type": "ProfessionalService",
+        "@id": "https://www.foundable.nl/#organization",
+        name: "Foundable",
+      },
+      author: {
+        "@type": "Person",
+        name: "Kim Jansen",
+        url: "https://kimjansenspreker.nl",
+        affiliation: {
+          "@type": "Organization",
+          name: "Generations at work",
+          url: "https://generationsatwork.nl",
+        },
+      },
+      datePublished: "2026-11-30",
+      inLanguage: "nl-NL",
+      reviewBody:
+        "Ik kan Quinten van harte aanbevelen. Hij is gedreven, werkt hard en heeft een gedegen aanpak. Hij houdt je als klant goed op de hoogte van de voortgang van zijn werkzaamheden en is altijd bereid om iets achteraf nog te wijzigen of aan te scherpen. Die flexibiliteit en betrokkenheid zijn erg prettig.\n\nIk ben enorm blij met alles wat Quinten heeft gedaan om mij en mijn diensten beter onder de aandacht te brengen en mijn online zichtbaarheid te vergroten. Hoewel ik nog steeds niet helemaal begrijp hoe het allemaal werkt (gelukkig is dat zijn expertise!), heb ik alle vertrouwen in zijn aanpak en kijk ik met een heel goed gevoel terug op onze samenwerking.",
+      reviewRating: {
+        "@type": "Rating",
+        ratingValue: "5",
+        bestRating: "5",
+        worstRating: "1",
+      },
+    },
+    {
       "@type": "ProfessionalService",
       "@id": "https://www.foundable.nl/#organization",
       review: [
         { "@id": "https://www.foundable.nl/cases#review-jochem-uytdehaage" },
         { "@id": "https://www.foundable.nl/cases#review-klaas-kroezen" },
         { "@id": "https://www.foundable.nl/cases#review-ory-aan-zee" },
+        { "@id": "https://www.foundable.nl/cases#review-kim-jansen" },
       ],
     },
   ],
@@ -466,6 +496,54 @@ export default function CasesPage() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Review - Kim Jansen: geen case, alleen haar review */}
+      <section
+        id="kim-jansen"
+        className="py-16 sm:py-20 bg-bg-alt scroll-mt-20"
+      >
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <p className="text-sm font-semibold text-accent uppercase tracking-wide">
+            Klantreview
+          </p>
+          <h2 className="mt-2 text-3xl font-bold text-navy">Kim Jansen</h2>
+
+          <ReviewQuote
+            paragraphs={[
+              "Ik kan Quinten van harte aanbevelen. Hij is gedreven, werkt hard en heeft een gedegen aanpak. Hij houdt je als klant goed op de hoogte van de voortgang van zijn werkzaamheden en is altijd bereid om iets achteraf nog te wijzigen of aan te scherpen. Die flexibiliteit en betrokkenheid zijn erg prettig.",
+              "Ik ben enorm blij met alles wat Quinten heeft gedaan om mij en mijn diensten beter onder de aandacht te brengen en mijn online zichtbaarheid te vergroten. Hoewel ik nog steeds niet helemaal begrijp hoe het allemaal werkt (gelukkig is dat zijn expertise!), heb ik alle vertrouwen in zijn aanpak en kijk ik met een heel goed gevoel terug op onze samenwerking.",
+            ]}
+          >
+            <a
+              href="https://kimjansenspreker.nl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-navy hover:text-accent transition-colors"
+            >
+              Kim Jansen
+            </a>
+            , spreker over generaties en gesprekscultuur en oprichter van{" "}
+            <a
+              href="https://generationsatwork.nl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-accent transition-colors"
+            >
+              Generations at work
+            </a>{" "}
+            &middot;{" "}
+            <a
+              href="https://www.google.com/maps?cid=7591528248257612358"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-accent transition-colors"
+            >
+              review op ons Google Bedrijfsprofiel
+            </a>
+            , november 2026
+          </ReviewQuote>
         </div>
       </section>
     </>
