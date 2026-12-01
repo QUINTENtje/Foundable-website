@@ -524,7 +524,7 @@ export default function CasesPage() {
             >
               Kim Jansen
             </a>
-            , spreker over generaties en gesprekscultuur en oprichter van{" "}
+            , oprichter van{" "}
             <a
               href="https://generationsatwork.nl"
               target="_blank"
@@ -533,7 +533,7 @@ export default function CasesPage() {
             >
               Generations at work
             </a>{" "}
-            &middot;{" "}
+            en spreker over generaties en gesprekscultuur &middot;{" "}
             <a
               href="https://www.google.com/maps?cid=7591528248257612358"
               target="_blank"
