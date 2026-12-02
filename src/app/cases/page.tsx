@@ -376,8 +376,56 @@ export default function CasesPage() {
         </div>
       </section>
 
+      {/* Review - Kim Jansen: geen case, alleen haar review */}
+      <section
+        id="kim-jansen"
+        className="py-16 sm:py-20 bg-bg-alt scroll-mt-20"
+      >
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <p className="text-sm font-semibold text-accent uppercase tracking-wide">
+            Klantreview
+          </p>
+          <h2 className="mt-2 text-3xl font-bold text-navy">Kim Jansen</h2>
+
+          <ReviewQuote
+            paragraphs={[
+              "Ik kan Quinten van harte aanbevelen. Hij is gedreven, werkt hard en heeft een gedegen aanpak. Hij houdt je als klant goed op de hoogte van de voortgang van zijn werkzaamheden en is altijd bereid om iets achteraf nog te wijzigen of aan te scherpen. Die flexibiliteit en betrokkenheid zijn erg prettig.",
+              "Ik ben enorm blij met alles wat Quinten heeft gedaan om mij en mijn diensten beter onder de aandacht te brengen en mijn online zichtbaarheid te vergroten. Hoewel ik nog steeds niet helemaal begrijp hoe het allemaal werkt (gelukkig is dat zijn expertise!), heb ik alle vertrouwen in zijn aanpak en kijk ik met een heel goed gevoel terug op onze samenwerking.",
+            ]}
+          >
+            <a
+              href="https://kimjansenspreker.nl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-navy hover:text-accent transition-colors"
+            >
+              Kim Jansen
+            </a>
+            , oprichter van{" "}
+            <a
+              href="https://generationsatwork.nl"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-accent transition-colors"
+            >
+              Generations at work
+            </a>{" "}
+            en spreker over generaties en gesprekscultuur &middot;{" "}
+            <a
+              href="https://www.google.com/maps?cid=7591528248257612358"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:text-accent transition-colors"
+            >
+              review op ons Google Bedrijfsprofiel
+            </a>
+            , november 2026
+          </ReviewQuote>
+        </div>
+      </section>
+
       {/* Case 3 - Ory aan Zee */}
-      <section id="ory-aan-zee" className="py-16 sm:py-20 bg-bg-alt scroll-mt-20">
+      <section id="ory-aan-zee" className="py-16 sm:py-20 bg-bg scroll-mt-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold text-accent uppercase tracking-wide">
             Vakantieverhuur, Noord-Holland
@@ -453,7 +501,7 @@ export default function CasesPage() {
       </section>
 
       {/* Case 4 - Bootzeil.nl */}
-      <section id="bootzeil" className="py-16 sm:py-20 bg-bg scroll-mt-20">
+      <section id="bootzeil" className="py-16 sm:py-20 bg-bg-alt scroll-mt-20">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <p className="text-sm font-semibold text-accent uppercase tracking-wide">
             Maatwerk bootzeilen en dekzeilen, Haarlem
@@ -496,54 +544,6 @@ export default function CasesPage() {
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Review - Kim Jansen: geen case, alleen haar review */}
-      <section
-        id="kim-jansen"
-        className="py-16 sm:py-20 bg-bg-alt scroll-mt-20"
-      >
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <p className="text-sm font-semibold text-accent uppercase tracking-wide">
-            Klantreview
-          </p>
-          <h2 className="mt-2 text-3xl font-bold text-navy">Kim Jansen</h2>
-
-          <ReviewQuote
-            paragraphs={[
-              "Ik kan Quinten van harte aanbevelen. Hij is gedreven, werkt hard en heeft een gedegen aanpak. Hij houdt je als klant goed op de hoogte van de voortgang van zijn werkzaamheden en is altijd bereid om iets achteraf nog te wijzigen of aan te scherpen. Die flexibiliteit en betrokkenheid zijn erg prettig.",
-              "Ik ben enorm blij met alles wat Quinten heeft gedaan om mij en mijn diensten beter onder de aandacht te brengen en mijn online zichtbaarheid te vergroten. Hoewel ik nog steeds niet helemaal begrijp hoe het allemaal werkt (gelukkig is dat zijn expertise!), heb ik alle vertrouwen in zijn aanpak en kijk ik met een heel goed gevoel terug op onze samenwerking.",
-            ]}
-          >
-            <a
-              href="https://kimjansenspreker.nl"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-navy hover:text-accent transition-colors"
-            >
-              Kim Jansen
-            </a>
-            , oprichter van{" "}
-            <a
-              href="https://generationsatwork.nl"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-            >
-              Generations at work
-            </a>{" "}
-            en spreker over generaties en gesprekscultuur &middot;{" "}
-            <a
-              href="https://www.google.com/maps?cid=7591528248257612358"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-accent transition-colors"
-            >
-              review op ons Google Bedrijfsprofiel
-            </a>
-            , november 2026
-          </ReviewQuote>
         </div>
       </section>
     </>
