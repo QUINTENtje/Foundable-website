@@ -11,12 +11,12 @@ const artikel: KennisArtikel = {
   bijgewerkt: "2026-12-07",
   leestijdMin: 4,
   intro:
-    "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie verschillende rijtjes namen terug. Dat is geen storing. Elk model zoekt met zijn eigen zoekmachine, in zijn eigen index, op zijn eigen moment. Wie in het ene antwoord bovenaan staat, kan in het andere ontbreken.",
+    "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie verschillende rijtjes namen terug. Elk model zoekt namelijk met zijn eigen zoekmachine en op zijn eigen moment. Wie in het ene antwoord bovenaan staat, kan in het andere ontbreken.",
   content: (
     <>
       <H2>Wat je ziet als je het meet</H2>
       <P>
-        In een vak dat we neutraal doormaten stelden we dertig vragen, elk
+        In een vak dat we neutraal doormaten, stelden we dertig vragen, elk
         drie keer aan drie modellen. Dat zijn 270 antwoorden. Er was maar één
         naam waar alle drie het over eens waren.
       </P>
@@ -46,7 +46,7 @@ const artikel: KennisArtikel = {
       <P>
         Daarnaast speelt het geheugen uit de training mee. Elk model is
         getraind op andere teksten, tot een ander moment. Een naam die in dat
-        geheugen zit komt sneller boven, ook als het model verder niets
+        geheugen zit, komt sneller boven, ook als het model verder niets
         opzoekt.
       </P>
       <P>
@@ -62,7 +62,7 @@ const artikel: KennisArtikel = {
         je nog niet kent. Het kan best dat Gemini je diezelfde middag wel noemt.
       </P>
       <P>
-        Een naam die overal terugkomt is bovendien een heel ander signaal dan
+        Een naam die overal terugkomt, is bovendien een heel ander signaal dan
         een naam die in één model opduikt. Wie bij alle drie bovenaan
         staat, staat daar niet door toeval. Dat is de plek waar je heen wilt.
       </P>

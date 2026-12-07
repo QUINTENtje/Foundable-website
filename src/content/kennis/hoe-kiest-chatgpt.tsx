@@ -128,7 +128,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Waarom noemt ChatGPT mijn concurrent wel en mij niet?",
       antwoord:
-        "Meestal omdat de concurrent duidelijker beschreven staat: concretere website, meer reviews, meer externe vermeldingen of alle drie. Dat is te achterhalen door beide websites en vermeldingen naast elkaar te leggen en daarna te repareren.",
+        "Meestal omdat de concurrent duidelijker beschreven staat: concretere website, meer reviews, meer externe vermeldingen of alle drie. Dat is te achterhalen door beide websites en vermeldingen naast elkaar te leggen. Dan zie je ook wat je kunt verbeteren.",
     },
     {
       vraag: "Hoe controleer ik wat ChatGPT over mijn bedrijf zegt?",
