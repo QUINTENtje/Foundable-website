@@ -74,7 +74,7 @@ const artikel: KennisArtikel = {
         vertelt wie je bent, wat je doet en voor wie, met een codelaag die
         diezelfde feiten machineleesbaar herhaalt, telt bij alle drie mee.
         Dat is het deel dat je zelf in de hand hebt. Wat dat betekent voor
-        een klein bureau, lees je op{" "}
+        een klein bureau, lees je op de pagina{" "}
         <A href="/geo-voor-zzp-en-adviesbureaus">GEO voor zzp&rsquo;ers en adviesbureaus</A>.
         Hoe een AI die keuze
         verder maakt, staat in{" "}

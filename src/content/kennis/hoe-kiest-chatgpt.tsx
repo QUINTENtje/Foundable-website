@@ -8,6 +8,7 @@ const artikel: KennisArtikel = {
     "ChatGPT heeft geen lijst met beste bedrijven. Het stelt elk antwoord opnieuw samen uit trainingsdata en live zoekresultaten. Zo werkt die keuze.",
   categorie: "Hoe AI werkt",
   gepubliceerd: "2026-07-07",
+  bijgewerkt: "2026-12-07",
   leestijdMin: 6,
   intro:
     "ChatGPT heeft geen lijst met beste bedrijven klaarliggen. Het stelt bij elke vraag opnieuw een antwoord samen uit twee bronnen: wat het model geleerd heeft uit trainingsdata en wat het live op het web vindt. In beide gevallen wint het bedrijf dat het duidelijkst beschreven staat, op de eigen website en daarbuiten.",
@@ -88,7 +89,8 @@ const artikel: KennisArtikel = {
           bent, wat je doet, voor wie en waar. Concreet en bovenaan.
           Aangevuld met <A href="/kennis/wat-is-json-ld">JSON-LD</A> zodat
           machines het niet hoeven te raden. Hoe dat bij een advocatenkantoor
-          werkt, lees je op <A href="/geo-voor-advocaten">GEO voor advocaten</A>.
+          werkt, lees je op de pagina{" "}
+          <A href="/geo-voor-advocaten">GEO voor advocaten</A>.
         </LI>
         <LI>
           <strong className="text-navy">Consistentie.</strong> Dezelfde
@@ -101,8 +103,9 @@ const artikel: KennisArtikel = {
           Onderzoek naar AI-citaties laat zien dat merken ruim zes keer zo
           vaak via externe bronnen worden aangehaald als via hun eigen
           website. Reviews, branchesites en vermeldingen in artikelen wegen
-          dus zwaar. In onze scan bij makelaars noemden de modellen vaak een
-          cijfer uit reviews als reden. Zie{" "}
+          dus zwaar. In onze scan van november met vragen over makelaars
+          gaven de modellen vaak reviews als reden. Wat een makelaar daarmee
+          kan, staat op de pagina{" "}
           <A href="/geo-voor-makelaars">GEO voor makelaars</A>.
         </LI>
         <LI>

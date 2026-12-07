@@ -3,34 +3,37 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorArchitecten: DienstPagina = {
   slug: "geo-voor-architecten",
-  metaTitel: "Als architect genoemd worden door ChatGPT en AI · Foundable",
+  metaTitel: "GEO voor architecten: genoemd worden door ChatGPT · Foundable",
   description:
-    "Particulieren vragen ChatGPT welke architect bij hun plan past. AI kiest bureaus om wat er op hun site staat. Foundable zet jouw specialiteit op je site.",
+    "Particulieren vragen ChatGPT welke architect bij hun plan past. AI leest daarvoor ook sites van bureaus. Foundable zorgt dat je site je specialiteit noemt.",
   naam: "GEO voor architecten",
   h1: "Als architect genoemd worden door ChatGPT",
   intro:
-    "Wie wil verbouwen of bouwen, vraagt ook ChatGPT welke architect goed is in zijn plan. AI noemt dan losse bureaus en vertelt erbij waarom. Die reden haalt het vaak van de site van het bureau zelf. Foundable zorgt dat jouw site zegt waar je goed in bent en waar je werkt. Een meting kost €295 en de audit €999.",
+    "Een stel dat een oude boerderij wil verbouwen, vraagt ChatGPT welke architect daar goed in is. AI noemt dan een paar bureaus bij naam en vertelt erbij waarom. Die reden haalt AI vaak van de site van het bureau. Foundable beschrijft voor je site wat je specialiteit is en in welke regio je werkt. Een meting kost €295 en de audit €999.",
   content: (
     <>
-      <H2>De modellen noemen losse bureaus</H2>
+      <H2>Tien vragen van particulieren</H2>
       <P>
-        In onze scan van november stelden we ChatGPT, Claude en Gemini tien
-        vragen van particulieren. Bijvoorbeeld welk bureau in Utrecht duurzame
-        woningen ontwerpt of wie een boerderij tot woning kan verbouwen. In 24
-        van de 30 antwoorden noemden de modellen losse bureaus bij naam. Bij
-        elke vraag met een plaats erin deden ze dat. Bij brede vragen zonder
-        plaats verwezen ze soms naar het Architectenregister of de BNA.
+        Voor onze scan van november schreven we tien vragen zoals een
+        particulier ze stelt. Een van die vragen was welk bureau in Utrecht
+        duurzame woningen ontwerpt. ChatGPT, Claude en Gemini noemden in 24
+        van de 30 antwoorden bureaus bij naam. Bij elke vraag met een plaats
+        erin deden ze dat. Bij brede vragen zonder plaats verwezen ze soms
+        naar het Architectenregister of de BNA.
       </P>
 
-      <H2>De reden staat op de site van het bureau</H2>
+      <H2>AI leest vooral de sites van de bureaus</H2>
       <P>
-        In 21 van de 25 antwoorden met bronnen stond de site van een bureau
-        zelf tussen de bronnen. Architectenweb en de BNA kwamen ook vaak
-        voorbij. In de ChatGPT-app kregen we op drie van die vragen telkens
-        vijf bureaus, met een kaartje en sterren erbij. Bij elk bureau noemde
-        het antwoord een specialiteit, zoals duurzaam bouwen of moderne
-        villa&rsquo;s. Vaak stond er een link bij naar de site van het bureau
-        zelf.
+        In onze scan van november hadden 25 van de 30 antwoorden bronnen. In
+        21 daarvan stond de site van een bureau zelf ertussen. Architectenweb
+        en de BNA kwamen ook voor, maar minder vaak.
+      </P>
+      <P>
+        In december stelden we drie van die vragen opnieuw, nu in de app van
+        ChatGPT. We kregen telkens vijf bureaus, met een kaartje en sterren
+        erbij. Bij elk bureau stond een specialiteit, zoals duurzaam bouwen of
+        moderne villa&rsquo;s. Bij twee of drie bureaus per antwoord stond een
+        link naar hun site of een project.
       </P>
       <P>
         Projectfoto&rsquo;s laten zien wat je kunt, maar AI leest ze
@@ -42,8 +45,8 @@ const geoVoorArchitecten: DienstPagina = {
       <H2>Wat we voor architecten doen</H2>
       <UL>
         <LI>
-          Je specialiteit in gewone woorden op je site, met de plaatsen en de
-          regio waar je werkt. We schrijven in jouw toon en jij keurt de
+          Een tekst voor je site die je specialiteit noemt, met de plaatsen en
+          de regio waar je werkt. We schrijven in jouw toon en jij keurt de
           teksten eerst goed.
         </LI>
         <LI>
@@ -51,17 +54,15 @@ const geoVoorArchitecten: DienstPagina = {
           je ontwierp. We beginnen bij de projecten die het best bij je
           specialiteit passen.
         </LI>
-        <LI>
-          Code die AI vertelt wie je bureau is, wat je ontwerpt en waar je
-          werkt (JSON-LD).
-        </LI>
+        <LI>Code die AI vertelt wie je bent en wat je ontwerpt (JSON-LD).</LI>
         <LI>Een FAQ met de vragen die particulieren je stellen.</LI>
         <LI>Tips voor je profielen op Architectenweb en bij de BNA.</LI>
         <LI>Een meting vooraf en een nameting na 90 dagen.</LI>
       </UL>
       <P>
-        Quinten Orij doet het werk zelf. Op de pagina <A href="/cases">Cases</A>{" "}
-        lees je hoe het ging bij klanten in andere vakken.
+        <A href="/over">Quinten Orij</A> doet het werk zelf. Op de pagina{" "}
+        <A href="/cases">Cases</A> lees je hoe het ging bij klanten in andere
+        vakken.
       </P>
     </>
   ),
@@ -69,12 +70,12 @@ const geoVoorArchitecten: DienstPagina = {
     {
       vraag: "Hoe word ik als architect genoemd door ChatGPT?",
       antwoord:
-        "Zet op je site in gewone woorden waar je goed in bent en in welke regio je werkt. Zet ook tekst bij je projecten. AI leest die tekst en noemt de reden vaak in zijn antwoord. Beloven kan niemand iets, want AI stelt elk antwoord opnieuw samen.",
+        "Zet op je site waar je goed in bent en in welke regio je werkt. Schrijf ook bij je projecten wat de opdrachtgever wilde. AI leest die tekst en haalt er vaak de reden uit om een bureau te noemen. Elk model kiest anders, dus niemand weet vooraf welke bureaus erin staan.",
     },
     {
       vraag: "Telt mijn profiel op Architectenweb mee?",
       antwoord:
-        "Ja. In onze scan stond Architectenweb in 9 van de 30 antwoorden tussen de bronnen. Je krijgt per profiel tips. De sites van de bureaus zelf stonden nog vaker tussen de bronnen. Je eigen site heb je zelf in de hand.",
+        "Ja. In onze scan van november stond Architectenweb in 9 van de 30 antwoorden tussen de bronnen. De sites van de bureaus kwamen nog vaker voor. Je hebt je eigen site zelf in de hand, dus daar beginnen we. Voor je profiel op Architectenweb krijg je tips.",
     },
     {
       vraag: "Wat kost dit voor een architect?",

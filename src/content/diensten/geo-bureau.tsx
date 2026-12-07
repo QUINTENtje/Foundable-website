@@ -58,11 +58,10 @@ const geoBureau: DienstPagina = {
       <H2>Voor wie we werken</H2>
       <P>
         We werken vooral voor gevestigde experts die met hun eigen naam
-        werken: trainers, sprekers, auteurs en coaches. Ook gespecialiseerde
-        advocaten, kleine adviesbureaus, architecten en makelaars kunnen bij
-        ons terecht. Hun klanten
-        komen via hun eigen site binnen, dus dan maakt het uit of AI die site
-        begrijpt.
+        werken: trainers, sprekers, auteurs en coaches. Ook zzp&rsquo;ers,
+        kleine adviesbureaus, gespecialiseerde advocaten, architecten en
+        makelaars kunnen bij ons terecht. AI leest ook hun eigen site, dus dan
+        maakt het uit of AI die site begrijpt.
       </P>
       <UL>
         <LI>
