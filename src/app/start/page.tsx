@@ -4,7 +4,7 @@ import StartContent from "@/components/StartContent";
 export const metadata: Metadata = {
   title: "Start je GEO-audit · Foundable",
   description:
-    "Vraag de GEO-audit aan met een kort formulier. Je krijgt persoonlijk antwoord met wat ons opvalt aan je site en de betaallink om te starten. €999 excl. BTW, vaste prijs.",
+    "Vraag de GEO-audit aan met een kort formulier. Je hoort persoonlijk wat ons opvalt aan je site en krijgt de betaallink. De audit kost €999 excl. BTW.",
   alternates: {
     canonical: "/start",
   },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: "https://www.foundable.nl/start",
     title: "Start je GEO-audit · Foundable",
     description:
-      "Vraag de GEO-audit aan met een kort formulier. Je krijgt persoonlijk antwoord met wat ons opvalt aan je site en de betaallink om te starten. €999 excl. BTW, vaste prijs.",
+      "Vraag de GEO-audit aan met een kort formulier. Je hoort persoonlijk wat ons opvalt aan je site en krijgt de betaallink. De audit kost €999 excl. BTW.",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
 };

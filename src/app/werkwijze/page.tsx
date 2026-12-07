@@ -6,7 +6,7 @@ import Reveal from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Zo werkt het · Foundable",
   description:
-    "Kies de meting of de audit, met inbouw of nazorg als je dat wilt. Vul een kort formulier in en je hoort binnen twee werkdagen persoonlijk van ons. In vijf stappen klaar.",
+    "Kies de meting of de audit, met inbouw of nazorg als je dat wilt. Vul een kort formulier in en binnen twee werkdagen hoor je persoonlijk van ons.",
   alternates: {
     canonical: "/werkwijze",
   },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://www.foundable.nl/werkwijze",
     title: "Zo werkt het · Foundable",
     description:
-      "Kies de meting of de audit, met inbouw of nazorg als je dat wilt. Vul een kort formulier in en je hoort binnen twee werkdagen persoonlijk van ons. In vijf stappen klaar.",
+      "Kies de meting of de audit, met inbouw of nazorg als je dat wilt. Vul een kort formulier in en binnen twee werkdagen hoor je persoonlijk van ons.",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
 };
@@ -57,7 +57,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 5,
       name: "Revisie en vervolg",
-      text: "Je hebt 14 dagen om feedback te geven, wij verwerken dat in twee revisierondes. Op dag 90 meten we opnieuw. Koos je de audit met nazorg? Dan komen we ook na 3 en na 6 maanden terug om opnieuw te meten en bij te sturen.",
+      text: "Je hebt 14 dagen om feedback te geven, wij verwerken dat in twee revisierondes. Op dag 90 meten we opnieuw. Koos je de audit met nazorg? Dan lopen we bij die meting ook je site na en sturen we bij. Na 6 maanden meten we nog een keer en sturen we weer bij.",
     },
   ],
 };
@@ -130,8 +130,8 @@ const steps = [
       <>
         Je hebt 14 dagen om feedback te geven, wij verwerken dat in twee
         revisierondes. Op dag 90 meten we opnieuw. Koos je de audit met nazorg?
-        Dan komen we ook na 3 en na 6 maanden terug om opnieuw te meten en
-        bij te sturen.
+        Dan lopen we bij die meting ook je site na en sturen we bij. Na 6
+        maanden meten we nog een keer en sturen we weer bij.
       </>
     ),
   },

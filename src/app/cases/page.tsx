@@ -242,8 +242,8 @@ export default function CasesPage() {
                 dat De Uytdhaaging en Jochem Uytdehaage dezelfde zijn. De
                 code noemde alleen het bedrijf, bijna elke pagina droeg
                 dezelfde titel en zijn vitaliteitspagina was via het menu
-                niet te bereiken. Dat hebben we niet alleen opgeschreven,
-                maar ook zelf ingebouwd: de code die AI vertelt wie hij is
+                niet te bereiken. Dat hebben we opgeschreven en daarna ook
+                zelf ingebouwd: de code die AI vertelt wie hij is
                 en welk boek hij schreef, per pagina een eigen titel en
                 omschrijving, een pagina met de vragen die bedrijven hem
                 stellen, een gevulde over-ons-pagina en werkende
@@ -254,7 +254,7 @@ export default function CasesPage() {
             <div>
               <h3 className="text-lg font-bold text-navy">Resultaat</h3>
               <p className="mt-2 text-text-light leading-relaxed">
-                Alles staat live op zijn eigen site, in het systeem waar hij
+                Alles staat live op zijn eigen site, in de software waar hij
                 al mee werkte. AI kan nu lezen wie er achter De Uytdhaaging
                 zit, welk boek hij schreef en waar hij over spreekt. Buiten
                 zijn site pakt hij zelf een kort lijstje op, van zijn
@@ -309,19 +309,18 @@ export default function CasesPage() {
               <h3 className="text-lg font-bold text-navy">Uitdaging</h3>
               <p className="mt-2 text-text-light leading-relaxed">
                 Klaas Kroezen is salestrainer en spreker, met meer dan 25 jaar
-                ervaring en een eigen boek. Via AI krijgt hij steeds meer
-                opdrachten binnen. Juist daarom wilde hij precies weten hoe AI
-                hem nu leest en of je daar zelf iets aan kunt doen. Zijn site
-                was al met veel zorg gebouwd. De vraag was dus niet of het
-                goed zat, maar wat er nog ontbrak.
+                ervaring en een eigen boek. Via AI krijgt hij meer opdrachten
+                binnen dan vroeger. Juist daarom wilde hij weten hoe AI hem nu
+                leest en of je daar zelf iets aan kunt doen. Zijn site was al
+                met veel zorg gebouwd. De vraag was dus wat er nog beter kon.
               </p>
             </div>
 
             <div>
               <h3 className="text-lg font-bold text-navy">Aanpak</h3>
               <p className="mt-2 text-text-light leading-relaxed">
-                We liepen de site helemaal na en het eerlijke antwoord was dat
-                de basis er gewoon stond. Dat hebben we ook zo gezegd. Alleen
+                We liepen de site helemaal na en de basis stond er gewoon. Dat
+                hebben we ook zo gezegd. Alleen
                 zegt dat nog niet of alles eruit is gehaald. Op de site zelf
                 vonden we nog een paar
                 punten, zoals twee pagina&rsquo;s met een zichtbare FAQ maar

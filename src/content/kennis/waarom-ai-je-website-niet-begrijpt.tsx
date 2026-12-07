@@ -8,6 +8,7 @@ const artikel: KennisArtikel = {
     "Een website kan er voor mensen prima uitzien en voor AI onleesbaar zijn. De vijf patronen die het vaakst misgaan en twee tests die je vandaag kunt doen.",
   categorie: "Praktijk",
   gepubliceerd: "2026-07-07",
+  bijgewerkt: "2026-12-07",
   leestijdMin: 6,
   intro:
     "Een website kan er voor mensen prima uitzien en voor AI onleesbaar zijn. AI ziet je design niet, je foto's nauwelijks en je bedoelingen al helemaal niet. Het leest tekst en code. Gaat het daar mis, dan slaat AI je over. Hoe mooi je site ook is.",

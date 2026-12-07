@@ -3,6 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const aiVermeldingenMeten: DienstPagina = {
   slug: "ai-vermeldingen-meten",
+  bijgewerkt: "2026-12-07",
   metaTitel: "AI-zichtbaarheid meten: hoe vaak noemt AI je bedrijf? · Foundable",
   description:
     "Laat meten hoe vaak ChatGPT, Claude en Gemini je bedrijf noemen. We tellen het in 225 echte antwoorden, met de top 10 namen in je vak. De meting kost €295.",
@@ -60,7 +61,7 @@ const aiVermeldingenMeten: DienstPagina = {
       <P>
         De meting is eenmalig, zonder abonnement. We bieden geen maandelijkse
         meting aan. In de audit zitten een meting vooraf en een nameting op
-        dag 90. Bij de audit met nazorg meten we ook na 3 en 6 maanden.
+        dag 90. Bij de audit met nazorg meten we na 6 maanden nog een keer.
       </P>
     </>
   ),

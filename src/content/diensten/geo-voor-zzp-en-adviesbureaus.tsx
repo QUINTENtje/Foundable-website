@@ -3,6 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorZzpEnAdviesbureaus: DienstPagina = {
   slug: "geo-voor-zzp-en-adviesbureaus",
+  bijgewerkt: "2026-12-07",
   metaTitel: "Als zzp’er of adviesbureau genoemd worden door AI · Foundable",
   description:
     "Een klant vraagt ChatGPT welk adviesbureau hem kan helpen. Foundable zorgt dat AI op jouw site leest wat je oplost en voor wie, ook als je bureau klein is.",

@@ -32,11 +32,10 @@ export const metadata: Metadata = {
     url: "https://www.foundable.nl",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
+  /* Geen vaste titel en omschrijving voor X. Dan neemt elke pagina die over
+     uit haar eigen openGraph. */
   twitter: {
     card: "summary_large_image",
-    title: "Foundable · GEO-audit: word gevonden in het AI-tijdperk",
-    description:
-      "Foundable zorgt dat ChatGPT, Claude en Gemini je bedrijf vinden en begrijpen. Eerst meten wat AI over je kan lezen, dan alles klaar om te plaatsen.",
     images: ["/og.png"],
   },
 };

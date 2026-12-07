@@ -8,6 +8,7 @@ const artikel: KennisArtikel = {
     "Ik vroeg ChatGPT, Claude en Gemini naar 81 Nederlandse experts. Omschreven kende AI er 9 van de 10. Vroeg een klant om hulp, dan noemde het 1 op de 4.",
   categorie: "Praktijk",
   gepubliceerd: "2026-10-11",
+  bijgewerkt: "2026-12-07",
   leestijdMin: 5,
   intro:
     "Omdat AI vooral de experts aanraadt die het tegenkomt op het moment dat een klant zoekt. Tussen 8 september en 8 oktober 2026 stelde ik ChatGPT, Claude en Gemini 1.089 vragen over 81 Nederlandse experts. Als ik iemand omschreef, wist AI in ruim 9 van de 10 antwoorden wie ik bedoelde. Vroeg ik wie ik moest inhuren voor hun vak, dan stond diezelfde expert in ongeveer een kwart van de antwoorden. Het grootste verschil zat in één ding: of AI tijdens het zoeken de eigen site van de expert tegenkwam.",
@@ -110,8 +111,8 @@ const artikel: KennisArtikel = {
         Op je naam vindt AI je meestal al. De winst zit in de vraag van je
         klant. Dat begint bij gewone woorden: zet op je site in de taal van je
         klant welke vraag jij oplost en voor wie. Een klant zoekt op
-        &lsquo;training feedback geven voor managers&rsquo;. De titel van je
-        boek kent hij dan nog niet. Hoe je de onderwerpen uit je boek aan die
+        &lsquo;training feedback geven voor managers&rsquo;. Hij kent de titel
+        van je boek dan nog niet. Hoe je de onderwerpen uit je boek aan die
         vraag koppelt, lees je op de pagina{" "}
         <A href="/geo-voor-auteurs">GEO voor auteurs en experts</A>.
       </P>

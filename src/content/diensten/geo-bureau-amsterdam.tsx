@@ -3,6 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoBureauAmsterdam: DienstPagina = {
   slug: "geo-bureau-amsterdam",
+  bijgewerkt: "2026-12-07",
   metaTitel: "GEO-bureau Amsterdam: zichtbaar in ChatGPT · Foundable",
   description:
     "Foundable is een GEO-bureau aan het Andreasplein in Amsterdam. We zorgen dat ChatGPT, Claude en Gemini je kunnen noemen, ook bij vragen met een plaatsnaam.",

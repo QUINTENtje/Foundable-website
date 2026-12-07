@@ -8,6 +8,7 @@ const artikel: KennisArtikel = {
     "Claude zei in mijn meting ten onrechte dat trendwatcher Adjiedj Bakas overleden was. Zijn site was snel op orde. Wat veranderde er daarna wel en wat niet?",
   categorie: "Praktijk",
   gepubliceerd: "2026-10-22",
+  bijgewerkt: "2026-12-07",
   leestijdMin: 5,
   intro:
     "Omdat ChatGPT, Claude en Gemini niet altijd gaan zoeken als iemand naar jou vraagt. Dan antwoorden ze uit wat ze bij hun training hebben opgepikt. Weet een model weinig over je, dan vult het de gaten soms zelf in. In september 2026 zei Claude in mijn meting dat trendwatcher Adjiedj Bakas in 2019 was overleden. Dat klopt niet: hij leeft gewoon. Na mijn mail was zijn site snel op orde. Drie weken later zei Claude in mijn meting nog steeds dat hij overleden was. Een nieuwere versie van Claude zei dat in oktober niet meer. Die maakte hem wel zes jaar ouder.",

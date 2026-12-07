@@ -3,9 +3,10 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorSprekers: DienstPagina = {
   slug: "geo-voor-sprekers",
+  bijgewerkt: "2026-12-07",
   metaTitel: "Als spreker vaker aanbevolen door ChatGPT en AI · Foundable",
   description:
-    "Organisatoren vragen ChatGPT welke spreker ze moeten boeken. Foundable maakt op je site duidelijk waar je over spreekt, zodat AI je bij jouw onderwerp kan noemen.",
+    "Organisatoren vragen ChatGPT welke spreker ze boeken. Foundable schrijft voor je site waar je over spreekt, zodat AI je bij jouw onderwerp kan noemen.",
   naam: "GEO voor sprekers",
   h1: "Als spreker vaker aanbevolen worden door AI",
   intro:

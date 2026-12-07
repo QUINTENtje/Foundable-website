@@ -3,6 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorAuteurs: DienstPagina = {
   slug: "geo-voor-auteurs",
+  bijgewerkt: "2026-12-07",
   metaTitel: "Als auteur en expert genoemd worden door AI · Foundable",
   description:
     "Een klant die je boek nog niet kent, vraagt AI naar zijn probleem. Foundable schrijft je onderwerpen in zijn woorden voor je site, zodat AI je kan noemen.",

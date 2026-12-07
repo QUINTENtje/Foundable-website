@@ -24,8 +24,13 @@ export async function generateMetadata({
   const artikel = getArtikel(slug);
   if (!artikel) return {};
 
+  /* Boven de 70 tekens kort een zoekmachine de titel in. Dan laten we de
+     merknaam weg. */
+  const titel = `${artikel.titel} · Foundable`;
+  const metaTitel = titel.length > 70 ? artikel.titel : titel;
+
   return {
-    title: `${artikel.titel} · Foundable`,
+    title: metaTitel,
     description: artikel.description,
     alternates: {
       canonical: `/kennis/${artikel.slug}`,
@@ -35,7 +40,7 @@ export async function generateMetadata({
       locale: "nl_NL",
       siteName: "Foundable",
       url: `https://www.foundable.nl/kennis/${artikel.slug}`,
-      title: `${artikel.titel} · Foundable`,
+      title: metaTitel,
       description: artikel.description,
       publishedTime: artikel.gepubliceerd,
       authors: ["Quinten Orij"],

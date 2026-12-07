@@ -76,8 +76,9 @@ const artikel: KennisArtikel = {
         </LI>
         <LI>
           <strong className="text-navy">Claude en Copilot</strong> werken
-          vergelijkbaar: eigen zoekindex of Bing, plus modelkennis. De rode
-          draad is overal hetzelfde: begrijpelijkheid wint.
+          vergelijkbaar. Ze zoeken in een eigen zoekindex of in Bing en vullen
+          dat aan met wat het model al weet. Voor allemaal geldt hetzelfde. De
+          site die AI goed begrijpt, maakt de meeste kans.
         </LI>
       </UL>
 
@@ -85,10 +86,11 @@ const artikel: KennisArtikel = {
       <P>Vier knoppen, in volgorde van impact:</P>
       <UL>
         <LI>
-          <strong className="text-navy">Je eigen website.</strong> Wie je
-          bent, wat je doet, voor wie en waar. Concreet en bovenaan.
-          Aangevuld met <A href="/kennis/wat-is-json-ld">JSON-LD</A> zodat
-          machines het niet hoeven te raden. Hoe dat bij een advocatenkantoor
+          <strong className="text-navy">Je eigen website.</strong> Zet
+          bovenaan in gewone woorden wat je doet en voor wie. Werk je in een
+          bepaalde regio, noem die dan ook. Met{" "}
+          <A href="/kennis/wat-is-json-ld">JSON-LD</A> erbij hoeft AI dat niet
+          te raden. Hoe dat bij een advocatenkantoor
           werkt, lees je op de pagina{" "}
           <A href="/geo-voor-advocaten">GEO voor advocaten</A>.
         </LI>

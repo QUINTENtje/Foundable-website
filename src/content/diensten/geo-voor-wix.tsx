@@ -3,9 +3,10 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorWix: DienstPagina = {
   slug: "geo-voor-wix",
+  bijgewerkt: "2026-12-07",
   metaTitel: "Wix-site vindbaar maken voor ChatGPT en AI · Foundable",
   description:
-    "Staat je site op Wix? Foundable maakt hem geschikt voor ChatGPT, Claude en Gemini. Bij de audit met inbouw zetten we alles zelf in Wix, dus programmeren hoeft niet.",
+    "Staat je site op Wix? Foundable maakt hem geschikt voor ChatGPT, Claude en Gemini. Bij de audit met inbouw zetten we alles zelf in Wix.",
   naam: "GEO voor Wix",
   h1: "Je Wix-site vindbaar maken voor AI",
   intro:

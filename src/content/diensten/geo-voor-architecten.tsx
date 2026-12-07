@@ -3,6 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorArchitecten: DienstPagina = {
   slug: "geo-voor-architecten",
+  bijgewerkt: "2026-12-07",
   metaTitel: "GEO voor architecten: genoemd worden door ChatGPT · Foundable",
   description:
     "Particulieren vragen ChatGPT welke architect bij hun plan past. AI leest daarvoor ook sites van bureaus. Foundable zorgt dat je site je specialiteit noemt.",

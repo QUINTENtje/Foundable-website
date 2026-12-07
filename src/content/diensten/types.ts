@@ -11,6 +11,9 @@ export interface DienstPagina {
   metaTitel: string;
   /** Meta description: wat de pagina beantwoordt, in één of twee zinnen. */
   description: string;
+  /** Datum van de laatste inhoudelijke wijziging (bv. "2026-12-07"), voor de
+      sitemap. Alleen bijwerken als de pagina zelf verandert. */
+  bijgewerkt: string;
   /** Kruimelpad en naam in de structured data. */
   naam: string;
   h1: string;

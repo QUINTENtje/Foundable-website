@@ -5,9 +5,10 @@ const artikel: KennisArtikel = {
   slug: "waarom-elke-ai-andere-namen-noemt",
   titel: "Waarom elke AI andere bedrijven noemt",
   description:
-    "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie verschillende rijtjes namen. Waarom dat zo is en wat het betekent voor je eigen zichtbaarheid.",
+    "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie rijtjes namen. Hier lees je waarom dat zo is en wat het voor jou betekent.",
   categorie: "Hoe AI werkt",
   gepubliceerd: "2026-08-17",
+  bijgewerkt: "2026-12-07",
   leestijdMin: 4,
   intro:
     "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie verschillende rijtjes namen terug. Dat is geen storing. Elk systeem zoekt met zijn eigen zoekmachine, in zijn eigen index, op zijn eigen moment. Wie in het ene antwoord bovenaan staat, kan in het andere ontbreken.",
@@ -69,11 +70,11 @@ const artikel: KennisArtikel = {
 
       <H2>Wat je eraan kunt doen</H2>
       <P>
-        Op één punt werken de systemen precies hetzelfde: ze moeten je kunnen
-        lezen voordat ze je kunnen noemen. Een pagina die in gewone taal
-        vertelt wie je bent, wat je doet en voor wie, met een codelaag die
-        diezelfde feiten machineleesbaar herhaalt, telt bij alle drie mee.
-        Dat is het deel dat je zelf in de hand hebt. Wat dat betekent voor
+        Op één punt werken ChatGPT, Claude en Gemini hetzelfde. Ze moeten je
+        kunnen lezen voordat ze je kunnen noemen. Een pagina die in gewone
+        taal vertelt wat je doet en voor wie, helpt dus bij alle drie. Staan
+        diezelfde feiten ook in de code van je pagina, dan hoeft AI nog
+        minder te raden. Dat is het deel dat je zelf in de hand hebt. Wat dat betekent voor
         een klein bureau, lees je op de pagina{" "}
         <A href="/geo-voor-zzp-en-adviesbureaus">GEO voor zzp&rsquo;ers en adviesbureaus</A>.
         Hoe een AI die keuze

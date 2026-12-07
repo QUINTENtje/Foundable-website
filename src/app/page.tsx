@@ -295,11 +295,11 @@ function Pricing() {
       meta: ["Betaling: 50% bij start, 50% bij oplevering"],
       items: [
         "Alles uit de audit",
-        "Na 3 maanden: opnieuw meten en je site nalopen",
-        "Na 6 maanden nog een ronde",
+        "Bij de nameting ook je site nalopen",
+        "Na 6 maanden nog een ronde, met een nieuwe meting",
         "Verbeterpunten per ronde meteen uitgewerkt",
       ],
-      note: "In de eerste maanden wordt duidelijk waar AI je oppakt en waar nog niet. Precies daar sturen we bij.",
+      note: "In de eerste maanden wordt duidelijk waar AI je oppakt en waar nog niet. Daar sturen we bij.",
       cta: { label: "Vraag de audit met nazorg aan", href: "/start?keuze=nazorg" },
       featured: false,
     },
@@ -507,7 +507,7 @@ const faqJsonLd = {
       name: "Wat is het verschil tussen de audit en de audit met nazorg?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Bij de audit meten we vooraf en op dag 90 opnieuw. Bij de audit met nazorg komen we daarna nog twee keer terug: na 3 en na 6 maanden meten we opnieuw, lopen we je site na en werken we de verbeterpunten meteen voor je uit. In die eerste maanden wordt duidelijk waar AI je oppakt en waar nog niet. Precies daar sturen we bij.",
+        text: "Bij de audit meten we vooraf en op dag 90 opnieuw. Bij de audit met nazorg lopen we bij die nameting ook je site na en werken we de verbeterpunten meteen voor je uit. Na 6 maanden doen we dat nog een keer, met een nieuwe meting. In die eerste maanden wordt duidelijk waar AI je oppakt en waar nog niet. Daar sturen we bij.",
       },
     },
     {
@@ -547,7 +547,7 @@ const faqJsonLd = {
       name: "Voor wie is dit geschikt?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Daarnaast met gespecialiseerde advocaten en boutique consultants. De rode draad: je hebt een bewezen naam, je opdrachten zijn wat waard en je verkoopt jezelf via je eigen website. Juist dan telt het of AI je begrijpt, want bij dat soort keuzes vraagt de klant steeds vaker eerst een AI om advies.",
+        text: "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Ook zzp'ers, kleine adviesbureaus, gespecialiseerde advocaten, architecten en makelaars kunnen bij ons terecht. Je hebt een naam in je vak en je opdrachten zijn wat waard. Klanten vinden je via je eigen site. Juist dan telt het of AI je begrijpt, want voor zo'n keuze vragen klanten ook AI om advies.",
       },
     },
     {

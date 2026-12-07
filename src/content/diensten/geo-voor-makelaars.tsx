@@ -3,6 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorMakelaars: DienstPagina = {
   slug: "geo-voor-makelaars",
+  bijgewerkt: "2026-12-07",
   metaTitel: "GEO voor makelaars: aanbevolen worden door ChatGPT · Foundable",
   description:
     "Kopers en verkopers vragen ChatGPT welke makelaar goed is. AI kijkt naar je reviews en naar je site. Foundable schrijft voor je site wat je doet en waar.",

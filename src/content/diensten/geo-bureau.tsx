@@ -3,6 +3,7 @@ import { H2, P, UL, LI, Kader, A } from "@/content/kennis/elements";
 
 const geoBureau: DienstPagina = {
   slug: "geo-bureau",
+  bijgewerkt: "2026-12-07",
   metaTitel: "GEO-bureau Nederland: vindbaar in ChatGPT en AI · Foundable",
   description:
     "Foundable is een Amsterdams GEO-bureau dat alleen GEO doet. We maken je bedrijf duidelijk voor ChatGPT, Claude en Gemini. Vaste prijzen vanaf €295.",

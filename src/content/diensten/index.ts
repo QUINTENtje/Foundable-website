@@ -29,9 +29,6 @@ export const dienstPaginas: DienstPagina[] = [
   geoVoorWix,
 ];
 
-/* Laatste inhoudelijke wijziging van de dienstpagina's, voor de sitemap. */
-export const dienstPaginasBijgewerkt = new Date("2026-12-07T11:00:00");
-
 export function getDienst(slug: string): DienstPagina {
   const pagina = dienstPaginas.find((p) => p.slug === slug);
   if (!pagina) throw new Error(`Onbekende dienstpagina: ${slug}`);
