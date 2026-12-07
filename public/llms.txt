@@ -13,6 +13,11 @@
 - [AI-vermeldingen meten](https://www.foundable.nl/ai-vermeldingen-meten): de meting van €295, over 225 echte antwoorden van ChatGPT, Claude en Gemini.
 - [GEO voor sprekers](https://www.foundable.nl/geo-voor-sprekers): als spreker vaker aanbevolen worden door AI.
 - [GEO voor coaches en trainers](https://www.foundable.nl/geo-voor-coaches-en-trainers): als coach of trainer gevonden worden in AI.
+- [GEO voor auteurs en experts](https://www.foundable.nl/geo-voor-auteurs): als auteur door AI genoemd worden als expert, met de onderwerpen uit je boek in de woorden van je klant.
+- [GEO voor zzp'ers en adviesbureaus](https://www.foundable.nl/geo-voor-zzp-en-adviesbureaus): als zzp'er of klein adviesbureau genoemd worden door AI.
+- [GEO voor advocaten](https://www.foundable.nl/geo-voor-advocaten): als advocatenkantoor genoemd worden door ChatGPT, met een duidelijke pagina per rechtsgebied.
+- [GEO voor architecten](https://www.foundable.nl/geo-voor-architecten): als architect genoemd worden door ChatGPT, met je specialiteit en tekst bij je projecten.
+- [GEO voor makelaars](https://www.foundable.nl/geo-voor-makelaars): als makelaar aanbevolen worden door ChatGPT, met je reviews en wat je doet en waar.
 - [GEO voor Wix](https://www.foundable.nl/geo-voor-wix): een Wix-site vindbaar maken voor AI, met inbouw door Foundable.
 - [Werkwijze](https://www.foundable.nl/werkwijze): de GEO-audit in vijf stappen, van aanvraag tot oplevering.
 - [Cases](https://www.foundable.nl/cases): voorbeelden van bedrijven die door AI nu correct begrepen worden, met de klantreviews van salestrainer Klaas Kroezen, Marianne van vakantieverhuur Ory aan Zee, spreker Jochem Uytdehaage en Kim Jansen van Generations at work (alle vier 5,0 op Google).

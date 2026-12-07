@@ -5,7 +5,7 @@ const geoBureau: DienstPagina = {
   slug: "geo-bureau",
   metaTitel: "GEO-bureau Nederland: vindbaar in ChatGPT en AI · Foundable",
   description:
-    "Foundable is een Amsterdams GEO-bureau dat alleen GEO doet. We maken je bedrijf duidelijk voor ChatGPT, Claude en Gemini, zodat ze je kunnen noemen. Vaste prijzen vanaf €295.",
+    "Foundable is een Amsterdams GEO-bureau dat alleen GEO doet. We maken je bedrijf duidelijk voor ChatGPT, Claude en Gemini. Vaste prijzen vanaf €295.",
   naam: "GEO-bureau",
   h1: "Een GEO-bureau dat alleen GEO doet",
   intro:
@@ -59,7 +59,8 @@ const geoBureau: DienstPagina = {
       <P>
         We werken vooral voor gevestigde experts die met hun eigen naam
         werken: trainers, sprekers, auteurs en coaches. Ook gespecialiseerde
-        advocaten en kleine adviesbureaus kunnen bij ons terecht. Hun klanten
+        advocaten, kleine adviesbureaus, architecten en makelaars kunnen bij
+        ons terecht. Hun klanten
         komen via hun eigen site binnen, dus dan maakt het uit of AI die site
         begrijpt.
       </P>
@@ -69,6 +70,21 @@ const geoBureau: DienstPagina = {
         </LI>
         <LI>
           <A href="/geo-voor-coaches-en-trainers">GEO voor coaches en trainers</A>
+        </LI>
+        <LI>
+          <A href="/geo-voor-auteurs">GEO voor auteurs en experts</A>
+        </LI>
+        <LI>
+          <A href="/geo-voor-zzp-en-adviesbureaus">GEO voor zzp&rsquo;ers en adviesbureaus</A>
+        </LI>
+        <LI>
+          <A href="/geo-voor-advocaten">GEO voor advocaten</A>
+        </LI>
+        <LI>
+          <A href="/geo-voor-architecten">GEO voor architecten</A>
+        </LI>
+        <LI>
+          <A href="/geo-voor-makelaars">GEO voor makelaars</A>
         </LI>
         <LI>
           <A href="/geo-voor-wix">Een Wix-site vindbaar maken voor AI</A>

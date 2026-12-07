@@ -50,7 +50,9 @@ const artikel: KennisArtikel = {
         Die mooie banner met je kernboodschap erin? Voor AI is dat een leeg
         vlak. Alles wat alleen als afbeelding bestaat, telt niet of
         nauwelijks mee. Kerninformatie moet ook als gewone tekst op de
-        pagina staan.
+        pagina staan. Ook de projectfoto&rsquo;s van een architect zeggen AI
+        weinig zonder tekst erbij. Meer daarover lees je op{" "}
+        <A href="/geo-voor-architecten">GEO voor architecten</A>.
       </P>
 
       <H3>4. Geen structuur</H3>

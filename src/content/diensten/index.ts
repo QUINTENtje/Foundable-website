@@ -5,6 +5,11 @@ import geoBureauAmsterdam from "./geo-bureau-amsterdam";
 import aiVermeldingenMeten from "./ai-vermeldingen-meten";
 import geoVoorSprekers from "./geo-voor-sprekers";
 import geoVoorCoachesEnTrainers from "./geo-voor-coaches-en-trainers";
+import geoVoorAuteurs from "./geo-voor-auteurs";
+import geoVoorZzpEnAdviesbureaus from "./geo-voor-zzp-en-adviesbureaus";
+import geoVoorAdvocaten from "./geo-voor-advocaten";
+import geoVoorArchitecten from "./geo-voor-architecten";
+import geoVoorMakelaars from "./geo-voor-makelaars";
 import geoVoorWix from "./geo-voor-wix";
 
 export type { DienstPagina } from "./types";
@@ -16,11 +21,16 @@ export const dienstPaginas: DienstPagina[] = [
   aiVermeldingenMeten,
   geoVoorSprekers,
   geoVoorCoachesEnTrainers,
+  geoVoorAuteurs,
+  geoVoorZzpEnAdviesbureaus,
+  geoVoorAdvocaten,
+  geoVoorArchitecten,
+  geoVoorMakelaars,
   geoVoorWix,
 ];
 
 /* Laatste inhoudelijke wijziging van de dienstpagina's, voor de sitemap. */
-export const dienstPaginasBijgewerkt = new Date("2026-11-24T12:00:00");
+export const dienstPaginasBijgewerkt = new Date("2026-12-07T12:00:00");
 
 export function getDienst(slug: string): DienstPagina {
   const pagina = dienstPaginas.find((p) => p.slug === slug);

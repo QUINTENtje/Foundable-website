@@ -73,7 +73,10 @@ const artikel: KennisArtikel = {
         lezen voordat ze je kunnen noemen. Een pagina die in gewone taal
         vertelt wie je bent, wat je doet en voor wie, met een codelaag die
         diezelfde feiten machineleesbaar herhaalt, telt bij alle drie mee.
-        Dat is het deel dat je zelf in de hand hebt. Hoe een AI die keuze
+        Dat is het deel dat je zelf in de hand hebt. Wat dat betekent voor
+        een klein bureau, lees je op{" "}
+        <A href="/geo-voor-zzp-en-adviesbureaus">GEO voor zzp&rsquo;ers en adviesbureaus</A>.
+        Hoe een AI die keuze
         verder maakt, staat in{" "}
         <A href="/kennis/hoe-kiest-chatgpt-bedrijven">
           Hoe kiest ChatGPT welke bedrijven het aanbeveelt?

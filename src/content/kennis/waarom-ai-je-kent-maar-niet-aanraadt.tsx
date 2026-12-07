@@ -111,7 +111,9 @@ const artikel: KennisArtikel = {
         klant. Dat begint bij gewone woorden: zet op je site in de taal van je
         klant welke vraag jij oplost en voor wie. Een klant zoekt op
         &lsquo;training feedback geven voor managers&rsquo;. De titel van je
-        boek kent hij dan nog niet.
+        boek kent hij dan nog niet. Hoe je de onderwerpen uit je boek aan die
+        vraag koppelt, lees je op{" "}
+        <A href="/geo-voor-auteurs">GEO voor auteurs en experts</A>.
       </P>
       <P>
         Je kunt dit vandaag zelf checken. Stel ChatGPT de vraag die jouw klant

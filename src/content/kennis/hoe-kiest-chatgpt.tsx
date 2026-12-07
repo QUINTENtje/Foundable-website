@@ -87,7 +87,8 @@ const artikel: KennisArtikel = {
           <strong className="text-navy">Je eigen website.</strong> Wie je
           bent, wat je doet, voor wie en waar. Concreet en bovenaan.
           Aangevuld met <A href="/kennis/wat-is-json-ld">JSON-LD</A> zodat
-          machines het niet hoeven te raden.
+          machines het niet hoeven te raden. Hoe dat bij een advocatenkantoor
+          werkt, lees je op <A href="/geo-voor-advocaten">GEO voor advocaten</A>.
         </LI>
         <LI>
           <strong className="text-navy">Consistentie.</strong> Dezelfde
@@ -100,7 +101,9 @@ const artikel: KennisArtikel = {
           Onderzoek naar AI-citaties laat zien dat merken ruim zes keer zo
           vaak via externe bronnen worden aangehaald als via hun eigen
           website. Reviews, branchesites en vermeldingen in artikelen wegen
-          dus zwaar.
+          dus zwaar. In onze scan bij makelaars noemden de modellen vaak een
+          cijfer uit reviews als reden. Zie{" "}
+          <A href="/geo-voor-makelaars">GEO voor makelaars</A>.
         </LI>
         <LI>
           <strong className="text-navy">Toegang.</strong> Controleer dat je

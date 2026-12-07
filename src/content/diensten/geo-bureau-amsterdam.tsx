@@ -5,7 +5,7 @@ const geoBureauAmsterdam: DienstPagina = {
   slug: "geo-bureau-amsterdam",
   metaTitel: "GEO-bureau Amsterdam: zichtbaar in ChatGPT · Foundable",
   description:
-    "Foundable is een GEO-bureau aan het Andreasplein in Amsterdam. We zorgen dat ChatGPT, Claude en Gemini je bedrijf begrijpen en kunnen noemen, ook bij vragen met een plaatsnaam.",
+    "Foundable is een GEO-bureau aan het Andreasplein in Amsterdam. We zorgen dat ChatGPT, Claude en Gemini je bedrijf begrijpen, ook bij vragen met een plaatsnaam.",
   naam: "GEO-bureau Amsterdam",
   h1: "GEO-bureau in Amsterdam",
   intro:

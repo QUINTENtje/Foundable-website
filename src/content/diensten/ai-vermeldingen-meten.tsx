@@ -5,7 +5,7 @@ const aiVermeldingenMeten: DienstPagina = {
   slug: "ai-vermeldingen-meten",
   metaTitel: "AI-zichtbaarheid meten: hoe vaak noemt AI je bedrijf? · Foundable",
   description:
-    "Laat meten hoe vaak ChatGPT, Claude en Gemini je bedrijf noemen. Je krijgt de uitslag van 225 echte antwoorden, met de top 10 namen in je vak en wat AI over je vertelt. De meting kost €295.",
+    "Laat meten hoe vaak ChatGPT, Claude en Gemini je bedrijf noemen. We tellen het in 225 echte antwoorden, met de top 10 namen in je vak. De meting kost €295.",
   naam: "AI-vermeldingen meten",
   h1: "Laat meten hoe vaak AI je bedrijf noemt",
   intro:
