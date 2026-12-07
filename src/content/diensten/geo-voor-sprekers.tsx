@@ -6,7 +6,7 @@ const geoVoorSprekers: DienstPagina = {
   bijgewerkt: "2026-12-07",
   metaTitel: "Als spreker vaker aanbevolen door ChatGPT en AI · Foundable",
   description:
-    "Organisatoren vragen ChatGPT welke spreker ze boeken. Foundable schrijft voor je site waar je over spreekt, zodat AI je bij jouw onderwerp kan noemen.",
+    "Organisatoren vragen ook ChatGPT welke spreker past. Foundable schrijft voor je site waar je over spreekt, zodat AI je bij jouw onderwerp kan noemen.",
   naam: "GEO voor sprekers",
   h1: "Als spreker vaker aanbevolen worden door AI",
   intro:

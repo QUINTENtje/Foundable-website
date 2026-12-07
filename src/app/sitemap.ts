@@ -11,7 +11,7 @@ const paginasBijgewerkt: Record<string, string> = {
   "": "2026-12-07",
   "/werkwijze": "2026-12-07",
   "/cases": "2026-12-07",
-  "/kennis": "2026-11-01",
+  "/kennis": "2026-12-07",
   "/over": "2026-11-01",
   "/start": "2026-12-07",
   "/contact": "2026-11-01",
@@ -19,23 +19,16 @@ const paginasBijgewerkt: Record<string, string> = {
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = [
-    "",
-    "/werkwijze",
-    "/cases",
-    "/kennis",
-    "/over",
-    "/start",
-    "/contact",
-    "/privacy",
-  ];
-
-  const paginas: MetadataRoute.Sitemap = routes.map((path) => ({
-    url: `${base}${path}`,
-    lastModified: paginasBijgewerkt[path],
-    changeFrequency: "monthly",
-    priority: path === "" ? 1 : 0.7,
-  }));
+  /* De vaste pagina's komen uit het lijstje hierboven. Zo kan er geen pagina
+     zonder datum in de sitemap staan. */
+  const paginas: MetadataRoute.Sitemap = Object.entries(paginasBijgewerkt).map(
+    ([path, bijgewerkt]) => ({
+      url: `${base}${path}`,
+      lastModified: bijgewerkt,
+      changeFrequency: "monthly",
+      priority: path === "" ? 1 : 0.7,
+    }),
+  );
 
   const kennisArtikelen: MetadataRoute.Sitemap = artikelen.map((a) => ({
     url: `${base}/kennis/${a.slug}`,

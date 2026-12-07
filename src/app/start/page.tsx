@@ -93,7 +93,7 @@ const products = {
       },
       {
         title: "Na je aanbetaling gaan we aan de slag",
-        text: "Binnen 2 weken nadat je de vragen hebt goedgekeurd, ligt het complete pakket in je mailbox: de nieuwe teksten en de code zijn al gemaakt. Plaatsen is kopiëren en plakken met de gids erbij. De tweede helft betaal je bij oplevering. Daarna komen we na 3 en na 6 maanden terug om opnieuw te meten en bij te sturen.",
+        text: "Binnen 2 weken nadat je de vragen hebt goedgekeurd, ligt het complete pakket in je mailbox: de nieuwe teksten en de code zijn al gemaakt. Plaatsen is kopiëren en plakken met de gids erbij. De tweede helft betaal je bij oplevering. Als alles 90 dagen op je site staat, meten we opnieuw. Dan lopen we ook je site na en sturen we bij. Na 6 maanden doen we dat nog een keer.",
       },
     ],
   },

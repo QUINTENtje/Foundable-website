@@ -120,7 +120,7 @@ export const siteGraph = {
           "@type": "Offer",
           name: "GEO-audit met nazorg",
           description:
-            "De volledige GEO-audit plus twee bijstuurrondes: na 3 en na 6 maanden opnieuw meten, de site nalopen en de verbeterpunten meteen uitwerken.",
+            "De volledige GEO-audit plus twee bijstuurrondes. Bij de nameting na 90 dagen loopt Foundable ook de site na en werkt de verbeterpunten meteen uit. Na 6 maanden volgt nog een ronde, met een nieuwe meting.",
           price: "1750",
           priceCurrency: "EUR",
           priceSpecification: {

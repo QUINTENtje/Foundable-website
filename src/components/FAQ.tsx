@@ -57,7 +57,7 @@ const faqs: FAQItem[] = [
   {
     question: "Kan ik een voorbeeld zien voordat ik besluit?",
     answer:
-      "Ja. Op de casepagina lees je wat de audit bij eerdere klanten opleverde. Wil je een echt document uit een audit inzien, mail dan even, dan sturen we een voorbeeld mee.",
+      "Ja. Op de pagina Cases lees je wat de audit bij eerdere klanten opleverde. Wil je een echt document uit een audit inzien, mail dan even, dan sturen we een voorbeeld mee.",
   },
   {
     question: "Garanderen jullie dat ik aanbevolen word door ChatGPT?",
@@ -67,7 +67,7 @@ const faqs: FAQItem[] = [
   {
     question: "Voor wie is dit geschikt?",
     answer:
-      "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Ook zzp'ers, kleine adviesbureaus, gespecialiseerde advocaten, architecten en makelaars kunnen bij ons terecht. Je hebt een naam in je vak en je opdrachten zijn wat waard. Klanten vinden je via je eigen site. Juist dan telt het of AI je begrijpt, want voor zo'n keuze vragen klanten ook AI om advies.",
+      "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Ook zzp'ers, kleine adviesbureaus, gespecialiseerde advocaten, architecten en makelaars kunnen bij ons terecht. Heb je een naam in je vak en zijn je opdrachten wat waard? Vinden klanten je via je eigen site? Juist dan telt het of AI je begrijpt, want voor zo'n keuze vragen ze ook AI om advies.",
   },
   {
     question: "Ik kreeg een mail van jullie. Hoe kwamen jullie bij mij terecht?",

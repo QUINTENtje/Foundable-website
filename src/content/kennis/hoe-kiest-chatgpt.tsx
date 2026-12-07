@@ -48,7 +48,7 @@ const artikel: KennisArtikel = {
       </UL>
       <P>
         Elke stap is een filter. Een website die vaag is over wat het bedrijf
-        doet, sneuvelt bij het lezen. Hoe goed het bedrijf zelf ook is.
+        doet, sneuvelt bij het lezen, hoe goed het bedrijf zelf ook is.
         Waarom dat misgaat en hoe je het herkent, staat in{" "}
         <A href="/kennis/waarom-ai-je-website-niet-begrijpt">
           Waarom AI je website niet begrijpt
@@ -76,9 +76,9 @@ const artikel: KennisArtikel = {
         </LI>
         <LI>
           <strong className="text-navy">Claude en Copilot</strong> werken
-          vergelijkbaar. Ze zoeken in een eigen zoekindex of in Bing en vullen
-          dat aan met wat het model al weet. Voor allemaal geldt hetzelfde. De
-          site die AI goed begrijpt, maakt de meeste kans.
+          vergelijkbaar. Claude zoekt via Brave en Copilot via Bing. Ze vullen
+          dat aan met wat het model al weet. Bij allemaal maakt een site die AI
+          goed begrijpt meer kans.
         </LI>
       </UL>
 
@@ -89,7 +89,7 @@ const artikel: KennisArtikel = {
           <strong className="text-navy">Je eigen website.</strong> Zet
           bovenaan in gewone woorden wat je doet en voor wie. Werk je in een
           bepaalde regio, noem die dan ook. Met{" "}
-          <A href="/kennis/wat-is-json-ld">JSON-LD</A> erbij hoeft AI dat niet
+          <A href="/kennis/wat-is-json-ld">JSON-LD</A> erbij hoeft AI minder
           te raden. Hoe dat bij een advocatenkantoor
           werkt, lees je op de pagina{" "}
           <A href="/geo-voor-advocaten">GEO voor advocaten</A>.
@@ -128,7 +128,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Waarom noemt ChatGPT mijn concurrent wel en mij niet?",
       antwoord:
-        "Meestal omdat de concurrent duidelijker beschreven staat: concretere website, meer reviews, meer externe vermeldingen of alle drie. Dat is te achterhalen door beide websites en vermeldingen naast elkaar te leggen. En daarna te repareren.",
+        "Meestal omdat de concurrent duidelijker beschreven staat: concretere website, meer reviews, meer externe vermeldingen of alle drie. Dat is te achterhalen door beide websites en vermeldingen naast elkaar te leggen en daarna te repareren.",
     },
     {
       vraag: "Hoe controleer ik wat ChatGPT over mijn bedrijf zegt?",

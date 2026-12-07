@@ -5,9 +5,10 @@ const artikel: KennisArtikel = {
   slug: "hubspot-verkeer-ai",
   titel: "HubSpot verloor miljoenen bezoekers. Kwam dat door AI?",
   description:
-    "HubSpot ging in één maand van 13,5 naar 8,6 miljoen organische bezoekers. Het internet wees naar AI. De cijfers wijzen eerst naar Google. Wat je eruit leert.",
+    "HubSpot ging in één maand van 13,5 naar 8,6 miljoen organische bezoekers. Het internet wees naar AI. De cijfers wijzen eerst naar Google.",
   categorie: "Praktijk",
   gepubliceerd: "2026-07-14",
+  bijgewerkt: "2026-12-07",
   leestijdMin: 5,
   intro:
     "Deels, maar minder dan je overal leest. HubSpot ging van 13,5 miljoen organische bezoekers in november 2024 naar 8,6 miljoen een maand later. Daarna zakte het verder. Het internet wees naar AI. De timing wijst vooral naar Google, dat in diezelfde weken twee updates uitrolde. En de pagina's die het hardst wegvielen gingen over beroemde citaten en ontslagbrieven, onderwerpen waar HubSpot niks mee te maken heeft. Dat maakt dit verhaal minder eng en een stuk bruikbaarder.",

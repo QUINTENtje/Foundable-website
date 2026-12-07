@@ -4,6 +4,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 const geoVoorAdvocaten: DienstPagina = {
   slug: "geo-voor-advocaten",
   bijgewerkt: "2026-12-07",
+  geoUitgelegd: true,
   metaTitel: "GEO voor advocaten: genoemd worden door ChatGPT · Foundable",
   description:
     "Wie een advocaat zoekt, vraagt het ook aan ChatGPT, met een stad en een rechtsgebied erbij. Foundable zorgt dat AI op je site leest welke zaken je doet.",

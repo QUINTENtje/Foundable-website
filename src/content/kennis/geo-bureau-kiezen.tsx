@@ -8,6 +8,7 @@ const artikel: KennisArtikel = {
     "Steeds meer bureaus bieden GEO aan. Met deze vijf controles zie je binnen tien minuten of je met een specialist praat of met een nieuw etiket op oud werk.",
   categorie: "Praktijk",
   gepubliceerd: "2026-09-01",
+  bijgewerkt: "2026-11-24",
   leestijdMin: 5,
   intro:
     "Kies een GEO-bureau op controleerbare feiten. Vraag AI naar het bureau zelf, bekijk hun eigen site met dezelfde blik die ze aan jou verkopen en let op of ze hun prijzen gewoon noemen. Met de vijf controles in dit artikel weet je binnen tien minuten of je met een specialist praat.",

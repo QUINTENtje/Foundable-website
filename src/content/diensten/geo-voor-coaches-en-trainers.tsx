@@ -3,7 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorCoachesEnTrainers: DienstPagina = {
   slug: "geo-voor-coaches-en-trainers",
-  bijgewerkt: "2026-11-24",
+  bijgewerkt: "2026-12-07",
   metaTitel: "Als coach of trainer gevonden worden in ChatGPT · Foundable",
   description:
     "Welke coach of trainer past bij mij? Die vraag krijgt ChatGPT ook. Foundable maakt voor AI duidelijk waar je in gespecialiseerd bent en voor wie je werkt.",

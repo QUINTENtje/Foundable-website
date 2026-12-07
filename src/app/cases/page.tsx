@@ -259,8 +259,8 @@ export default function CasesPage() {
                 zit, welk boek hij schreef en waar hij over spreekt. Buiten
                 zijn site pakt hij zelf een kort lijstje op, van zijn
                 LinkedIn-kop tot de sprekersbureaus die naar hem kunnen
-                verwijzen. Eind november meten we opnieuw, met dezelfde vragen
-                als bij de start.
+                verwijzen. Eind november hebben we opnieuw gemeten, met
+                dezelfde vragen als bij de start.
               </p>
             </div>
           </div>
@@ -336,9 +336,9 @@ export default function CasesPage() {
               <h3 className="text-lg font-bold text-navy">Resultaat</h3>
               <p className="mt-2 text-text-light leading-relaxed">
                 We hebben de audit bij Klaas aan tafel besproken en de
-                belangrijkste punten diezelfde middag samen doorgevoerd. Geen
-                rapport voor in een la, maar een site die er direct beter voor
-                staat. En voor de wereld buiten zijn site ligt er een concreet
+                belangrijkste punten diezelfde middag samen doorgevoerd. Zo
+                stond zijn site er meteen beter voor. Voor de wereld buiten zijn
+                site ligt er een concreet
                 lijstje, van meer reviews verzamelen tot vaker opduiken in
                 artikelen op andere sites. Daar zit zijn volgende groei.
               </p>
@@ -438,9 +438,8 @@ export default function CasesPage() {
                 Ory aan Zee verhuurt vakantiewoningen aan de Nederlandse kust.
                 De website zag er goed uit, maar AI kon er weinig mee. Bij
                 zoekopdrachten als &lsquo;vakantiewoning aan zee
-                boeken&rsquo; werd Ory aan Zee niet aanbevolen. Niet
-                omdat het aanbod niet klopte, maar omdat de website te vaag was
-                voor AI.
+                boeken&rsquo; werd Ory aan Zee niet aanbevolen. Het aanbod was
+                prima. De website was alleen te vaag voor AI.
               </p>
             </div>
 

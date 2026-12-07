@@ -33,7 +33,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 1,
       name: "Kies wat bij je past",
-      text: "Je kiest de meting of de audit en vult een kort formulier in. Bij de audit geef je aan of wij alles ook voor je plaatsen of dat we na 3 en na 6 maanden terugkomen om bij te sturen. Dat is alles, je kunt vandaag nog beginnen. Weet je nog niet welke bij je past, zet dat er dan bij.",
+      text: "Je kiest de meting of de audit en vult een kort formulier in. Bij de audit geef je aan of wij alles ook voor je plaatsen of dat we op dag 90 en na 6 maanden terugkomen om bij te sturen. Dat is alles, je kunt vandaag nog beginnen. Weet je nog niet welke bij je past, zet dat er dan bij.",
     },
     {
       "@type": "HowToStep",
@@ -45,7 +45,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 3,
       name: "Na je betaling gaan we aan de slag",
-      text: "Bij de audit betaal je de eerste helft (50%) en gaan wij aan het werk. De audit begint met een nulmeting: twintig vragen die jouw klanten aan AI zouden stellen, plus vijf over jou, zodat je straks precies ziet wat er verandert. Kies je de losse meting, dan betaal je die in één keer. In allebei de gevallen krijg je de vragen eerst te zien en meten we zodra jij ze hebt goedgekeurd.",
+      text: "Bij de audit betaal je de eerste helft (50%) en gaan wij aan het werk. De audit begint met een nulmeting: twintig vragen die jouw klanten aan AI zouden stellen, plus vijf over jou, zodat je straks ziet wat er verandert. Kies je de losse meting, dan betaal je die in één keer. In allebei de gevallen krijg je de vragen eerst te zien en meten we zodra jij ze hebt goedgekeurd.",
     },
     {
       "@type": "HowToStep",
@@ -75,7 +75,7 @@ const steps = [
           de meting of de audit
         </Link>{" "}
         en vult een kort formulier in. Bij de audit geef je aan of wij alles
-        ook voor je plaatsen of dat we na 3 en na 6 maanden terugkomen om bij
+        ook voor je plaatsen of dat we op dag 90 en na 6 maanden terugkomen om bij
         te sturen. Dat is alles, je kunt vandaag nog beginnen. Weet je nog
         niet welke bij je past, zet dat er dan bij.
       </>
@@ -99,7 +99,7 @@ const steps = [
         Bij de audit betaal je de eerste helft (50%) en gaan wij aan het
         werk. De audit begint met een nulmeting: twintig vragen die jouw
         klanten aan AI zouden stellen, plus vijf over jou, zodat je straks
-        precies ziet wat er verandert. Kies je de losse meting, dan betaal
+        ziet wat er verandert. Kies je de losse meting, dan betaal
         je die in &eacute;&eacute;n keer. In allebei de gevallen krijg je de
         vragen eerst te zien en meten we zodra jij ze hebt goedgekeurd.
       </>

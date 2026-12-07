@@ -5,24 +5,23 @@ const artikel: KennisArtikel = {
   slug: "waarom-elke-ai-andere-namen-noemt",
   titel: "Waarom elke AI andere bedrijven noemt",
   description:
-    "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie rijtjes namen. Hier lees je waarom dat zo is en wat het voor jou betekent.",
+    "Stel ChatGPT, Claude en Gemini dezelfde vraag en je krijgt drie verschillende rijtjes namen. Hier lees je waarom dat zo is en wat het voor jou betekent.",
   categorie: "Hoe AI werkt",
   gepubliceerd: "2026-08-17",
   bijgewerkt: "2026-12-07",
   leestijdMin: 4,
   intro:
-    "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie verschillende rijtjes namen terug. Dat is geen storing. Elk systeem zoekt met zijn eigen zoekmachine, in zijn eigen index, op zijn eigen moment. Wie in het ene antwoord bovenaan staat, kan in het andere ontbreken.",
+    "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie verschillende rijtjes namen terug. Dat is geen storing. Elk model zoekt met zijn eigen zoekmachine, in zijn eigen index, op zijn eigen moment. Wie in het ene antwoord bovenaan staat, kan in het andere ontbreken.",
   content: (
     <>
       <H2>Wat je ziet als je het meet</H2>
       <P>
-        Wij meten dit voor klanten en het patroon is elke keer hetzelfde. In
-        een vak dat we neutraal doormaten stelden we dertig vragen, elk drie
-        keer aan drie systemen. Dat zijn 270 antwoorden. Er was precies één
+        In een vak dat we neutraal doormaten stelden we dertig vragen, elk
+        drie keer aan drie modellen. Dat zijn 270 antwoorden. Er was maar één
         naam waar alle drie het over eens waren.
       </P>
       <P>
-        Daaronder liep het uiteen. Het ene systeem koos consequent de grote
+        Daaronder liep het uiteen. Het ene model koos consequent de grote
         opleidingsinstituten. De andere twee kwamen met kleinere partijen die
         elkaar maar half overlapten. Een koper krijgt dus een ander rijtje,
         afhankelijk van waar hij het vraagt.
@@ -30,7 +29,7 @@ const artikel: KennisArtikel = {
 
       <H2>Waarom ze uit elkaar lopen</H2>
       <P>
-        Elk systeem zoekt met een andere zoekmachine en kijkt dus in een
+        Elk model zoekt met een andere zoekmachine en kijkt dus in een
         andere index. Wat de een deze week heeft opgehaald, heeft de ander
         misschien nog niet gezien. Sta je in de ene index goed en in de
         andere nog niet, dan zie je dat direct terug in de antwoorden.
@@ -47,12 +46,12 @@ const artikel: KennisArtikel = {
       <P>
         Daarnaast speelt het geheugen uit de training mee. Elk model is
         getraind op andere teksten, tot een ander moment. Een naam die in dat
-        geheugen zit komt sneller boven, ook als het systeem verder niets
+        geheugen zit komt sneller boven, ook als het model verder niets
         opzoekt.
       </P>
       <P>
-        En er zit toeval in. Vraag het morgen opnieuw en het rijtje is net
-        anders. Daarom stellen wij elke vraag drie keer per systeem: uit één
+        Er zit ook toeval in. Vraag het morgen opnieuw en het rijtje is net
+        anders. Daarom stellen wij elke vraag drie keer per model. Uit één
         antwoord kun je niets afleiden.
       </P>
 
@@ -60,11 +59,11 @@ const artikel: KennisArtikel = {
       <P>
         Om te beginnen kun je je zichtbaarheid niet afmeten aan één test. Je
         vraagt het ChatGPT, je komt er niet in voor en je concludeert dat AI
-        je nog niet kent. Goed kans dat Gemini je diezelfde middag wel noemt.
+        je nog niet kent. Het kan best dat Gemini je diezelfde middag wel noemt.
       </P>
       <P>
-        Belangrijker: een naam die overal terugkomt is een heel ander signaal
-        dan een naam die in één systeem opduikt. Wie bij alle drie bovenaan
+        Een naam die overal terugkomt is bovendien een heel ander signaal dan
+        een naam die in één model opduikt. Wie bij alle drie bovenaan
         staat, staat daar niet door toeval. Dat is de plek waar je heen wilt.
       </P>
 
@@ -86,20 +85,20 @@ const artikel: KennisArtikel = {
       <P>
         Wil je weten hoe vaak AI je op dit moment echt noemt, dan is{" "}
         <A href="/start?keuze=meting">de meting</A> daarvoor: 225 antwoorden
-        over de drie systemen, met per systeem het cijfer erbij.
+        over de drie modellen, met per model het cijfer erbij.
       </P>
     </>
   ),
   faq: [
     {
-      vraag: "Welk AI-systeem moet ik dan volgen?",
+      vraag: "Welke AI moet ik dan volgen?",
       antwoord:
-        "Alle drie de grote, want je klanten zitten niet allemaal in dezelfde. Wij meten op ChatGPT, Claude en Gemini en rapporteren ze los van elkaar. Een gemiddelde verbergt precies het verschil waar dit artikel over gaat.",
+        "Alle drie de grote, want je klanten zitten niet allemaal in dezelfde. Wij meten op ChatGPT, Claude en Gemini en rapporteren ze los van elkaar. Een gemiddelde verbergt juist het verschil waar dit artikel over gaat.",
     },
     {
       vraag: "ChatGPT noemt mij al. Ben ik dan klaar?",
       antwoord:
-        "Dat is een mooie basis. De andere systemen halen hun namen uit andere bronnen, dus daar valt meestal nog winst te halen. Check ze los van elkaar en behandel het resultaat per systeem.",
+        "Dat is een mooie basis. De andere modellen halen hun namen uit andere bronnen, dus daar valt meestal nog winst te halen. Check ze los van elkaar en behandel het resultaat per model.",
     },
     {
       vraag:

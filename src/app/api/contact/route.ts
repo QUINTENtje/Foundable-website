@@ -43,7 +43,7 @@ export async function POST(request: Request) {
       html: `
         <h2>Nieuw bericht via het contactformulier</h2>
         <table style="border-collapse:collapse;font-family:sans-serif;">${tableRows}</table>
-        <p style="font-family:sans-serif;color:#666;">Beloofd op de site: antwoord binnen één werkdag.</p>
+        <p style="font-family:sans-serif;color:#666;">Beloofd op de site: antwoord binnen twee werkdagen.</p>
       `,
     });
 

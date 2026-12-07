@@ -76,7 +76,7 @@ const artikel: KennisArtikel = {
           [
             "De audit met nazorg",
             "€1.750",
-            "De audit plus twee bijstuurrondes, na 3 en na 6 maanden",
+            "De audit plus twee bijstuurrondes, bij de nameting en na 6 maanden",
           ],
         ]}
       />
@@ -121,7 +121,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Zit ik daarna vast aan maandelijkse kosten?",
       antwoord:
-        "De audit is eenmalig en er komt geen abonnement achteraan. Wie het wil laten bijhouden kiest vooraf de audit met nazorg van €1.750, met bijstuurrondes na 3 en na 6 maanden. Een losse nieuwe meting aanvragen kan later ook altijd.",
+        "De audit is eenmalig en er komt geen abonnement achteraan. Wie het wil laten bijhouden kiest vooraf de audit met nazorg van €1.750, met bijstuurrondes bij de nameting op dag 90 en na 6 maanden. Een losse nieuwe meting aanvragen kan later ook altijd.",
     },
     {
       vraag: "Kan ik klein beginnen?",

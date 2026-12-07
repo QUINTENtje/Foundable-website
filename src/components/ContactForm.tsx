@@ -66,7 +66,7 @@ export default function ContactForm() {
           Je bericht is binnen.
         </h2>
         <p className="mt-3 text-text-light leading-relaxed">
-          Je krijgt binnen &eacute;&eacute;n werkdag antwoord van Quinten.
+          Je krijgt binnen twee werkdagen antwoord van Quinten.
         </p>
       </div>
     );

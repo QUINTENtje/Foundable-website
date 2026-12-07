@@ -8,6 +8,7 @@ const artikel: KennisArtikel = {
     "SEO zorgt dat je gevonden wordt in de lijst met zoekresultaten. GEO zorgt dat je genoemd wordt in het AI-antwoord zelf. De verschillen op een rij.",
   categorie: "Basis",
   gepubliceerd: "2026-07-07",
+  bijgewerkt: "2026-08-17",
   leestijdMin: 4,
   intro:
     "SEO zorgt dat je website gevonden wordt in de lijst met zoekresultaten. GEO zorgt dat je bedrijf genoemd wordt in het antwoord van een AI. Bij SEO concurreer je om een positie op een pagina met tien blauwe links. Bij GEO concurreer je om een plek in het antwoord zelf. En daar passen maar een paar namen in.",

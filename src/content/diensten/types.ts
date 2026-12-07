@@ -23,6 +23,9 @@ export interface DienstPagina {
   faq: FaqItem[];
   /** Knop onderaan. Standaard: de audit. */
   cta?: { label: string; href: string };
+  /** true als de pagina zelf al zegt waar GEO voor staat. Dan laat de knop
+      onderaan die uitleg weg. */
+  geoUitgelegd?: boolean;
   /** Alleen bij een plaatspagina: de plaats voor areaServed. */
   plaats?: string;
 }
