@@ -10,6 +10,7 @@ import geoBureauKiezen from "./geo-bureau-kiezen";
 import watKostZichtbaarWorden from "./wat-kost-zichtbaar-worden-in-ai";
 import kentMaarNietAanraadt from "./waarom-ai-je-kent-maar-niet-aanraadt";
 import ietsVerkeerdsOverJe from "./waarom-ai-iets-verkeerds-over-je-zegt";
+import scheidingsadvocaat from "./welke-scheidingsadvocaat-raadt-ai-aan";
 
 export type { KennisArtikel, FaqItem } from "./types";
 
@@ -26,6 +27,7 @@ export const artikelen: KennisArtikel[] = [
   watKostZichtbaarWorden,
   kentMaarNietAanraadt,
   ietsVerkeerdsOverJe,
+  scheidingsadvocaat,
 ];
 
 export function getArtikel(slug: string): KennisArtikel | undefined {

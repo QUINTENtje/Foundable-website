@@ -11,7 +11,7 @@ const paginasBijgewerkt: Record<string, string> = {
   "": "2026-12-07",
   "/werkwijze": "2026-12-07",
   "/cases": "2026-12-07",
-  "/kennis": "2026-12-07",
+  "/kennis": "2026-12-08",
   "/over": "2026-11-01",
   "/start": "2026-12-07",
   "/contact": "2026-11-01",
