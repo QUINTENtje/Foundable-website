@@ -5,7 +5,7 @@ const artikel: KennisArtikel = {
   slug: "welke-scheidingsadvocaat-raadt-ai-aan",
   titel: "Welke scheidingsadvocaat raadt AI aan? En waarom juist die?",
   description:
-    "Op de brede vraag welke advocaat ze aanraden, noemden ChatGPT, Claude en Gemini geen kantoor. Op de specifieke vraag wel: kantoren met een pagina erover.",
+    "Op de brede vraag welke advocaat ze aanraden, noemden ChatGPT, Claude en Gemini in mijn meting geen kantoor. Op deelvragen wel: wie er een pagina over had.",
   categorie: "Praktijk",
   gepubliceerd: "2026-12-08",
   leestijdMin: 6,
@@ -50,7 +50,7 @@ const artikel: KennisArtikel = {
         drie liet de app een kaartje zien met kantoren uit de buurt en hun
         sterren. Dat kaartje ging uit van mijn plek. Die haalde de app uit mijn
         internetverbinding. In september kreeg ik dat kaartje alleen bij de
-        eerste twee.
+        eerste twee. Toen zat ik volgens de app wel in een andere plaats.
       </P>
 
       <H2>Op de specifieke vraag wel</H2>
@@ -188,12 +188,13 @@ const artikel: KennisArtikel = {
       <P>
         De apps die je zelf gebruikt, kunnen anders antwoorden dan de API. In
         de ChatGPT-app stelde ik op 7 december drie vragen, zonder account. Bij
-        alle drie stond er een kaartje met kantoren uit de buurt. Op de vraag
-        over een internationale scheiding noemde de app ook vier advocaten bij
-        naam, meestal met hun eigen profielpagina als bron. Geen van de vijf
-        kantoren uit dit artikel kwam in die drie antwoorden voor. In september
-        gaf de app op die vraag nog net als de API namen van kantoren met een
-        pagina over dat onderwerp. LINK zat daar toen ook bij.
+        alle drie stond er een kaartje met kantoren uit de buurt. Bij
+        kinderalimentatie noemde de app ook drie advocaten bij naam. Op de
+        vraag over een internationale scheiding waren het er vier, meestal met
+        hun eigen profielpagina als bron. Geen van de vijf kantoren uit dit
+        artikel kwam in die drie antwoorden voor. In september gaf de app op
+        die vraag net als de API namen van kantoren met een pagina over dat
+        onderwerp. LINK zat daar toen ook bij.
       </P>
       <P>
         Dit is geen ranglijst van de beste advocaten. Het laat zien wie AI
@@ -216,7 +217,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Verandert dat snel?",
       antwoord:
-        "Bij ChatGPT en Gemini veranderde er tussen 1 september en 1 december 2026 weinig. De vijf kantoren die het vaakst terugkwamen, stonden er bij die twee modellen beide keren ongeveer even vaak in. Claude kreeg in die tijd een nieuwe versie die veel meer namen noemt. Daar is een vergelijking dus niet eerlijk. In de ChatGPT-app zag ik wel iets nieuws. Op de vraag over een internationale scheiding kwam er in december ook een kaartje met kantoren uit de buurt.",
+        "Bij ChatGPT en Gemini veranderde er tussen 1 september en 1 december 2026 weinig. De vijf kantoren die het vaakst terugkwamen, stonden er bij die twee modellen beide keren ongeveer even vaak in. Claude kreeg in die tijd een nieuwe versie die veel meer namen noemt. Daar is een vergelijking dus niet eerlijk. In de ChatGPT-app zag ik wel iets nieuws. Op de vraag over een internationale scheiding kwam er in december ook een kaartje met kantoren uit de buurt. Alleen zat ik volgens de app toen in een andere plaats dan in september.",
     },
   ],
 };
