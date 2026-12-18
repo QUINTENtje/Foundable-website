@@ -74,14 +74,17 @@ const vakantieverhuur: DienstPagina = {
         <LI>Hoe ver is het naar het strand of het bos?</LI>
       </UL>
       <P>
-        Elk model krijgt elke vraag drie keer, dus samen zijn het ongeveer 90
-        antwoorden. Elk antwoord leggen we naast het feitenblad dat jij
-        goedkeurt. De eerste keer meten we vooraf, in de audit. Staat alles 90
-        dagen op je site, dan stellen we dezelfde vragen opnieuw.
+        Elk model krijgt elke vraag drie keer. Samen zijn dat ongeveer 90
+        antwoorden, ook als je site meer talen heeft. Elk antwoord leggen we
+        naast het feitenblad dat jij goedkeurt. De eerste keer meten we
+        vooraf, in de audit. Staat alles 90 dagen op je site, dan stellen we
+        dezelfde vragen opnieuw. Beide metingen zitten in de prijs, met en
+        zonder inbouw.
       </P>
       <P>
-        Wat er dan uitkomt, hebben we niet in de hand. AI leest soms nog weken
-        een oude kopie van je site en een gids past niet altijd iets aan.
+        Wat er bij de tweede meting uitkomt, hebben we niet in de hand. AI
+        leest soms nog weken een oude kopie van je site en een gids past niet
+        altijd iets aan.
       </P>
 
       <H2>Met of zonder inbouw?</H2>

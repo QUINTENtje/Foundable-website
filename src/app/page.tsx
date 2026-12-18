@@ -491,7 +491,7 @@ const faqJsonLd = {
       name: "Hoe meten jullie of het werkt?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Met echte cijfers. Vooraf stellen we AI twintig vragen die jouw klanten zouden kunnen stellen, plus vijf vragen over jou. Elke vraag stellen we drie keer aan ChatGPT, Claude en Gemini, de drie die jouw klanten het meest gebruiken. Dat zijn samen 225 echte antwoorden, waarin we tellen hoe vaak jij genoemd wordt en lezen wat AI over je vertelt. Die meting heet “Vindt AI je?”, maar verhuur je een vakantiehuis, dan meten we met “Begrijpt AI je?” hoeveel antwoorden over je huis kloppen. Op dag 90 meten we opnieuw. Het werk helpt ook in systemen die we niet meten, zoals Perplexity. Hoe snel het gaat verschilt per AI-systeem.",
+        text: "Met echte cijfers. Vooraf stellen we AI twintig vragen die jouw klanten zouden kunnen stellen, plus vijf vragen over jou. Elke vraag stellen we drie keer aan ChatGPT, Claude en Gemini, de drie die jouw klanten het meest gebruiken. Dat zijn samen 225 echte antwoorden, waarin we tellen hoe vaak jij genoemd wordt en lezen wat AI over je vertelt. Die meting heet “Vindt AI je?”, maar verhuur je een vakantiehuis, dan begint de audit met een andere meting. Die heet “Begrijpt AI je?” en telt hoeveel antwoorden over je huis kloppen. Op dag 90 meten we opnieuw. Het werk helpt ook in modellen die we niet meten, zoals Perplexity. Hoe snel het gaat verschilt per model.",
       },
     },
     {
