@@ -1,10 +1,10 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
-import type { DienstPagina } from "@/content/diensten/types";
+import type { DienstPagina, Prijskaart } from "@/content/diensten/types";
 
 const base = "https://www.foundable.nl";
 
-const prijzen = [
+const vastePrijzen: Prijskaart[] = [
   { naam: "De meting", prijs: "€295", wat: "Hoe vaak AI je noemt: 25 vragen, elk drie keer aan ChatGPT, Claude en Gemini", href: "/start?keuze=meting" },
   { naam: "De audit", prijs: "€999", wat: "Alles klaar om te plaatsen, met een meting vooraf en een nameting na 90 dagen", href: "/start" },
   { naam: "De audit met inbouw", prijs: "€1.495", wat: "De audit, waarbij wij alles zelf op je site zetten", href: "/start?keuze=inbouw" },
@@ -13,7 +13,7 @@ const prijzen = [
 
 /* Vaste prijzen op elke dienstpagina. Een prijs is het soort feit dat AI
    overneemt. Bijna geen bureau noemt hem. */
-function Prijzen({ metTwijfel }: { metTwijfel: boolean }) {
+function Prijzen({ prijzen, metTwijfel }: { prijzen: Prijskaart[]; metTwijfel: boolean }) {
   return (
     <section className="py-16 sm:py-20 bg-bg-alt">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -125,8 +125,12 @@ export default function DienstPaginaLayout({ pagina }: { pagina: DienstPagina })
         </div>
       </section>
 
-      {/* Op de meetpagina zelf is "Begin met de meting" dubbel. */}
-      <Prijzen metTwijfel={cta.href !== "/start?keuze=meting"} />
+      {/* Op de meetpagina zelf is "Begin met de meting" dubbel. Met eigen
+          prijskaarten zit de meting er niet in, dus dan ook niet. */}
+      <Prijzen
+        prijzen={pagina.prijzen ?? vastePrijzen}
+        metTwijfel={!pagina.prijzen && cta.href !== "/start?keuze=meting"}
+      />
 
       {/* Vragen: met <details> staan de antwoorden altijd in de HTML */}
       <section className="py-16 sm:py-20 bg-bg">

@@ -547,7 +547,7 @@ const faqJsonLd = {
       name: "Voor wie is dit geschikt?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Ook zzp'ers, kleine adviesbureaus, gespecialiseerde advocaten, architecten en makelaars kunnen bij ons terecht. Heb je een naam in je vak en zijn je opdrachten wat waard? Vinden klanten je via je eigen site? Juist dan telt het of AI je begrijpt, want voor zo'n keuze vragen ze ook AI om advies.",
+        text: "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Ook zzp'ers, kleine adviesbureaus, gespecialiseerde advocaten, architecten en makelaars kunnen bij ons terecht. Heb je een naam in je vak en zijn je opdrachten wat waard? Vinden klanten je via je eigen site? Juist dan telt het of AI je begrijpt, want voor zo'n keuze vragen ze ook AI om advies. Verhuur je een vakantiehuis? Ook gasten vragen AI steeds vaker om advies. Dan wil je dat klopt wat AI over je huis vertelt.",
       },
     },
     {
@@ -555,7 +555,7 @@ const faqJsonLd = {
       name: "Ik kreeg een mail van jullie. Hoe kwamen jullie bij mij terecht?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Die mails stuur ik zelf, één voor één, nadat ik echt naar je site heb gekeken. Ik zoek gericht naar gevestigde experts per vakgebied en bekijk hun sites zoals een AI dat doet. Wat ik in de mail noem, heb ik zelf op of rond jouw site gezien.",
+        text: "Die mails stuur ik zelf, één voor één, nadat ik echt naar je site heb gekeken. Ik zoek gericht naar gevestigde experts per vakgebied en naar verhuurders van vakantiehuizen. Ik bekijk hun sites zoals een AI dat doet. Bij een vakantiehuis vraag ik ChatGPT ook naar het huis, zoals een gast dat zou doen. Klopt het antwoord niet, dan begint mijn mail daarmee. Wat ik in de mail noem, heb ik zelf gezien: op of rond jouw site of in een antwoord van ChatGPT.",
       },
     },
   ],

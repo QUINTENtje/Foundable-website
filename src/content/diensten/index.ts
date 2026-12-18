@@ -10,6 +10,7 @@ import geoVoorZzpEnAdviesbureaus from "./geo-voor-zzp-en-adviesbureaus";
 import geoVoorAdvocaten from "./geo-voor-advocaten";
 import geoVoorArchitecten from "./geo-voor-architecten";
 import geoVoorMakelaars from "./geo-voor-makelaars";
+import vakantieverhuur from "./vakantieverhuur";
 import geoVoorWix from "./geo-voor-wix";
 
 export type { DienstPagina } from "./types";
@@ -26,6 +27,7 @@ export const dienstPaginas: DienstPagina[] = [
   geoVoorAdvocaten,
   geoVoorArchitecten,
   geoVoorMakelaars,
+  vakantieverhuur,
   geoVoorWix,
 ];
 

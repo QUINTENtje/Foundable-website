@@ -4,6 +4,13 @@ import type { FaqItem } from "@/content/kennis/types";
 /* Een dienstpagina beantwoordt één soort koopvraag ("welk GEO-bureau",
    "GEO-bureau Amsterdam", "vindbaar als spreker"). De woorden waarmee AI
    zoekt, staan in de titel, de kop en het adres van de pagina. */
+export interface Prijskaart {
+  naam: string;
+  prijs: string;
+  wat: string;
+  href: string;
+}
+
 export interface DienstPagina {
   /** Adres zonder slash, bv. "geo-bureau". */
   slug: string;
@@ -21,6 +28,10 @@ export interface DienstPagina {
   intro: string;
   content: ReactNode;
   faq: FaqItem[];
+  /** Eigen prijskaarten in plaats van de vaste vier. Voor een pagina die
+      niet alle producten aanbiedt, zoals die voor verhuurders. Zonder de
+      meting erbij valt ook "Twijfel je? Begin met de meting" weg. */
+  prijzen?: Prijskaart[];
   /** Knop onderaan. Standaard: de audit. */
   cta?: { label: string; href: string };
   /** true als de pagina zelf al zegt waar GEO voor staat. Dan laat de knop

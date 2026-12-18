@@ -436,10 +436,8 @@ export default function CasesPage() {
               <h3 className="text-lg font-bold text-navy">Uitdaging</h3>
               <p className="mt-2 text-text-light leading-relaxed">
                 Ory aan Zee verhuurt vakantiewoningen aan de Nederlandse kust.
-                De website zag er goed uit, maar AI kon er weinig mee. Bij
-                zoekopdrachten als &lsquo;vakantiewoning aan zee
-                boeken&rsquo; werd Ory aan Zee niet aanbevolen. Het aanbod was
-                prima. De website was alleen te vaag voor AI.
+                De website zag er goed uit, maar AI kon er weinig mee. Het
+                aanbod was prima. De website was alleen te vaag voor AI.
               </p>
             </div>
 
@@ -458,8 +456,8 @@ export default function CasesPage() {
             <div>
               <h3 className="text-lg font-bold text-navy">Resultaat</h3>
               <p className="mt-2 text-text-light leading-relaxed">
-                AI begrijpt nu wie Ory aan Zee is, waar het ligt, wat het kost
-                en voor wie het geschikt is. Alles wat ChatGPT, Claude en
+                AI begrijpt nu wie Ory aan Zee is, waar het ligt en voor wie
+                het geschikt is. Alles wat ChatGPT, Claude en
                 Gemini van de site zelf nodig hebben om een aanbeveling te
                 doen, staat er nu.
               </p>

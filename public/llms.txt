@@ -18,6 +18,7 @@
 - [GEO voor advocaten](https://www.foundable.nl/geo-voor-advocaten): als advocatenkantoor genoemd worden door ChatGPT, met een duidelijke pagina per rechtsgebied.
 - [GEO voor architecten](https://www.foundable.nl/geo-voor-architecten): als architect genoemd worden door ChatGPT, met je specialiteit en tekst bij je projecten.
 - [GEO voor makelaars](https://www.foundable.nl/geo-voor-makelaars): als makelaar aanbevolen worden door ChatGPT, met je reviews en je eigen site.
+- [Audit voor vakantiehuizen](https://www.foundable.nl/vakantieverhuur): voor verhuurders. Klopt wat ChatGPT over je vakantiehuis vertelt? Wij zetten de feiten zo op je site dat AI ze goed kan lezen.
 - [GEO voor Wix](https://www.foundable.nl/geo-voor-wix): een Wix-site vindbaar maken voor AI, met inbouw door Foundable.
 - [Werkwijze](https://www.foundable.nl/werkwijze): de GEO-audit in vijf stappen, van aanvraag tot oplevering.
 - [Cases](https://www.foundable.nl/cases): voorbeelden van bedrijven die door AI nu correct begrepen worden, met de klantreviews van salestrainer Klaas Kroezen, Marianne van vakantieverhuur Ory aan Zee, spreker Jochem Uytdehaage en Kim Jansen van Generations at work (alle vier 5,0 op Google).
