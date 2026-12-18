@@ -9,7 +9,7 @@ const base = "https://www.foundable.nl";
    datum, zodat hij nooit in de toekomst ligt. */
 const paginasBijgewerkt: Record<string, string> = {
   "": "2026-12-18",
-  "/werkwijze": "2026-12-07",
+  "/werkwijze": "2026-12-18",
   "/cases": "2026-12-18",
   "/kennis": "2026-12-08",
   "/over": "2026-11-01",

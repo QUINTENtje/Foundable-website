@@ -61,6 +61,29 @@ const vakantieverhuur: DienstPagina = {
         <LI>Alles in elke taal van je site.</LI>
       </UL>
 
+      <H2>Hoe meten we wat klopt?</H2>
+      <P>
+        Onze meting &ldquo;Begrijpt AI je?&rdquo; telt hoeveel antwoorden over
+        je huis kloppen. We stellen ChatGPT, Claude en Gemini ongeveer tien
+        vragen met de naam van je huis, in de talen van je site. Bijvoorbeeld:
+      </P>
+      <UL>
+        <LI>Wat kost een week en wat zit er bij de prijs?</LI>
+        <LI>Voor hoeveel personen is het huis?</LI>
+        <LI>Mag de hond mee?</LI>
+        <LI>Hoe ver is het naar het strand of het bos?</LI>
+      </UL>
+      <P>
+        Elk model krijgt elke vraag drie keer, dus samen zijn het ongeveer 90
+        antwoorden. Elk antwoord leggen we naast het feitenblad dat jij
+        goedkeurt. De eerste keer meten we vooraf, in de audit. Staat alles 90
+        dagen op je site, dan stellen we dezelfde vragen opnieuw.
+      </P>
+      <P>
+        Wat er dan uitkomt, hebben we niet in de hand. AI leest soms nog weken
+        een oude kopie van je site en een gids past niet altijd iets aan.
+      </P>
+
       <H2>Met of zonder inbouw?</H2>
       <P>
         Met inbouw (€1.495 excl. btw) zetten wij alles op je site zodra jij de
@@ -128,7 +151,7 @@ const vakantieverhuur: DienstPagina = {
     {
       vraag: "Beloven jullie meer boekingen?",
       antwoord:
-        "Nee, dat kan niemand beloven. Wat AI zegt en of een gids iets aanpast, hebben we niet in de hand. We beloven ons werk: met inbouw staat elk feit goed op je site, zonder inbouw krijg je alles klaar om te plaatsen. Voor elke gids en elk platform krijg je wat er moet veranderen.",
+        "Nee, dat kan niemand beloven. We beloven ons werk: met inbouw staat elk feit goed op je site, zonder inbouw krijg je alles klaar om te plaatsen. Voor elke gids en elk platform krijg je wat er moet veranderen.",
     },
   ],
   cta: { label: "Start je audit met inbouw", href: "/start?keuze=inbouw" },

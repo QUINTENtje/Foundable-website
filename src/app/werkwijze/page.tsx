@@ -45,7 +45,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 3,
       name: "Na je betaling gaan we aan de slag",
-      text: "Bij de audit betaal je de eerste helft (50%) en gaan wij aan het werk. De audit begint met een nulmeting: twintig vragen die jouw klanten aan AI zouden stellen, plus vijf over jou, zodat je straks ziet wat er verandert. Kies je de losse meting, dan betaal je die in één keer. In allebei de gevallen krijg je de vragen eerst te zien en meten we zodra jij ze hebt goedgekeurd.",
+      text: "Bij de audit betaal je de eerste helft (50%) en gaan wij aan het werk. De audit begint met een nulmeting: twintig vragen die jouw klanten aan AI zouden stellen, plus vijf over jou, zodat je straks ziet wat er verandert. Die meting heet “Vindt AI je?” en telt hoe vaak AI je noemt, maar verhuur je een vakantiehuis, dan meten we met “Begrijpt AI je?” hoeveel antwoorden over je huis kloppen. Kies je de losse meting, dan betaal je die in één keer. In allebei de gevallen krijg je de vragen eerst te zien en meten we zodra jij ze hebt goedgekeurd.",
     },
     {
       "@type": "HowToStep",
@@ -99,7 +99,10 @@ const steps = [
         Bij de audit betaal je de eerste helft (50%) en gaan wij aan het
         werk. De audit begint met een nulmeting: twintig vragen die jouw
         klanten aan AI zouden stellen, plus vijf over jou, zodat je straks
-        ziet wat er verandert. Kies je de losse meting, dan betaal
+        ziet wat er verandert. Die meting heet &ldquo;Vindt AI je?&rdquo; en
+        telt hoe vaak AI je noemt, maar verhuur je een vakantiehuis, dan
+        meten we met &ldquo;Begrijpt AI je?&rdquo; hoeveel antwoorden over je
+        huis kloppen. Kies je de losse meting, dan betaal
         je die in &eacute;&eacute;n keer. In allebei de gevallen krijg je de
         vragen eerst te zien en meten we zodra jij ze hebt goedgekeurd.
       </>
