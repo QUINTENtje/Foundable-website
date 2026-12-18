@@ -547,7 +547,7 @@ const faqJsonLd = {
       name: "Voor wie is dit geschikt?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Ook zzp'ers, kleine adviesbureaus, gespecialiseerde advocaten, architecten en makelaars kunnen bij ons terecht. Heb je een naam in je vak en zijn je opdrachten wat waard? Vinden klanten je via je eigen site? Juist dan telt het of AI je begrijpt, want voor zo'n keuze vragen ze ook AI om advies. Verhuur je een vakantiehuis? Ook gasten vragen AI steeds vaker om advies. Dan wil je dat klopt wat AI over je huis vertelt.",
+        text: "Foundable werkt vooral met gevestigde experts die zichzelf verkopen: trainers, sprekers, auteurs en executive coaches. Ook zzp'ers, kleine adviesbureaus, gespecialiseerde advocaten, architecten en makelaars kunnen bij ons terecht. Heb je een naam in je vak en zijn je opdrachten wat waard? Vinden klanten je via je eigen site? Juist dan telt het of AI je begrijpt, want voor zo'n keuze vragen ze ook AI om advies. Verhuur je een vakantiehuis? Ook gasten vragen AI steeds vaker om advies. Dan wil je dat het klopt wat AI over je huis vertelt.",
       },
     },
     {

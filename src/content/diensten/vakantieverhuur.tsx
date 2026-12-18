@@ -15,7 +15,7 @@ const vakantieverhuur: DienstPagina = {
   naam: "Audit voor vakantiehuizen",
   h1: "Klopt wat ChatGPT over je vakantiehuis vertelt?",
   intro:
-    "Wij zoeken uit wat ChatGPT, Claude en Gemini over je huis vertellen en zetten de feiten zo op je site dat AI ze goed kan lezen. Steeds meer gasten vragen AI om advies voor hun vakantie. De audit kost €1.495 met inbouw en €999 zonder inbouw, excl. btw.",
+    "Volgens de ANWB gebruiken steeds meer Nederlanders AI bij het plannen van hun vakantie. Foundable zoekt uit wat ChatGPT, Claude en Gemini dan over je huis vertellen en zet de feiten zo op je site dat AI ze goed kan lezen. De audit kost €1.495 met inbouw en €999 zonder inbouw, excl. btw.",
   content: (
     <>
       <H2>Waar haalt ChatGPT zijn antwoord vandaan?</H2>
@@ -35,7 +35,7 @@ const vakantieverhuur: DienstPagina = {
         Staat je prijs alleen in je boekingsmodule of op een plaatje, dan kan
         ChatGPT hem vaak niet lezen. Hij noemt dan het bedrag van een gids of
         zegt dat hij je prijs niet kan vinden. Zegt je site op twee plekken
-        iets anders over de hond, dan gaat ChatGPT twijfelen.
+        iets anders over de hond, dan kan ChatGPT gaan twijfelen.
       </P>
 
       <H2>Wat zit er in de audit?</H2>
@@ -49,12 +49,13 @@ const vakantieverhuur: DienstPagina = {
           hond. Jij keurt het goed.
         </LI>
         <LI>
-          Nieuwe teksten en veelgestelde vragen voor je site. Elk feit staat
-          overal hetzelfde.
+          Nieuwe teksten en veelgestelde vragen voor je site. Zo staat elk feit
+          overal op je site hetzelfde.
         </LI>
         <LI>
-          Code die AI leest en je bezoekers niet zien. Daar staan dezelfde
-          feiten in.
+          Code met dezelfde feiten als op je pagina&rsquo;s, in een vorm die AI
+          en Google goed kunnen lezen. Wat AI daarin leest, zien je gasten ook
+          gewoon op je site.
         </LI>
         <LI>Per gids en platform wat er nu staat en wat het moet worden.</LI>
         <LI>Alles in elke taal van je site.</LI>
@@ -63,21 +64,29 @@ const vakantieverhuur: DienstPagina = {
       <H2>Met of zonder inbouw?</H2>
       <P>
         Met inbouw (€1.495 excl. btw) zetten wij alles op je site zodra jij de
-        teksten hebt goedgekeurd. Daarna lopen we elke pagina na. Quinten
-        vraagt de gidsen om een correctie, met jou in de cc. Je advertenties
-        op Booking en Airbnb pas je zelf aan, met onze tekst.
+        teksten hebt goedgekeurd. Daarna lopen we elke pagina na en vragen we
+        de gidsen om een correctie, met jou in de cc. Je advertenties op
+        Booking en Airbnb pas je zelf aan, met onze tekst.
+      </P>
+      <P>
+        Voor de inbouw nodig je ons uit als medewerker in je website. Dit kan
+        bij sites in een gangbaar systeem zoals WordPress, Wix of Squarespace.
+        Draait je site op iets anders, dan kijken we samen wat handig is.
       </P>
       <P>
         Zonder inbouw (€999 excl. btw) krijg je alles klaar om zelf te
         plaatsen of te laten plaatsen.
       </P>
-      <P>Je betaalt één prijs per site, ook als je site meer talen heeft.</P>
+      <P>
+        Je betaalt één prijs per site, ook als er meer huizen op staan of je
+        site meer talen heeft.
+      </P>
 
       <H2>Wie doet het werk?</H2>
       <P>
         <A href="/over">Quinten Orij</A> doet het werk zelf. Op de pagina{" "}
-        <A href="/cases">Cases</A> lees je wat hij deed voor een verhuurder van
-        vakantiewoningen aan de kust.
+        <A href="/cases#ory-aan-zee">Cases</A> lees je wat hij deed voor een
+        verhuurder van vakantiewoningen aan de kust.
       </P>
     </>
   ),
@@ -104,17 +113,17 @@ const vakantieverhuur: DienstPagina = {
     {
       vraag: "Mijn prijs staat al op mijn site. Waarom noemt ChatGPT dan een ander bedrag?",
       antwoord:
-        "ChatGPT leest ook gidsen en kiest zelf welk bedrag hij noemt. Staat je prijs alleen in je boekingsmodule, dan kan hij hem vaak niet lezen. In de audit komt je prijs daarom in gewone tekst en in de code van je site.",
+        "ChatGPT leest ook gidsen en kiest zelf welk bedrag hij noemt. Dat doet hij soms ook als je prijs gewoon op je site staat. In de audit komt je prijs daarom ook in de code van je site. Staat je prijs nu alleen in je boekingsmodule, dan komt er ook een vanafprijs in gewone tekst bij.",
     },
     {
       vraag: "Kan ik de gids niet zelf vragen om het aan te passen?",
       antwoord:
-        "Dat kan zeker. Vaak noemen meer gidsen een prijs, dus in de audit zoeken we ze allemaal op. Ook je eigen site moet je prijs zo noemen dat AI hem goed kan lezen. Met inbouw vraagt Quinten de gidsen om een correctie.",
+        "Dat kan zeker. Vaak noemen meer gidsen een prijs, dus in de audit zoeken we ze allemaal op. Ook je eigen site moet je prijs zo noemen dat AI hem goed kan lezen. Met inbouw vragen wij de gidsen om een correctie.",
     },
     {
       vraag: "Wat kost het?",
       antwoord:
-        "De audit met inbouw kost €1.495 excl. btw. Dan zetten wij alles op je site. Plaats je het liever zelf of laat je het plaatsen, dan is het €999 excl. btw. Je betaalt één prijs per site, ook als je site meer talen heeft.",
+        "De audit met inbouw kost €1.495 excl. btw. Dan zetten wij alles op je site. Plaats je het liever zelf of laat je het plaatsen, dan is het €999 excl. btw. Je betaalt één prijs per site, ook als er meer huizen op staan of je site meer talen heeft.",
     },
     {
       vraag: "Beloven jullie meer boekingen?",

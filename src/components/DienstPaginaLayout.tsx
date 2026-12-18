@@ -126,7 +126,7 @@ export default function DienstPaginaLayout({ pagina }: { pagina: DienstPagina })
       </section>
 
       {/* Op de meetpagina zelf is "Begin met de meting" dubbel. Met eigen
-          prijskaarten zit de meting er niet in, dus dan ook niet. */}
+          prijskaarten valt hij altijd weg. */}
       <Prijzen
         prijzen={pagina.prijzen ?? vastePrijzen}
         metTwijfel={!pagina.prijzen && cta.href !== "/start?keuze=meting"}
