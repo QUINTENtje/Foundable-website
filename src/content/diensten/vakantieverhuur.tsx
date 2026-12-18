@@ -113,7 +113,7 @@ const vakantieverhuur: DienstPagina = {
     {
       vraag: "Mijn prijs staat al op mijn site. Waarom noemt ChatGPT dan een ander bedrag?",
       antwoord:
-        "ChatGPT leest ook gidsen en kiest zelf welk bedrag hij noemt. Dat doet hij soms ook als je prijs gewoon op je site staat. In de audit komt je prijs daarom ook in de code van je site. Staat je prijs nu alleen in je boekingsmodule, dan komt er ook een vanafprijs in gewone tekst bij.",
+        "ChatGPT leest ook gidsen en kiest zelf welk bedrag hij noemt. Dat doet hij soms ook als je prijs gewoon op je site staat. In de audit zoeken we daarom ook uit welke gidsen een ander bedrag noemen. Staat je prijs nu alleen in je boekingsmodule, dan komt er een vanafprijs in gewone tekst bij.",
     },
     {
       vraag: "Kan ik de gids niet zelf vragen om het aan te passen?",
