@@ -11,7 +11,7 @@ const geoBureau: DienstPagina = {
   naam: "GEO-bureau",
   h1: "Een GEO-bureau dat alleen GEO doet",
   intro:
-    "Foundable is een GEO-bureau uit Amsterdam. We zorgen dat ChatGPT, Claude en Gemini je bedrijf begrijpen, zodat ze je kunnen noemen als iemand om advies vraagt. Dat heet GEO, generative engine optimization. Je hoort ook wel AI SEO of AI-vindbaarheid. Een meting kost €295 en de audit €999, eenmalig en zonder abonnement.",
+    "Foundable is een GEO-bureau uit Amsterdam. We maken je bedrijf duidelijk voor ChatGPT, Claude en Gemini, zodat ze je kunnen noemen als iemand om advies vraagt. Dat heet GEO, generative engine optimization. Je hoort ook wel AI SEO of AI-vindbaarheid. Een meting kost €295 en de audit €999, eenmalig en zonder abonnement.",
   content: (
     <>
       <H2>Wat je bij ons krijgt</H2>
@@ -111,7 +111,7 @@ const geoBureau: DienstPagina = {
       <P>
         Een plek in het antwoord van ChatGPT kan niemand garanderen. Dat hangt
         ook af van je reviews, je concurrenten en hoe vaak je online genoemd
-        wordt. We geven AI wel alles wat het nodig heeft om jou te begrijpen.
+        wordt. We maken je site wel duidelijk voor AI.
       </P>
 
       <H2>Hoe kies je een GEO-bureau?</H2>
@@ -134,7 +134,7 @@ const geoBureau: DienstPagina = {
     {
       vraag: "Wat is het verschil tussen een GEO-bureau en een SEO-bureau?",
       antwoord:
-        "Een SEO-bureau werkt aan je plek in Google. Een GEO-bureau zorgt dat AI zoals ChatGPT, Claude en Gemini je begrijpt en kan noemen in zijn antwoord. Er zit overlap in, want AI zoekt ook via zoekmachines. Het doel verschilt wel. Bij SEO wil je dat mensen doorklikken, bij GEO wil je dat AI je noemt.",
+        "Een SEO-bureau werkt aan je plek in Google. Een GEO-bureau werkt eraan dat AI zoals ChatGPT, Claude en Gemini je begrijpt en kan noemen in zijn antwoord. Er zit overlap in, want AI zoekt ook via zoekmachines. Het doel verschilt wel. Bij SEO wil je dat mensen doorklikken, bij GEO wil je dat AI je noemt.",
     },
     {
       vraag: "Waar begin ik: met de meting of met de audit?",
@@ -149,7 +149,7 @@ const geoBureau: DienstPagina = {
     {
       vraag: "Hoe snel is de audit klaar?",
       antwoord:
-        "Binnen 2 weken nadat je de vragen hebt goedgekeurd en de eerste helft hebt betaald. Hoe snel AI je daarna oppikt, verschilt per model en per vak. Daarom beloven we geen datum. Op dag 90 meten we wel opnieuw.",
+        "Binnen 2 weken nadat je de vragen hebt goedgekeurd en de eerste helft hebt betaald. Of en hoe snel AI je daarna oppikt, verschilt per model en per vak. Daarom beloven we geen datum. Op dag 90 meten we wel opnieuw.",
     },
     {
       vraag: "Kan ik een voorbeeld zien?",

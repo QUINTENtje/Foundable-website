@@ -32,9 +32,9 @@ function Hero() {
           </h1>
 
           <p className="mt-6 text-lg sm:text-xl text-text-light max-w-2xl leading-relaxed">
-            ChatGPT, Claude en Gemini bepalen steeds vaker wie klanten
-            bellen. Foundable analyseert jouw website en levert alles wat AI
-            nodig heeft om jou te begrijpen. Geen vage adviezen, maar een
+            ChatGPT, Claude en Gemini bepalen steeds vaker mee wie klanten
+            bellen. Foundable analyseert jouw website en levert alles om hem
+            beter begrijpbaar te maken voor AI. Geen vage adviezen, maar een
             compleet pakket dat klaar is om te plaatsen: de teksten en de
             code zijn al gemaakt.
           </p>
@@ -85,10 +85,10 @@ function Problem() {
               direct een antwoord, zonder door te klikken naar een website.
             </p>
             <p>
-              Je Google-positie zegt niets over hoe zichtbaar je bent in die
-              antwoorden. Want AI werkt anders dan Google. Het zoekt niet naar
-              je website. Het leest hem en beslist op basis daarvan wie
-              het aanbeveelt. Is je website vaag, onvolledig of slecht
+              Je Google-positie zegt niet alles over hoe zichtbaar je bent in die
+              antwoorden. Want AI werkt anders dan Google. Het leest wat het
+              over je vindt, op je eigen site en daarbuiten. Daarna beslist het
+              wie het aanbeveelt. Is je website vaag, onvolledig of slecht
               geschreven? Dan kiest AI gewoon iemand anders.
             </p>
             <p>
@@ -114,9 +114,9 @@ function Problem() {
 function Deliverables() {
   const deliverables = [
     {
-      title: "Nieuwe teksten voor je site die AI begrijpt",
+      title: "Nieuwe teksten voor je site die AI goed kan lezen",
       description:
-        "We analyseren de teksten op jouw website en leveren verbeterde versies die AI wel begrijpt, geschreven in jouw eigen toon. Jij hoeft ze alleen te kopi\u00ebren.",
+        "We analyseren de teksten op jouw website en leveren verbeterde versies die AI beter begrijpt, geschreven in jouw eigen toon. Jij hoeft ze alleen te kopi\u00ebren.",
       icon: (
         <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
@@ -126,7 +126,7 @@ function Deliverables() {
     {
       title: "FAQ voor op je site",
       description:
-        "Twaalf vragen die jouw klanten echt stellen, met de antwoorden erbij. De tekst is woordelijk gelijk aan het codeblok, dus wat je bezoeker leest is wat AI leest.",
+        "Tien tot twaalf vragen die jouw klanten echt stellen, met de antwoorden erbij. De tekst is woordelijk gelijk aan het codeblok, dus wat je bezoeker leest is wat AI leest.",
       icon: (
         <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z" />
@@ -173,7 +173,7 @@ function Deliverables() {
             Een compleet pakket. Geen losse tips.
           </h2>
           <p className="mt-4 text-lg text-text-light">
-            Een complete GEO-audit die ervoor zorgt dat AI jouw website echt begrijpt.
+            Een complete GEO-audit die jouw website beter leesbaar maakt voor AI.
           </p>
         </Reveal>
 
@@ -210,16 +210,17 @@ function Promise() {
           Word gevonden in het AI-tijdperk.
         </p>
         <p className="mt-8 text-lg text-white/70 leading-relaxed max-w-2xl mx-auto">
-          Wij geven AI alles wat het nodig heeft om jou te begrijpen. Hoe
+          Wij maken je site beter begrijpbaar voor AI. Hoe
           prominent je daarna verschijnt, bouw je stap voor stap op, aan
           de hand van onze tips.
         </p>
         <p className="mt-6 text-sm text-white/50 max-w-2xl mx-auto leading-relaxed">
           We garanderen geen aanbevelingen. Hoe prominent je verschijnt in
           ChatGPT hangt ook af van je reviews, concurrentie en hoe vaak je
-          online vermeld wordt. Wat we wel garanderen: na deze audit
-          heeft AI geen excuus meer om jou niet te begrijpen. Geen enkele stap
-          is een garantie, maar samen verschuiven ze de kans duidelijk in jouw
+          online vermeld wordt. Wat we wel beloven: ons
+          werk. Je krijgt alles klaar om te plaatsen. Met inbouw zetten wij
+          het zelf op je site. Geen enkele stap
+          is een garantie, maar samen verschuiven ze de kans in jouw
           voordeel.
         </p>
       </Reveal>
@@ -253,10 +254,10 @@ function Pricing() {
         "Hoe vaak AI je noemt, gemeten over 225 echte antwoorden",
         "Wat AI over je vertelt en of dat klopt",
         "De top 10 namen die AI in jouw vak noemt",
-        "Twintig vragen die jouw klanten stellen plus vijf over jou, eigen vragenlijst kan op aanvraag",
+        "Twintig vragen die jouw klanten zouden stellen plus vijf over jou, eigen vragenlijst kan op aanvraag",
         "Eén A4 met de cijfers en de logische vervolgstap",
       ],
-      note: "Doe je binnen 3 maanden een audit, dan telt de meting volledig als aanbetaling.",
+      note: "Kies je binnen 3 maanden alsnog de audit, dan gaat de €295 van de prijs af.",
       cta: { label: "Vraag de meting aan", href: "/start?keuze=meting" },
       featured: false,
     },
@@ -266,7 +267,7 @@ function Pricing() {
       price: "€999",
       meta: ["Betaling: 50% bij start, 50% bij oplevering", "Doorlooptijd: 2 weken na je akkoord op de vragen en de eerste betaling"],
       items: [
-        "Nieuwe teksten voor je site die AI begrijpt",
+        "Nieuwe teksten voor je site die AI goed kan lezen",
         "FAQ met vragen en antwoorden voor op je site",
         "JSON-LD structured data code",
         "Platformspecifieke implementatiegids",
@@ -313,7 +314,7 @@ function Pricing() {
             Drie manieren om te starten.
           </h2>
           <p className="mt-5 text-lg text-text-light">
-            Vaste prijzen, alles inbegrepen.
+            Vaste prijzen. Wat bij een pakket staat, zit in de prijs.
           </p>
         </div>
 
@@ -407,32 +408,32 @@ function CasesPreview() {
     <section className="py-20 sm:py-28 bg-bg">
       <Reveal className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 className="text-3xl sm:text-4xl font-bold text-navy text-center mb-12">
-          Bedrijven die AI nu begrijpt
+          Bedrijven die we hielpen
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <CaseCard
             name="Jochem Uytdehaage"
             sector="Spreker en trainer over vitaliteit"
-            result="AI kende de schaatser, de spreker nog niet. Zijn site vertelt nu ook in de code wie hij is, welk boek hij schreef en waar hij over spreekt, door ons ingebouwd. Zijn review: een 5,0 op Google."
+            result="AI kende de schaatser, de spreker nog niet. Zijn site vertelt nu ook in de code wie hij is, welk boek hij schreef en waar hij over spreekt, door ons ingebouwd. Zijn review voor ons op Google: 5 sterren."
             href="/cases#jochem-uytdehaage"
           />
           <CaseCard
             name="Klaas Kroezen"
             sector="Salestraining en keynotes"
-            result="Zijn site was al sterk gebouwd. De audit vond wat er nog ontbrak en de belangrijkste punten hebben we samen in &eacute;&eacute;n middag doorgevoerd. Zijn review: een 5,0 op Google."
+            result="Zijn site was al sterk gebouwd. De audit vond wat er nog ontbrak en de belangrijkste punten hebben we samen in &eacute;&eacute;n middag doorgevoerd. Zijn review voor ons op Google: 5 sterren."
             href="/cases#klaas-kroezen"
           />
           <CaseCard
             name="Ory aan Zee"
             sector="Vakantieverhuur"
-            result="Sfeerwoorden vervangen door concrete feiten over de locatie, de prijs en voor wie de woningen geschikt zijn. Haar review: ook een 5,0 op Google."
+            result="Sfeerwoorden vervangen door concrete feiten over de locatie en voor wie de woningen geschikt zijn. Haar review voor ons op Google: ook 5 sterren."
             href="/cases#ory-aan-zee"
           />
           <CaseCard
             name="Bootzeil.nl"
             sector="Maatwerk bootzeilen en dekzeilen"
-            result="Een technische niche met veel jargon. Ze plaatsten de punten uit de audit zelf: hun reviews, de vragen van kopers met antwoord en de prijzen zijn nu leesbaar voor AI."
+            result="Een technische niche met veel jargon. Ze gingen zelf met de audit aan de slag: hun reviews, de vragen van kopers met antwoord en de prijzen zijn nu leesbaar voor AI."
             href="/cases#bootzeil"
           />
         </div>
@@ -459,7 +460,7 @@ const faqJsonLd = {
       name: "Hoe werkt de audit precies?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We analyseren je website grondig: wat AI ziet, wat AI mist en wat AI verkeerd begrijpt. Daarna leveren we een compleet pakket: herschreven teksten, een FAQ voor op je site, JSON-LD-code, een implementatiegids voor jouw platform en een analyse waar buiten je site de grootste winst te halen valt. Jij keurt de vragen en de nieuwe teksten goed. De rest doen wij.",
+        text: "We analyseren je website grondig: wat AI ziet, wat AI mist en wat AI verkeerd begrijpt. Daarna leveren we een compleet pakket: herschreven teksten, een FAQ voor op je site, JSON-LD-code, een implementatiegids voor jouw platform en een analyse waar buiten je site de grootste winst te halen valt. Jij keurt de vragen en de nieuwe teksten goed.",
       },
     },
     {
@@ -467,7 +468,7 @@ const faqJsonLd = {
       name: "Krijg ik alleen advies of doen jullie het ook?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Wij doen het. De nieuwe teksten en de code zijn al gemaakt als je het pakket ontvangt. Het enige wat nog moet gebeuren is plaatsen. Daarvoor krijg je een gids die per punt laat zien waar het in jouw platform moet staan: kopi\u00ebren en plakken, voor jou of je websitebouwer. Je krijgt alles klaar om te plaatsen en je hoeft ons geen inloggegevens te geven. Loop je ergens vast, dan help ik je er per mail doorheen tot alles staat. Heb je geen websitebouwer en zie je op tegen het plaatsen? Dan doen wij het: bij de audit met inbouw zetten wij alles zelf op je site.",
+        text: "Wij maken het. De nieuwe teksten en de code zijn al gemaakt als je het pakket ontvangt. Het enige wat nog moet gebeuren is plaatsen. Daarvoor krijg je een gids die per punt laat zien waar het in jouw platform moet staan: kopi\u00ebren en plakken, voor jou of je websitebouwer. Je krijgt alles klaar om te plaatsen en je hoeft ons geen inloggegevens te geven. Loop je ergens vast, dan help ik je er per mail doorheen tot alles staat. Heb je geen websitebouwer en zie je op tegen het plaatsen? Dan doen wij het: bij de audit met inbouw zetten wij alles zelf op je site.",
       },
     },
     {
@@ -475,7 +476,7 @@ const faqJsonLd = {
       name: "Wat verandert er aan mijn site? Zien mijn bezoekers dat?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Twee dingen. Je bestaande teksten worden aangescherpt waar AI ze nu niet of verkeerd leest, in jouw eigen toon, dus je site blijft gewoon jouw verhaal. Daarnaast komt er een codelaag bij die bezoekers niet zien maar AI wel leest. We bouwen geen verborgen pagina's en gebruiken geen trucs. Daar prikken deze systemen doorheen. Wat AI over je leest is precies wat je bezoekers ook zien.",
+        text: "Twee dingen. Je bestaande teksten worden aangescherpt waar AI ze nu niet of verkeerd leest, in jouw eigen toon, dus je site blijft gewoon jouw verhaal. Daarnaast komt er code bij met dezelfde feiten, in een vorm die AI en Google goed kunnen lezen. We bouwen geen verborgen pagina's en gebruiken geen trucs. Wat AI in die code leest, zien je bezoekers ook gewoon op je site.",
       },
     },
     {
@@ -483,7 +484,7 @@ const faqJsonLd = {
       name: "Wat moet ik zelf doen?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Weinig. Vooraf vertel je welke klant of dienst je het meest wilt aantrekken via AI en kijk je de vragen voor de meting na. Daarna gaan wij aan het werk. De nieuwe teksten krijg je eerst te zien. Na levering is het plaatsen kopi\u00ebren en plakken met de gids erbij. De meeste punten zijn een paar minuten werk. Je websitebouwer kan het ook van je overnemen.",
+        text: "Weinig. Vooraf vertel je welke klant of dienst je het meest wilt aantrekken via AI en kijk je de vragen voor de meting na. Daarna gaan wij aan het werk. De nieuwe teksten krijg je eerst te zien. Na levering is het plaatsen kopi\u00ebren en plakken met de gids erbij. Veel punten zijn een paar minuten werk. Je websitebouwer kan het ook van je overnemen.",
       },
     },
     {
@@ -491,7 +492,7 @@ const faqJsonLd = {
       name: "Hoe meten jullie of het werkt?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Met echte cijfers. Vooraf stellen we AI twintig vragen die jouw klanten zouden kunnen stellen, plus vijf vragen over jou. Elke vraag stellen we drie keer aan ChatGPT, Claude en Gemini, de drie die jouw klanten het meest gebruiken. Dat zijn samen 225 echte antwoorden, waarin we tellen hoe vaak jij genoemd wordt en lezen wat AI over je vertelt. Die meting heet “Vindt AI je?”, maar verhuur je een vakantiehuis, dan begint de audit met een andere meting. Die heet “Begrijpt AI je?” en telt hoeveel antwoorden over je huis kloppen. Op dag 90 meten we opnieuw. Het werk helpt ook in modellen die we niet meten, zoals Perplexity. Hoe snel het gaat verschilt per model.",
+        text: "Met echte cijfers. Vooraf stellen we AI twintig vragen die jouw klanten zouden kunnen stellen, plus vijf vragen over jou. Elke vraag stellen we drie keer aan ChatGPT, Claude en Gemini. Dat zijn samen 225 echte antwoorden, waarin we tellen hoe vaak jij genoemd wordt en lezen wat AI over je vertelt. Die meting heet “Vindt AI je?”, maar verhuur je een vakantiehuis, dan begint de audit met een andere meting. Die heet “Begrijpt AI je?” en telt hoeveel antwoorden over je huis kloppen. Op dag 90 meten we opnieuw. Niet elk model pakt een aanpassing even snel op.",
       },
     },
     {
@@ -499,7 +500,7 @@ const faqJsonLd = {
       name: "Kan ik eerst alleen laten meten waar ik sta?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ja, dat is de meting. We kijken over 225 echte antwoorden hoe vaak AI je noemt en wat AI over je vertelt. Je krijgt één A4 met die cijfers en de top 10 namen die AI in jouw vak noemt. Wij maken de vragen voor jouw vak: twintig die je klanten stellen, plus vijf over jou. Een eigen vragenlijst aanleveren kan op aanvraag. Doe je binnen 3 maanden een audit, dan telt de meting volledig als aanbetaling.",
+        text: "Ja, dat is de meting. We kijken over 225 echte antwoorden hoe vaak AI je noemt en wat AI over je vertelt. Je krijgt één A4 met die cijfers en de top 10 namen die AI in jouw vak noemt. Wij maken de vragen voor jouw vak: twintig die je klanten zouden stellen, plus vijf over jou. Een eigen vragenlijst aanleveren kan op aanvraag. Kies je binnen 3 maanden alsnog de audit, dan gaat de €295 van de prijs af.",
       },
     },
     {
@@ -539,7 +540,7 @@ const faqJsonLd = {
       name: "Garanderen jullie dat ik aanbevolen word door ChatGPT?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nee. Dat doet niemand die eerlijk is. Hoe prominent je verschijnt hangt ook af van externe factoren zoals reviews, concurrentie en vermeldingen. Wat we wel garanderen: we geven AI alles wat het nodig heeft om jou te begrijpen. De rest bouw je stap voor stap op met onze tips.",
+        text: "Nee. Dat doet niemand die eerlijk is. Hoe prominent je verschijnt hangt ook af van externe factoren zoals reviews, concurrentie en vermeldingen. Wat we wel beloven: ons werk. Je krijgt alles klaar om te plaatsen. Met inbouw zetten wij het zelf op je site. Reviews en vermeldingen bouw je daarna stap voor stap op met onze tips.",
       },
     },
     {

@@ -27,7 +27,7 @@ const artikel: KennisArtikel = {
         Stelt iemand een vraag waar actuele informatie voor nodig is, dan
         zoekt ChatGPT op het web en leest het een handvol pagina&rsquo;s. Wat
         het daar aantreft, bepaalt het antwoord van dat moment. Deze route
-        kun je dus wel snel beïnvloeden.
+        kun je dus sneller beïnvloeden.
       </P>
 
       <H2>Wat er gebeurt als ChatGPT zoekt</H2>
@@ -76,14 +76,14 @@ const artikel: KennisArtikel = {
         </LI>
         <LI>
           <strong className="text-navy">Claude en Copilot</strong> werken
-          vergelijkbaar. Claude zoekt via Brave en Copilot via Bing. Ze vullen
+          vergelijkbaar. Claude zoekt onder meer via Brave en Copilot via Bing. Ze vullen
           dat aan met wat het model al weet. Bij allemaal maakt een site die AI
           goed begrijpt meer kans.
         </LI>
       </UL>
 
       <H2>Waar je zelf aan kunt draaien</H2>
-      <P>Vier knoppen, in volgorde van impact:</P>
+      <P>Vier knoppen:</P>
       <UL>
         <LI>
           <strong className="text-navy">Je eigen website.</strong> Zet
@@ -102,8 +102,8 @@ const artikel: KennisArtikel = {
         </LI>
         <LI>
           <strong className="text-navy">Externe bevestiging.</strong>{" "}
-          Onderzoek naar AI-citaties laat zien dat merken ruim zes keer zo
-          vaak via externe bronnen worden aangehaald als via hun eigen
+          Onderzoek van AirOps uit 2025 laat zien dat merken ruim zes keer
+          zo vaak via externe bronnen worden genoemd als via hun eigen
           website. Reviews, branchesites en vermeldingen in artikelen wegen
           dus zwaar. In onze scan van november met vragen over makelaars
           gaven de modellen vaak reviews als reden. Wat een makelaar daarmee
@@ -112,8 +112,9 @@ const artikel: KennisArtikel = {
         </LI>
         <LI>
           <strong className="text-navy">Toegang.</strong> Controleer dat je
-          robots.txt de AI-crawlers niet blokkeert: GPTBot (OpenAI),
-          PerplexityBot, ClaudeBot (Anthropic) en Google-Extended. Wie de
+          robots.txt de AI-crawlers niet blokkeert: OAI-SearchBot en GPTBot
+          (OpenAI), PerplexityBot, Claude-SearchBot en ClaudeBot (Anthropic)
+          en Google-Extended. Wie de
           deur dichthoudt, kan niet geciteerd worden.
         </LI>
       </UL>
@@ -123,7 +124,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Kan ik betalen om aanbevolen te worden door ChatGPT?",
       antwoord:
-        "Nee. Er is geen advertentieplek te koop in het organische antwoord van ChatGPT, Claude of Gemini. Wie je een gegarandeerde plek in AI-antwoorden verkoopt, overdrijft. Wat wel kan: je website en externe vermeldingen zo inrichten dat AI je vanzelf begrijpt en meeneemt.",
+        "Nee. Er is geen advertentieplek te koop in het organische antwoord van ChatGPT, Claude of Gemini. Wie je een gegarandeerde plek in AI-antwoorden verkoopt, overdrijft. Wat wel kan: je website en externe vermeldingen zo inrichten dat AI je makkelijker begrijpt en meeneemt.",
     },
     {
       vraag: "Waarom noemt ChatGPT mijn concurrent wel en mij niet?",

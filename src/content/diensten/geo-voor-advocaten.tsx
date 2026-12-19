@@ -7,7 +7,7 @@ const geoVoorAdvocaten: DienstPagina = {
   geoUitgelegd: true,
   metaTitel: "GEO voor advocaten: genoemd worden door ChatGPT · Foundable",
   description:
-    "Wie een advocaat zoekt, vraagt het ook aan ChatGPT, met een stad en een rechtsgebied erbij. Foundable zorgt dat AI op je site leest welke zaken je doet.",
+    "Wie een advocaat zoekt, vraagt het ook aan ChatGPT, met een stad en een rechtsgebied erbij. Foundable zorgt dat AI op je site kan lezen welke zaken je doet.",
   naam: "GEO voor advocaten",
   h1: "Als advocatenkantoor genoemd worden door ChatGPT",
   intro:

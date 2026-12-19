@@ -24,7 +24,7 @@ const artikel: KennisArtikel = {
         gebeld. Wie er niet in staat, bestaat voor die klant simpelweg niet.
       </P>
       <P>
-        Ook binnen Google zelf verschuift het. Bij bijna de helft van de
+        Ook binnen Google zelf verschuift het. Bij steeds meer
         zoekopdrachten verschijnt inmiddels een AI-samenvatting boven de
         gewone resultaten. Mensen lezen het antwoord en klikken minder vaak
         door. Je Google-positie zegt dus steeds minder over hoe vaak je echt
@@ -68,8 +68,8 @@ const artikel: KennisArtikel = {
         </LI>
         <LI>
           <strong className="text-navy">Concrete feiten.</strong> Prijzen,
-          locatie, doelgroep, cijfers. AI vult ontbrekende feiten niet in;
-          het kiest een bedrijf waar ze wel staan.
+          locatie, doelgroep, cijfers. Ontbreekt een feit, dan vult AI
+          het gat soms zelf in. Dat gaat niet altijd goed.
         </LI>
         <LI>
           <strong className="text-navy">Structuur.</strong> Koppen die de
@@ -106,12 +106,12 @@ const artikel: KennisArtikel = {
     {
       vraag: "Werkt GEO ook voor kleine bedrijven?",
       antwoord:
-        "Juist. AI kijkt vooral naar duidelijkheid en concrete feiten, niet alleen naar naamsbekendheid. Een kleine website die precies vertelt wat het bedrijf doet, voor wie en waar, wint het regelmatig van een grote site vol vage teksten.",
+        "Ja, ook een klein bedrijf kan genoemd worden. AI kijkt niet alleen naar naamsbekendheid. Een kleine website die precies vertelt wat het bedrijf doet, voor wie en waar, kan het winnen van een grote site vol vage teksten.",
     },
     {
       vraag: "Hoe snel zie ik resultaat van GEO?",
       antwoord:
-        "Dat wisselt van weken tot maanden. AI-systemen die live zoeken, zoals Perplexity en ChatGPT met zoekfunctie, zien verbeteringen snel. Systemen die op oudere trainingsdata leunen, lopen achter. Hoe eerder je website op orde is, hoe eerder elk systeem het oppikt.",
+        "Dat wisselt van weken tot maanden. AI-systemen die live zoeken, zoals Perplexity en ChatGPT met zoekfunctie, kunnen verbeteringen snel zien. Systemen die op oudere trainingsdata leunen, lopen achter. Hoe eerder je website op orde is, hoe eerder een systeem het kan oppikken.",
     },
   ],
 };

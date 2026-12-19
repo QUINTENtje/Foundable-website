@@ -40,8 +40,8 @@ const artikel: KennisArtikel = {
         kapot: ik had hem bij Google aangemeld en bij Bing vergeten. Copilot
         haalt zijn informatie uit Bing, dus daar kon ik ook niet genoemd
         worden. Aanmelden bij Bing Webmaster Tools was zo gebeurd en de
-        sitemap werd diezelfde dag opgehaald. Nu staat foundable.nl er
-        gewoon in.
+        sitemap werd diezelfde dag opgehaald. Een paar weken later stond
+        foundable.nl er gewoon in.
       </P>
       <P>
         Daarnaast speelt het geheugen uit de training mee. Elk model is

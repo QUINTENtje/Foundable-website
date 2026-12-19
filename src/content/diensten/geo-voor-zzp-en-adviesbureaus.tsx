@@ -6,7 +6,7 @@ const geoVoorZzpEnAdviesbureaus: DienstPagina = {
   bijgewerkt: "2026-12-07",
   metaTitel: "Als zzp’er of adviesbureau genoemd worden door AI · Foundable",
   description:
-    "Een klant vraagt ChatGPT welk adviesbureau hem kan helpen. Foundable zorgt dat AI op jouw site leest wat je oplost en voor wie, ook als je bureau klein is.",
+    "Een klant vraagt ChatGPT welk adviesbureau hem kan helpen. Foundable zorgt dat AI op jouw site kan lezen wat je oplost en voor wie, ook als je bureau klein is.",
   naam: "GEO voor zzp’ers en adviesbureaus",
   h1: "Als zzp’er of klein adviesbureau genoemd worden door AI",
   intro:
@@ -37,7 +37,7 @@ const geoVoorZzpEnAdviesbureaus: DienstPagina = {
       <P>
         Werk je onder een bedrijfsnaam, dan kent een klant soms alleen jouw
         naam of alleen die van je bedrijf. Staat op je site dat die twee bij
-        elkaar horen, dan weet AI dat het in beide gevallen om jou gaat. Dat
+        elkaar horen, dan kan AI zien dat het in beide gevallen om jou gaat. Dat
         schrijven we voor je site uit, in gewone tekst en in de code eronder.
       </P>
 

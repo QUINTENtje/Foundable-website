@@ -41,7 +41,7 @@ const artikel: KennisArtikel = {
       <H3>2. Ontbrekende feiten</H3>
       <P>
         Geen prijsindicatie, geen plaatsnaam, geen doelgroep. AI vult
-        ontbrekende feiten niet voor je in. Krijgt het de vraag &ldquo;wat
+        ontbrekende feiten niet goed voor je in. Krijgt het de vraag &ldquo;wat
         kost een salestraining?&rdquo;, dan citeert het een site waar een
         bedrag staat. Dat bedrijf wordt genoemd, niet jij.
       </P>
@@ -81,13 +81,13 @@ const artikel: KennisArtikel = {
           tekst van je homepage hardop voor aan iemand die je bedrijf niet
           kent. Alleen de tekst, zonder beelden erbij. Kan die persoon na
           30 seconden zeggen wat je verkoopt, voor wie en waar? Dan kan AI
-          het ook.
+          het waarschijnlijk ook.
         </LI>
         <LI>
           <strong className="text-navy">De directe vraag.</strong> Vraag in
           een nieuw ChatGPT-gesprek: &ldquo;Wat doet [jouw bedrijfsnaam] in
-          [jouw plaats]?&rdquo; Alles wat er niet klopt of ontbreekt in het
-          antwoord, is precies wat je website niet duidelijk maakt.
+          [jouw plaats]?&rdquo; Wat er niet klopt of ontbreekt in het
+          antwoord, is vaak precies wat je website niet duidelijk maakt.
         </LI>
       </UL>
 

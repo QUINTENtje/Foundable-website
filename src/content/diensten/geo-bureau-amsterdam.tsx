@@ -6,11 +6,11 @@ const geoBureauAmsterdam: DienstPagina = {
   bijgewerkt: "2026-12-07",
   metaTitel: "GEO-bureau Amsterdam: zichtbaar in ChatGPT · Foundable",
   description:
-    "Foundable is een GEO-bureau aan het Andreasplein in Amsterdam. We zorgen dat ChatGPT, Claude en Gemini je kunnen noemen, ook bij vragen met een plaatsnaam.",
+    "Foundable is een GEO-bureau aan het Andreasplein in Amsterdam. We maken je bedrijf duidelijk voor ChatGPT, Claude en Gemini, ook bij vragen met een plaatsnaam.",
   naam: "GEO-bureau Amsterdam",
   h1: "GEO-bureau in Amsterdam",
   intro:
-    "Foundable is een GEO-bureau aan het Andreasplein in Amsterdam. We zorgen dat ChatGPT je bedrijf begrijpt en kan noemen wanneer iemand om advies vraagt, ook als die vraag over Amsterdam gaat. Een meting kost €295 en de audit €999, eenmalig en zonder abonnement.",
+    "Foundable is een GEO-bureau aan het Andreasplein in Amsterdam. We maken je bedrijf duidelijk voor ChatGPT, zodat het je kan noemen wanneer iemand om advies vraagt, ook als die vraag over Amsterdam gaat. Een meting kost €295 en de audit €999, eenmalig en zonder abonnement.",
   plaats: "Amsterdam",
   content: (
     <>
