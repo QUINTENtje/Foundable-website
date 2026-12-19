@@ -8,7 +8,6 @@ const vastePrijzen: Prijskaart[] = [
   { naam: "De meting", prijs: "€295", wat: "Hoe vaak AI je noemt: 25 vragen, elk drie keer aan ChatGPT, Claude en Gemini", href: "/start?keuze=meting" },
   { naam: "De audit", prijs: "€999", wat: "Alles klaar om te plaatsen, met een meting vooraf en een nameting na 90 dagen", href: "/start" },
   { naam: "De audit met inbouw", prijs: "€1.495", wat: "De audit, waarbij wij alles zelf op je site zetten", href: "/start?keuze=inbouw" },
-  { naam: "De audit met nazorg", prijs: "€1.750", wat: "De audit, plus bijsturen bij de nameting en na 6 maanden met een nieuwe meting", href: "/start?keuze=nazorg" },
 ];
 
 /* Vaste prijzen op elke dienstpagina. Een prijs is het soort feit dat AI
@@ -23,7 +22,7 @@ function Prijzen({ prijzen, metTwijfel }: { prijzen: Prijskaart[]; metTwijfel: b
         <p className="mt-3 text-center text-text-light">
           Alle prijzen zijn excl. btw en eenmalig, zonder abonnement.
         </p>
-        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div className={`mt-10 grid grid-cols-1 gap-4 ${prijzen.length === 3 ? "md:grid-cols-3" : "sm:grid-cols-2"}`}>
           {prijzen.map((p) => (
             <Link
               key={p.naam}

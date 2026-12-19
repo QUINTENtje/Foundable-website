@@ -28,7 +28,7 @@ export interface DienstPagina {
   intro: string;
   content: ReactNode;
   faq: FaqItem[];
-  /** Eigen prijskaarten in plaats van de vaste vier. Voor een pagina die
+  /** Eigen prijskaarten in plaats van de vaste drie. Voor een pagina die
       niet alle producten aanbiedt, zoals die voor verhuurders. Met eigen
       kaarten valt "Twijfel je? Begin met de meting" altijd weg. */
   prijzen?: Prijskaart[];

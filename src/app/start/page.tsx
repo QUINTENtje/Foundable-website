@@ -78,25 +78,6 @@ const products = {
       },
     ],
   },
-  nazorg: {
-    keuze: "De audit met nazorg",
-    h1: "Start je audit met nazorg",
-    price: "€1.750",
-    steps: [
-      {
-        title: "Je vraagt de audit met nazorg aan",
-        text: "Vul het formulier hieronder in.",
-      },
-      {
-        title: "Wij kijken eerst zelf naar je site",
-        text: "Je krijgt binnen twee werkdagen een persoonlijke mail terug: wat ons opvalt aan je website en de betaallink voor de eerste helft (€875 excl. BTW). Denken we dat de audit je te weinig oplevert, dan zeggen we dat ook gewoon.",
-      },
-      {
-        title: "Na je aanbetaling gaan we aan de slag",
-        text: "Binnen 2 weken nadat je de vragen hebt goedgekeurd, ligt het complete pakket in je mailbox: de nieuwe teksten en de code zijn al gemaakt. Plaatsen is kopiëren en plakken met de gids erbij. De tweede helft betaal je bij oplevering. Als alles 90 dagen op je site staat, meten we opnieuw. Dan lopen we ook je site na en sturen we bij. Na 6 maanden doen we dat nog een keer.",
-      },
-    ],
-  },
 } as const;
 
 export default async function StartPage({
@@ -110,9 +91,7 @@ export default async function StartPage({
       ? products.meting
       : keuze === "inbouw"
         ? products.inbouw
-        : keuze === "nazorg"
-          ? products.nazorg
-          : products.audit;
+        : products.audit;
 
   return (
     <StartContent

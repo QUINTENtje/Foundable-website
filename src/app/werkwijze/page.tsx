@@ -6,7 +6,7 @@ import Reveal from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Zo werkt het · Foundable",
   description:
-    "Kies de meting of de audit, met inbouw of nazorg als je dat wilt. Vul een kort formulier in en binnen twee werkdagen hoor je persoonlijk van ons.",
+    "Kies de meting of de audit, met inbouw als je dat wilt. Vul een kort formulier in en binnen twee werkdagen hoor je persoonlijk van ons.",
   alternates: {
     canonical: "/werkwijze",
   },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://www.foundable.nl/werkwijze",
     title: "Zo werkt het · Foundable",
     description:
-      "Kies de meting of de audit, met inbouw of nazorg als je dat wilt. Vul een kort formulier in en binnen twee werkdagen hoor je persoonlijk van ons.",
+      "Kies de meting of de audit, met inbouw als je dat wilt. Vul een kort formulier in en binnen twee werkdagen hoor je persoonlijk van ons.",
     images: [{ url: "/og.png", width: 1200, height: 630 }],
   },
 };
@@ -33,7 +33,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 1,
       name: "Kies wat bij je past",
-      text: "Je kiest de meting of de audit en vult een kort formulier in. Bij de audit geef je aan of wij alles ook voor je plaatsen of dat we op dag 90 en na 6 maanden terugkomen om bij te sturen. Dat is alles, je kunt vandaag nog beginnen. Weet je nog niet welke bij je past, zet dat er dan bij.",
+      text: "Je kiest de meting of de audit en vult een kort formulier in. Bij de audit geef je aan of wij alles ook voor je plaatsen. Dat is alles, je kunt vandaag nog beginnen. Weet je nog niet welke bij je past, zet dat er dan bij.",
     },
     {
       "@type": "HowToStep",
@@ -57,7 +57,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 5,
       name: "Revisie en vervolg",
-      text: "Je hebt 14 dagen om feedback te geven, wij verwerken dat in twee revisierondes. Op dag 90 meten we opnieuw. Koos je de audit met nazorg? Dan lopen we bij die meting ook je site na en sturen we bij. Na 6 maanden meten we nog een keer en sturen we weer bij.",
+      text: "Je hebt 14 dagen om feedback te geven, wij verwerken dat in twee revisierondes. Op dag 90 meten we opnieuw. Daarna kun je per ronde verder bijsturen, met elke keer een eigen ja.",
     },
   ],
 };
@@ -75,8 +75,7 @@ const steps = [
           de meting of de audit
         </Link>{" "}
         en vult een kort formulier in. Bij de audit geef je aan of wij alles
-        ook voor je plaatsen of dat we op dag 90 en na 6 maanden terugkomen om bij
-        te sturen. Dat is alles, je kunt vandaag nog beginnen. Weet je nog
+        ook voor je plaatsen. Dat is alles, je kunt vandaag nog beginnen. Weet je nog
         niet welke bij je past, zet dat er dan bij.
       </>
     ),
@@ -133,9 +132,8 @@ const steps = [
     text: (
       <>
         Je hebt 14 dagen om feedback te geven, wij verwerken dat in twee
-        revisierondes. Op dag 90 meten we opnieuw. Koos je de audit met nazorg?
-        Dan lopen we bij die meting ook je site na en sturen we bij. Na 6
-        maanden meten we nog een keer en sturen we weer bij.
+        revisierondes. Op dag 90 meten we opnieuw. Daarna kun je per ronde
+        verder bijsturen, met elke keer een eigen ja.
       </>
     ),
   },

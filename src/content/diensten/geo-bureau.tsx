@@ -129,7 +129,7 @@ const geoBureau: DienstPagina = {
     {
       vraag: "Wat kost een GEO-bureau?",
       antwoord:
-        "Bij Foundable kost een meting €295 en de audit €999. De audit met inbouw kost €1.495 en de audit met nazorg €1.750. Alle prijzen zijn excl. btw. Veel bureaus werken met een abonnement per maand. Bij ons betaal je per opdracht.",
+        "Bij Foundable kost een meting €295 en de audit €999. De audit met inbouw kost €1.495. Alle prijzen zijn excl. btw. Veel bureaus werken met een abonnement per maand. Bij ons betaal je per opdracht.",
     },
     {
       vraag: "Wat is het verschil tussen een GEO-bureau en een SEO-bureau?",

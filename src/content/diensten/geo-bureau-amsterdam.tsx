@@ -74,7 +74,7 @@ const geoBureauAmsterdam: DienstPagina = {
     {
       vraag: "Wat kost een GEO-bureau in Amsterdam?",
       antwoord:
-        "Bij Foundable kost een meting €295 en de audit €999. De audit met inbouw kost €1.495 en de audit met nazorg €1.750. In Amsterdam betaal je hetzelfde als in de rest van Nederland. Alle prijzen zijn excl. btw.",
+        "Bij Foundable kost een meting €295 en de audit €999. De audit met inbouw kost €1.495. In Amsterdam betaal je hetzelfde als in de rest van Nederland. Alle prijzen zijn excl. btw.",
     },
   ],
 };

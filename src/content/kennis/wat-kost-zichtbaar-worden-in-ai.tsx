@@ -51,6 +51,8 @@ const artikel: KennisArtikel = {
         dan maandenlang hetzelfde. Een doorlopend traject loont als er elke
         maand echt nieuw werk ligt. Voor de meeste MKB-bedrijven is een
         eenmalig project met af en toe een nieuwe meting de logische vorm.
+        Wil je daarna bijsturen, dan kan dat per ronde, hooguit eens per drie
+        maanden.
       </P>
 
       <H2>Onze prijzen</H2>
@@ -72,11 +74,6 @@ const artikel: KennisArtikel = {
             "De audit met inbouw",
             "€1.495",
             "De audit en wij plaatsen alles ook zelf op je site",
-          ],
-          [
-            "De audit met nazorg",
-            "€1.750",
-            "De audit plus twee bijstuurrondes, bij de nameting en na 6 maanden",
           ],
         ]}
       />
@@ -121,7 +118,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Zit ik daarna vast aan maandelijkse kosten?",
       antwoord:
-        "De audit is eenmalig en er komt geen abonnement achteraan. Wie het wil laten bijhouden kiest vooraf de audit met nazorg van €1.750, met bijstuurrondes bij de nameting op dag 90 en na 6 maanden. Een losse nieuwe meting aanvragen kan later ook altijd.",
+        "De audit is eenmalig en er komt geen abonnement achteraan. Na dag 90 kun je per ronde verder bijsturen, voor €375 excl. BTW per site. We beginnen pas aan een ronde als jij ja zegt. Een losse nieuwe meting aanvragen kan later ook altijd.",
     },
     {
       vraag: "Kan ik klein beginnen?",

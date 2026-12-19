@@ -40,9 +40,9 @@ const faqs: FAQItem[] = [
       "Ja, dat is de meting. We kijken over 225 echte antwoorden hoe vaak AI je noemt en wat AI over je vertelt. Je krijgt één A4 met die cijfers en de top 10 namen die AI in jouw vak noemt. Wij maken de vragen voor jouw vak: twintig die je klanten zouden stellen, plus vijf over jou. Een eigen vragenlijst aanleveren kan op aanvraag. Kies je binnen 3 maanden alsnog de audit, dan gaat de €295 van de prijs af.",
   },
   {
-    question: "Wat is het verschil tussen de audit en de audit met nazorg?",
+    question: "Wat gebeurt er na de nameting op dag 90?",
     answer:
-      "Bij de audit meten we vooraf en op dag 90 opnieuw. Bij de audit met nazorg lopen we bij die nameting ook je site na en werken we de verbeterpunten meteen voor je uit. Na 6 maanden doen we dat nog een keer, met een nieuwe meting. In die eerste maanden wordt duidelijk waar AI je oppakt en waar nog niet. Daar sturen we bij.",
+      "Dan is de audit klaar. Daarna kun je per ronde verder bijsturen, hooguit eens per drie maanden, want AI pakt een aanpassing niet meteen op. Zien we iets wat je verder helpt, dan stellen we een bijstuurronde voor: welke aanpassingen en in welke maand. Een ronde kost €375 excl. BTW per site. We beginnen pas als jij ja zegt. De factuur komt als het werk klaar is.",
   },
   {
     question: "Kunnen jullie het ook op mijn site zetten?",

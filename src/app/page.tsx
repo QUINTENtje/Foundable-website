@@ -274,34 +274,22 @@ function Pricing() {
         "Analyse waar buiten je site de grootste winst te halen valt, met tips hoe je die pakt",
         "Nulmeting vooraf, nameting na 90 dagen",
       ],
-      note: (
-        <>
-          Wij kunnen alles ook zelf op je site plaatsen. Dat is{" "}
-          <Link
-            href="/start?keuze=inbouw"
-            className="text-accent hover:text-accent-hover transition-colors"
-          >
-            de audit met inbouw
-          </Link>
-          : samen &euro;1.495 excl. BTW.
-        </>
-      ),
       cta: { label: "Start je audit", href: "/start" },
       featured: true,
     },
     {
-      name: "De audit met nazorg",
-      tagline: "De audit, plus twee bijstuurrondes",
-      price: "€1.750",
+      name: "De audit met inbouw",
+      tagline: "De audit, waarbij wij alles zelf op je site zetten",
+      price: "€1.495",
       meta: ["Betaling: 50% bij start, 50% bij oplevering"],
       items: [
         "Alles uit de audit",
-        "Bij de nameting ook je site nalopen",
-        "Na 6 maanden nog een ronde, met een nieuwe meting",
-        "Verbeterpunten per ronde meteen uitgewerkt",
+        "Wij plaatsen de teksten, de code, de titels en de omschrijvingen",
+        "De zichtbare teksten krijg je eerst ter goedkeuring",
+        "Als alles staat lopen we het nog een keer na",
       ],
-      note: "In de eerste maanden wordt duidelijk waar AI je oppakt en waar nog niet. Daar sturen we bij.",
-      cta: { label: "Vraag de audit met nazorg aan", href: "/start?keuze=nazorg" },
+      note: "Dit kan bij sites in een gangbaar systeem zoals WordPress, Wix of Squarespace.",
+      cta: { label: "Start je audit met inbouw", href: "/start?keuze=inbouw" },
       featured: false,
     },
   ];
@@ -505,10 +493,10 @@ const faqJsonLd = {
     },
     {
       "@type": "Question",
-      name: "Wat is het verschil tussen de audit en de audit met nazorg?",
+      name: "Wat gebeurt er na de nameting op dag 90?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Bij de audit meten we vooraf en op dag 90 opnieuw. Bij de audit met nazorg lopen we bij die nameting ook je site na en werken we de verbeterpunten meteen voor je uit. Na 6 maanden doen we dat nog een keer, met een nieuwe meting. In die eerste maanden wordt duidelijk waar AI je oppakt en waar nog niet. Daar sturen we bij.",
+        text: "Dan is de audit klaar. Daarna kun je per ronde verder bijsturen, hooguit eens per drie maanden, want AI pakt een aanpassing niet meteen op. Zien we iets wat je verder helpt, dan stellen we een bijstuurronde voor: welke aanpassingen en in welke maand. Een ronde kost €375 excl. BTW per site. We beginnen pas als jij ja zegt. De factuur komt als het werk klaar is.",
       },
     },
     {

@@ -10,7 +10,6 @@ const keuzes = [
   { waarde: "De meting", label: "De meting · €295 excl. BTW" },
   { waarde: "De audit", label: "De audit · €999 excl. BTW" },
   { waarde: "De audit met inbouw", label: "De audit met inbouw · €1.495 excl. BTW" },
-  { waarde: "De audit met nazorg", label: "De audit met nazorg · €1.750 excl. BTW" },
 ] as const;
 
 export default function StartForm({

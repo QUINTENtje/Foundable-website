@@ -77,7 +77,7 @@ const geoVoorMakelaars: DienstPagina = {
     {
       vraag: "Wat kost dit voor een makelaar?",
       antwoord:
-        "De prijzen zijn voor iedereen gelijk. De meting kost €295 en de audit €999. De audit met inbouw kost €1.495 en de audit met nazorg €1.750. Alle prijzen zijn excl. btw.",
+        "De prijzen zijn voor iedereen gelijk. De meting kost €295 en de audit €999. De audit met inbouw kost €1.495. Alle prijzen zijn excl. btw.",
     },
   ],
 };

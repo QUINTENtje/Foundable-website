@@ -49,7 +49,7 @@ export const siteGraph = {
       image: "https://www.foundable.nl/quinten.jpg",
       email: "quinten@foundable.nl",
       telephone: "+31 6 38389591",
-      priceRange: "€295–€1.750 excl. BTW",
+      priceRange: "€295 tot €1.495 excl. BTW",
       areaServed: { "@type": "Country", name: "Nederland" },
       foundingLocation: "Amsterdam, Nederland",
       founder: { "@id": "https://www.foundable.nl/#quinten-orij" },
@@ -111,21 +111,6 @@ export const siteGraph = {
           priceSpecification: {
             "@type": "PriceSpecification",
             price: "1495",
-            priceCurrency: "EUR",
-            valueAddedTaxIncluded: false,
-            description: "Vaste prijs, excl. BTW. Betaling 50/50.",
-          },
-        },
-        {
-          "@type": "Offer",
-          name: "GEO-audit met nazorg",
-          description:
-            "De volledige GEO-audit plus twee bijstuurrondes. Bij de nameting na 90 dagen loopt Foundable ook de site na en werkt de verbeterpunten meteen uit. Na 6 maanden volgt nog een ronde, met een nieuwe meting.",
-          price: "1750",
-          priceCurrency: "EUR",
-          priceSpecification: {
-            "@type": "PriceSpecification",
-            price: "1750",
             priceCurrency: "EUR",
             valueAddedTaxIncluded: false,
             description: "Vaste prijs, excl. BTW. Betaling 50/50.",

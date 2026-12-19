@@ -61,7 +61,7 @@ const aiVermeldingenMeten: DienstPagina = {
       <P>
         De meting is eenmalig, zonder abonnement. We bieden geen maandelijkse
         meting aan. In de audit zitten een meting vooraf en een nameting op
-        dag 90. Bij de audit met nazorg meten we na 6 maanden nog een keer.
+        dag 90.
       </P>
     </>
   ),
