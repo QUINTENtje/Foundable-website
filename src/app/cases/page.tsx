@@ -25,6 +25,8 @@ export const metadata: Metadata = {
 // alle vier woordelijk overgenomen. De laatste node koppelt ze terug aan het
 // organisatieschema uit de root layout. Geen itemReviewed in de reviews zelf:
 // met die koppeling terug ziet Google een richtingconflict (Search Console, 20-12).
+// Bij meer dan één review wil Google een aggregateRating; die is van deze vier
+// (alle vier 5 op Google, zoals ook in llms.txt staat).
 const reviewsJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -116,6 +118,13 @@ const reviewsJsonLd = {
     {
       "@type": "ProfessionalService",
       "@id": "https://www.foundable.nl/#organization",
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "5",
+        bestRating: "5",
+        worstRating: "1",
+        reviewCount: 4,
+      },
       review: [
         { "@id": "https://www.foundable.nl/cases#review-jochem-uytdehaage" },
         { "@id": "https://www.foundable.nl/cases#review-klaas-kroezen" },
