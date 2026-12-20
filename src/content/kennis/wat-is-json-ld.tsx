@@ -8,7 +8,7 @@ const artikel: KennisArtikel = {
     "JSON-LD is een klein blok code dat machines in één keer vertelt wie je bent, wat je doet en waar je zit. Bezoekers zien het niet, zoekmachines lezen het wel.",
   categorie: "Techniek",
   gepubliceerd: "2026-07-07",
-  bijgewerkt: "2026-11-01",
+  bijgewerkt: "2026-12-20",
   leestijdMin: 5,
   intro:
     "JSON-LD is een klein blok code in je website dat machines in één keer vertelt wie je bent, wat je doet, waar je zit en wat het kost. Bezoekers zien er niets van. Zoekmachines lezen het wel, AI-systemen soms ook. Zo hoeven ze minder te gokken wat voor bedrijf je bent.",

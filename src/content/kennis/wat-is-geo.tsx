@@ -8,7 +8,7 @@ const artikel: KennisArtikel = {
     "GEO staat voor Generative Engine Optimization: je website zo inrichten dat AI-systemen zoals ChatGPT, Claude en Gemini je begrijpen en aanbevelen.",
   categorie: "Basis",
   gepubliceerd: "2026-07-07",
-  bijgewerkt: "2026-11-01",
+  bijgewerkt: "2026-12-20",
   leestijdMin: 5,
   intro:
     "GEO staat voor Generative Engine Optimization: je website zo inrichten dat AI-systemen zoals ChatGPT, Perplexity, Claude en Google AI begrijpen wie je bent, wat je doet en voor wie. Het doel is niet hoger in de zoekresultaten komen. Het doel is genoemd worden in het antwoord dat een AI geeft.",

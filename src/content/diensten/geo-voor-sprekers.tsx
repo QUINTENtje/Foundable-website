@@ -3,7 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorSprekers: DienstPagina = {
   slug: "geo-voor-sprekers",
-  bijgewerkt: "2026-12-07",
+  bijgewerkt: "2026-12-20",
   metaTitel: "Als spreker vaker aanbevolen door ChatGPT en AI · Foundable",
   description:
     "Organisatoren vragen ook ChatGPT welke spreker past. Foundable schrijft voor je site waar je over spreekt, zodat AI je bij jouw onderwerp kan noemen.",

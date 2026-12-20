@@ -8,7 +8,7 @@ const artikel: KennisArtikel = {
     "Stel ChatGPT, Claude en Gemini dezelfde vraag en je krijgt drie verschillende rijtjes namen. Hier lees je waarom dat zo is en wat het voor jou betekent.",
   categorie: "Hoe AI werkt",
   gepubliceerd: "2026-08-17",
-  bijgewerkt: "2026-12-07",
+  bijgewerkt: "2026-12-20",
   leestijdMin: 4,
   intro:
     "Stel dezelfde vraag aan ChatGPT, Claude en Gemini en je krijgt drie verschillende rijtjes namen terug. Elk model zoekt namelijk met zijn eigen zoekmachine en op zijn eigen moment. Wie in het ene antwoord bovenaan staat, kan in het andere ontbreken.",

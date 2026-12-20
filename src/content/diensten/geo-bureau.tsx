@@ -3,7 +3,7 @@ import { H2, P, UL, LI, Kader, A } from "@/content/kennis/elements";
 
 const geoBureau: DienstPagina = {
   slug: "geo-bureau",
-  bijgewerkt: "2026-12-07",
+  bijgewerkt: "2026-12-20",
   geoUitgelegd: true,
   metaTitel: "GEO-bureau Nederland: vindbaar in ChatGPT en AI · Foundable",
   description:

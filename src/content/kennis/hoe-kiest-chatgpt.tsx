@@ -8,7 +8,7 @@ const artikel: KennisArtikel = {
     "ChatGPT heeft geen lijst met beste bedrijven. Het stelt elk antwoord opnieuw samen uit trainingsdata en live zoekresultaten. Zo werkt die keuze.",
   categorie: "Hoe AI werkt",
   gepubliceerd: "2026-07-07",
-  bijgewerkt: "2026-12-07",
+  bijgewerkt: "2026-12-20",
   leestijdMin: 6,
   intro:
     "ChatGPT heeft geen lijst met beste bedrijven klaarliggen. Het stelt bij elke vraag opnieuw een antwoord samen uit twee bronnen: wat het model geleerd heeft uit trainingsdata en wat het live op het web vindt. In beide gevallen wint het bedrijf dat het duidelijkst beschreven staat, op de eigen website en daarbuiten.",

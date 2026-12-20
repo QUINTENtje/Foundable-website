@@ -8,7 +8,7 @@ const artikel: KennisArtikel = {
     "Wat kost GEO in Nederland? We zetten meetsoftware, eenmalige projecten, doorlopende trajecten en onze tarieven naast elkaar en leggen de verschillen uit.",
   categorie: "Praktijk",
   gepubliceerd: "2026-09-01",
-  bijgewerkt: "2026-12-07",
+  bijgewerkt: "2026-12-20",
   leestijdMin: 4,
   intro:
     "Een meting die laat zien hoe vaak AI je noemt kost bij ons €295. Een volledige GEO-audit kost €999. Plaatsen wij alles ook zelf op je site, dan is het €1.495. Alle bedragen zijn excl. BTW en eenmalig. In de bredere markt betaal je voor meetsoftware tientjes per maand en voor doorlopende bureautrajecten al snel duizenden euro's. Dit artikel legt uit waar die verschillen vandaan komen.",

@@ -3,7 +3,7 @@ import { H2, P, UL, LI, A } from "@/content/kennis/elements";
 
 const geoVoorAdvocaten: DienstPagina = {
   slug: "geo-voor-advocaten",
-  bijgewerkt: "2026-12-07",
+  bijgewerkt: "2026-12-20",
   geoUitgelegd: true,
   metaTitel: "GEO voor advocaten: genoemd worden door ChatGPT · Foundable",
   description:
