@@ -23,18 +23,14 @@ export const metadata: Metadata = {
 // De Google-reviews van Klaas (14-07-2026), Marianne van Ory aan Zee
 // (22-07-2026), Jochem Uytdehaage (07-09-2026) en Kim Jansen (30-11-2026),
 // alle vier woordelijk overgenomen. De laatste node koppelt ze terug aan het
-// organisatieschema uit de root layout.
+// organisatieschema uit de root layout. Geen itemReviewed in de reviews zelf:
+// met die koppeling terug ziet Google een richtingconflict (Search Console, 20-12).
 const reviewsJsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Review",
       "@id": "https://www.foundable.nl/cases#review-klaas-kroezen",
-      itemReviewed: {
-        "@type": "ProfessionalService",
-        "@id": "https://www.foundable.nl/#organization",
-        name: "Foundable",
-      },
       author: {
         "@type": "Person",
         name: "Klaas Kroezen",
@@ -54,11 +50,6 @@ const reviewsJsonLd = {
     {
       "@type": "Review",
       "@id": "https://www.foundable.nl/cases#review-ory-aan-zee",
-      itemReviewed: {
-        "@type": "ProfessionalService",
-        "@id": "https://www.foundable.nl/#organization",
-        name: "Foundable",
-      },
       author: {
         "@type": "Person",
         name: "Marianne",
@@ -82,11 +73,6 @@ const reviewsJsonLd = {
     {
       "@type": "Review",
       "@id": "https://www.foundable.nl/cases#review-jochem-uytdehaage",
-      itemReviewed: {
-        "@type": "ProfessionalService",
-        "@id": "https://www.foundable.nl/#organization",
-        name: "Foundable",
-      },
       author: {
         "@type": "Person",
         name: "Jochem Uytdehaage",
@@ -106,11 +92,6 @@ const reviewsJsonLd = {
     {
       "@type": "Review",
       "@id": "https://www.foundable.nl/cases#review-kim-jansen",
-      itemReviewed: {
-        "@type": "ProfessionalService",
-        "@id": "https://www.foundable.nl/#organization",
-        name: "Foundable",
-      },
       author: {
         "@type": "Person",
         name: "Kim Jansen",
