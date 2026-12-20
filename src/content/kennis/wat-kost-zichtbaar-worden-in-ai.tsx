@@ -81,9 +81,9 @@ const artikel: KennisArtikel = {
         ]}
       />
       <P>
-        Alle bedragen zijn excl. BTW en eenmalig. De audit betaal je in twee
+        Alle bedragen zijn excl. BTW en eenmalig. Elke audit betaal je in twee
         helften: 50% bij de start en 50% bij de oplevering. Kies je binnen drie
-        maanden na de meting alsnog de audit, dan gaat de €295 van de
+        maanden na de meting alsnog een audit, dan gaat de €295 van de
         prijs af. Hoe dat in vijf stappen gaat, lees je in de{" "}
         <A href="/werkwijze">werkwijze</A>. Wat we bij klanten deden, staat bij
         de <A href="/cases">cases</A>.
