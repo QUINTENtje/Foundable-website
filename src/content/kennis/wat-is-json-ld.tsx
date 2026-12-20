@@ -5,13 +5,13 @@ const artikel: KennisArtikel = {
   slug: "wat-is-json-ld",
   titel: "Wat is JSON-LD en waarom heeft je website het nodig?",
   description:
-    "JSON-LD is een klein blok code dat machines in één keer vertelt wie je bent, wat je doet en waar je zit. Bezoekers zien het niet, AI leest het wel.",
+    "JSON-LD is een klein blok code dat machines in één keer vertelt wie je bent, wat je doet en waar je zit. Bezoekers zien het niet, zoekmachines lezen het wel.",
   categorie: "Techniek",
   gepubliceerd: "2026-07-07",
   bijgewerkt: "2026-11-01",
   leestijdMin: 5,
   intro:
-    "JSON-LD is een klein blok code in je website dat machines in één keer vertelt wie je bent, wat je doet, waar je zit en wat het kost. Bezoekers zien er niets van. Zoekmachines en AI-systemen lezen het wel. Zij hoeven daardoor niet te gokken wat voor bedrijf je bent.",
+    "JSON-LD is een klein blok code in je website dat machines in één keer vertelt wie je bent, wat je doet, waar je zit en wat het kost. Bezoekers zien er niets van. Zoekmachines lezen het wel, AI-systemen soms ook. Zo hoeven ze minder te gokken wat voor bedrijf je bent.",
   content: (
     <>
       <H2>Hoe het eruitziet</H2>
@@ -49,14 +49,14 @@ const artikel: KennisArtikel = {
         Maar een machine moet die feiten uit lopende tekst zien te halen.
         Zit je in Utrecht of had je daar alleen een klant? Is &ldquo;vanaf
         &euro;150&rdquo; per uur of per traject? Zulke dingen leest een
-        machine mis. JSON-LD haalt dat gokwerk weg. De feiten staan er
-        eenduidig, op een vaste plek, in een vorm die machines feilloos
+        machine soms mis. JSON-LD maakt dat gokwerk kleiner. De feiten staan
+        er eenduidig, op een vaste plek, in een vorm die machines makkelijk
         lezen.
       </P>
       <P>
-        Voor Google levert het bovendien rich results op: sterretjes en
+        Voor Google kan het bovendien rich results opleveren:
         bedrijfsinformatie direct in de zoekresultaten. Voor AI-systemen is
-        het de kortste route naar een juist beeld van je bedrijf.
+        het een extra plek waar je feiten eenduidig staan.
       </P>
 
       <H2>Welke schema-types heb je nodig als dienstverlener?</H2>

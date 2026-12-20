@@ -72,8 +72,8 @@ const artikel: KennisArtikel = {
         Ook oude gewoontes werken anders uit. Zoekwoorden herhalen hielp
         vroeger bij Google en werd hooguit genegeerd. In AI-antwoorden werkt
         het averechts: het Princeton-onderzoek naar GEO (KDD 2024) mat er een
-        daling van zichtbaarheid mee van zo&rsquo;n 10%. Wat wel werkt:
-        bronnen noemen, concrete cijfers geven en helder schrijven.
+        daling van zichtbaarheid mee van zo&rsquo;n 10%. Wat in dat onderzoek wel
+        hielp: bronnen noemen, concrete cijfers geven en helder schrijven.
       </P>
 
       <H2>Dus: SEO of GEO?</H2>
@@ -93,7 +93,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Vervangt GEO mijn SEO?",
       antwoord:
-        "Nee. SEO blijft belangrijk zolang mensen googelen. Google AI Overviews bouwt zelfs voort op de gewone rankings. GEO komt erbovenop: het zorgt dat je ook zichtbaar bent waar het antwoord de klik vervangt.",
+        "Nee. SEO blijft belangrijk zolang mensen googelen. Google AI Overviews bouwt zelfs voort op de gewone rankings. GEO komt erbovenop: het helpt je ook zichtbaar te zijn waar het antwoord de klik vervangt.",
     },
     {
       vraag: "Ik sta bovenaan in Google. Ben ik dan ook zichtbaar in ChatGPT?",

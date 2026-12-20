@@ -74,7 +74,7 @@ const aiVermeldingenMeten: DienstPagina = {
     {
       vraag: "Welke AI-modellen meten jullie?",
       antwoord:
-        "ChatGPT, Claude en Gemini. Perplexity en Copilot meten we niet. Wat je na een audit aanpast, helpt ook bij modellen die we niet meten, zoals Perplexity.",
+        "ChatGPT, Claude en Gemini. Perplexity en Copilot meten we niet.",
     },
     {
       vraag: "Kan ik mijn eigen vragen aanleveren?",

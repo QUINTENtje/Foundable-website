@@ -34,7 +34,7 @@ const geoVoorWix: DienstPagina = {
           Een FAQ op je pagina. Gebruik je de FAQ-app van Wix? Dan kijken we
           eerst of die app AI al goed vertelt wat er in je FAQ staat.
         </LI>
-        <LI>Teksten die AI begrijpt, gewoon in de editor van Wix.</LI>
+        <LI>Teksten die AI goed kan lezen, gewoon in de editor van Wix.</LI>
       </UL>
 
       <H2>Zelf plaatsen of door ons</H2>

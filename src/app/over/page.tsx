@@ -71,7 +71,7 @@ export default function OverPage() {
                   Mijn naam is Quinten Orij, oprichter van Foundable. Ik kom uit
                   een echt ondernemersgezin. Starten is bij ons gewoon
                   iets wat je doet. Op mijn 16e schreef ik me in bij de KvK, nu
-                  ben ik 18 en draait Foundable volop.
+                  draait Foundable volop.
                 </p>
                 <p>
                   Het idee ontstond toen mijn moeder vroeg of ze beter vindbaar
@@ -104,7 +104,7 @@ export default function OverPage() {
               te plaatsen: de teksten en de code zijn al gemaakt.
             </p>
             <p>
-              Na onze audit heeft AI geen reden meer om jou niet te begrijpen.
+              Na onze audit is je site voor AI een stuk beter te begrijpen.
             </p>
             <p className="text-navy font-medium">
               Heb je een vraag of loop je ergens vast? E&eacute;n berichtje en

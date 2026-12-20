@@ -57,8 +57,8 @@ const artikel: KennisArtikel = {
 
       <H3>2. Bekijk hun eigen site zoals zij naar de jouwe zouden kijken</H3>
       <P>
-        Tik achter hun domein /llms.txt in. Dat bestand is het visitekaartje
-        van dit vak: een samenvatting van het bedrijf die speciaal voor
+        Tik achter hun domein /llms.txt in. Dat bestand is een
+        samenvatting van het bedrijf die speciaal voor
         AI-modellen is bedoeld. Bekijk daarna de broncode van hun homepage en
         zoek op ld+json, dan zie je of ze structured data gebruiken. Wie het
         vak beheerst past het op de eigen site toe.

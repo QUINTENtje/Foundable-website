@@ -51,7 +51,7 @@ const howToSchema = {
       "@type": "HowToStep",
       position: 4,
       name: "Je ontvangt alles per mail",
-      text: "Zodra je de vragen hebt goedgekeurd en de eerste helft hebt betaald, ligt de meting binnen een week als A4 in je mailbox. De audit ligt er binnen 2 weken als volledig pakket: nieuwe teksten voor je site die AI begrijpt, een FAQ voor op je site, JSON-LD-code, implementatiegids en een analyse waar buiten je site de grootste winst te halen valt. Alles staat klaar om te kopiëren en te plakken, de gids laat per punt zien waar het in jouw platform moet staan. Loop je bij het plaatsen ergens vast, dan help ik je er per mail doorheen tot alles staat. Koos je de audit met inbouw? Dan plaatsen wij alles zelf op je site, zodra jij de zichtbare teksten hebt goedgekeurd. De tweede helft betaal je bij oplevering.",
+      text: "Zodra je de vragen hebt goedgekeurd en hebt betaald, ligt de meting binnen een week als A4 in je mailbox. De audit ligt er binnen 2 weken als volledig pakket: nieuwe teksten voor je site die AI goed kan lezen, een FAQ voor op je site, JSON-LD-code, implementatiegids en een analyse waar buiten je site de grootste winst te halen valt. Alles staat klaar om te kopiëren en te plakken, de gids laat per punt zien waar het in jouw platform moet staan. Loop je bij het plaatsen ergens vast, dan help ik je er per mail doorheen tot alles staat. Koos je de audit met inbouw? Dan plaatsen wij alles zelf op je site, zodra jij de zichtbare teksten hebt goedgekeurd. De tweede helft betaal je bij oplevering.",
     },
     {
       "@type": "HowToStep",
@@ -109,10 +109,10 @@ const steps = [
     title: "Je ontvangt alles per mail",
     text: (
       <>
-        Zodra je de vragen hebt goedgekeurd en de eerste helft hebt betaald,
+        Zodra je de vragen hebt goedgekeurd en hebt betaald,
         ligt de meting binnen een week als A4 in je mailbox. De audit ligt er
         binnen 2 weken als volledig pakket: nieuwe teksten
-        voor je site die AI begrijpt, een FAQ voor op je site, JSON-LD-code,
+        voor je site die AI goed kan lezen, een FAQ voor op je site, JSON-LD-code,
         implementatiegids en een analyse waar buiten je site de grootste
         winst te halen valt. Alles staat
         klaar om te kopi&euml;ren en te plakken, de gids laat per punt zien
@@ -152,7 +152,7 @@ export default function WerkwijzePage() {
             In vijf stappen klaar
           </span>
           <h1 className="mt-6 text-4xl sm:text-5xl font-bold text-navy leading-tight">
-            Wij geven AI alles wat het nodig heeft om jou te begrijpen.
+            Wij maken je site beter begrijpbaar voor AI.
           </h1>
         </div>
       </section>
@@ -184,7 +184,7 @@ export default function WerkwijzePage() {
             Word gevonden in het AI-tijdperk.
           </p>
           <p className="mt-6 text-white/70 leading-relaxed max-w-xl mx-auto">
-            Na de audit heeft AI geen reden meer om jou niet te begrijpen. Hoe
+            Na de audit is je site voor AI een stuk beter te begrijpen. Hoe
             prominent je daarna verschijnt, bouw je stap voor stap op, aan
             de hand van onze tips.
           </p>

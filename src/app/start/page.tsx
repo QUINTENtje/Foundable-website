@@ -36,7 +36,7 @@ const products = {
       },
       {
         title: "Na je betaling gaan we meten",
-        text: "Wij maken de vragen voor jouw vak: twintig die je klanten stellen, plus vijf over jou. Een eigen vragenlijst aanleveren kan op aanvraag. Zodra jij de vragen hebt goedgekeurd, kijken we over 225 echte antwoorden hoe vaak AI je noemt. Binnen een week daarna ligt het A4 als PDF in je mailbox: de cijfers, wat AI over je vertelt en de top 10 namen die AI in jouw vak noemt. Doe je binnen 3 maanden een audit, dan telt de meting volledig als aanbetaling.",
+        text: "Wij maken de vragen voor jouw vak: twintig die je klanten zouden stellen, plus vijf over jou. Een eigen vragenlijst aanleveren kan op aanvraag. Zodra jij de vragen hebt goedgekeurd, kijken we over 225 echte antwoorden hoe vaak AI je noemt. Binnen een week daarna ligt het A4 als PDF in je mailbox: de cijfers, wat AI over je vertelt en de top 10 namen die AI in jouw vak noemt. Kies je binnen 3 maanden alsnog de audit, dan gaat de €295 van de prijs af.",
       },
     ],
   },

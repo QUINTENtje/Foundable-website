@@ -81,10 +81,10 @@ const artikel: KennisArtikel = {
         ]}
       />
       <P>
-        Alle bedragen zijn excl. BTW en eenmalig. Betaling gaat in twee
-        helften: 50% bij de start en 50% bij de oplevering. Doe je binnen drie
-        maanden na de meting een audit, dan telt de meting volledig als
-        aanbetaling. Hoe dat in vijf stappen gaat, lees je in de{" "}
+        Alle bedragen zijn excl. BTW en eenmalig. De audit betaal je in twee
+        helften: 50% bij de start en 50% bij de oplevering. Kies je binnen drie
+        maanden na de meting alsnog de audit, dan gaat de €295 van de
+        prijs af. Hoe dat in vijf stappen gaat, lees je in de{" "}
         <A href="/werkwijze">werkwijze</A>. Wat we bij klanten deden, staat bij
         de <A href="/cases">cases</A>.
       </P>
@@ -104,7 +104,7 @@ const artikel: KennisArtikel = {
         Dat hangt af van waar jouw klanten zoeken. Kiezen mensen jou op
         advies, zoals bij advocaten, trainers en gespecialiseerde
         dienstverleners, dan verschuift die keuze nu het snelst naar AI. Eén
-        klant die via ChatGPT binnenkomt betaalt een audit meestal al terug.
+        klant die via ChatGPT binnenkomt, kan een audit al terugbetalen.
         Twijfel je, begin dan met de meting: voor €295 weet je hoe vaak AI je
         nu noemt en of er iets te winnen valt. Hoe je vervolgens een goed
         bureau uitkiest lees je in{" "}
@@ -126,7 +126,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Kan ik klein beginnen?",
       antwoord:
-        "Ja, met de meting van €295 excl. BTW. Die laat over 225 echte antwoorden zien hoe vaak AI je noemt en wat het over je vertelt. Doe je binnen drie maanden een audit, dan telt de meting volledig als aanbetaling.",
+        "Ja, met de meting van €295 excl. BTW. Die laat over 225 echte antwoorden zien hoe vaak AI je noemt en wat het over je vertelt. Kies je binnen drie maanden alsnog de audit, dan gaat de €295 van de prijs af.",
     },
   ],
 };

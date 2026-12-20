@@ -121,7 +121,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Kwam het nou door AI of door Google?",
       antwoord:
-        "Allebei. De timing wijst het eerst naar Google. De core update en de spamupdate van december 2024 vielen samen met de grootste daling. AI Overviews speelt mee op de langere lijn, omdat Google informatieve vragen nu zelf bovenaan beantwoordt en dat klikken kost aan iedereen die het van dat soort vragen moest hebben.",
+        "Allebei. De timing wijst eerst naar Google. De core update en de spamupdate van december 2024 vielen samen met de grootste daling. AI Overviews speelt mee op de langere lijn, omdat Google informatieve vragen nu zelf bovenaan beantwoordt en dat klikken kost aan iedereen die het van dat soort vragen moest hebben.",
     },
     {
       vraag: "HubSpot zegt zelf dat het een keuze was. Klopt dat?",

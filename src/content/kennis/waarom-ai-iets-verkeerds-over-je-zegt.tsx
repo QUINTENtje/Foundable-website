@@ -63,7 +63,7 @@ const artikel: KennisArtikel = {
         </LI>
         <LI>omschrijvingen bij meer pagina&rsquo;s</LI>
         <LI>
-          een llms.txt: een kort bestand dat AI in één keer vertelt wie hij is
+          een llms.txt: een kort bestand voor AI dat in één keer zegt wie hij is
         </LI>
         <LI>op Wikidata een Nederlandse omschrijving met een link naar zijn site</LI>
       </UL>

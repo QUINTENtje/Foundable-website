@@ -198,7 +198,7 @@ export default function CasesPage() {
         </div>
         <div className="relative mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-5xl font-bold text-navy leading-tight">
-            Bedrijven die AI nu begrijpt.
+            Bedrijven die we hielpen.
           </h1>
           <p className="mt-4 text-lg text-text-light">
             Vier cases. Vier verschillende niches. Steeds dezelfde vraag: wat
@@ -228,8 +228,8 @@ export default function CasesPage() {
                 spreekt en traint hij over energie, vitaliteit en herstel,
                 onder de naam De Uytdhaaging. Wie zijn naam intikt krijgt van
                 AI een keurig antwoord. Maar bedrijven die een spreker over
-                vitaliteit zoeken, kregen hem niet te horen: op die vragen
-                kwam hij in onze meting geen enkele keer voor. AI kende de
+                vitaliteit zoeken, kregen hem zelden te horen: op die vragen
+                kwam hij in onze meting bijna nooit voor. AI kende de
                 schaatser, de spreker nog niet.
               </p>
             </div>
@@ -458,10 +458,9 @@ export default function CasesPage() {
             <div>
               <h3 className="text-lg font-bold text-navy">Resultaat</h3>
               <p className="mt-2 text-text-light leading-relaxed">
-                AI begrijpt nu wie Ory aan Zee is, waar het ligt, wat het kost
-                en voor wie het geschikt is. Alles wat ChatGPT, Claude en
-                Gemini van de site zelf nodig hebben om een aanbeveling te
-                doen, staat er nu.
+                De site vertelt nu wie Ory aan Zee is, waar het ligt en voor wie
+                het geschikt is. Zo kunnen ChatGPT, Claude en
+                Gemini het ook lezen.
               </p>
             </div>
           </div>
@@ -512,9 +511,9 @@ export default function CasesPage() {
               <p className="mt-2 text-text-light leading-relaxed">
                 Bootzeil.nl maakt maatwerk zeilen en dekzeilen voor boten. Een
                 technische niche met veel vakjargon. De website was informatief
-                voor insiders, maar voor AI onbegrijpelijk. Termen als
-                &lsquo;dacron&rsquo; en &lsquo;laminaatzeil&rsquo; zeggen een
-                AI niets als er geen context bij staat.
+                voor insiders, maar voor AI onbegrijpelijk. Hun productnaam
+                &lsquo;SunCooler&rsquo; zegt een AI niets als er geen context
+                bij staat.
               </p>
             </div>
 
@@ -534,11 +533,10 @@ export default function CasesPage() {
               <p className="mt-2 text-text-light leading-relaxed">
                 Bootzeil kon er meteen mee aan de slag. Hun Google-reviews
                 staan nu op de site, de vragen van kopers staan met antwoord
-                op de productpagina&rsquo;s in code die AI als vraag en
-                antwoord leest, de producten hebben een prijs in de codelaag
-                en er is een llms.txt die AI in &eacute;&eacute;n keer
-                vertelt wat er te vinden is. De technische expertise is
-                behouden en AI kan er nu bij.
+                op de productpagina&rsquo;s en in de code, de producten hebben een prijs in de codelaag
+                en er is een llms.txt met een overzicht van
+                wat er te vinden is. De technische expertise is
+                behouden.
               </p>
             </div>
           </div>

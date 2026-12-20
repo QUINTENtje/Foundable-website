@@ -167,7 +167,7 @@ export default function DienstPaginaLayout({ pagina }: { pagina: DienstPagina })
           {!pagina.cta && (
             <p className="mb-6 text-text-light leading-relaxed">
               Bij de GEO-audit maken we nieuwe teksten en code voor je site,
-              zodat ChatGPT, Claude en Gemini je begrijpen en je kunnen noemen.
+              zodat ChatGPT, Claude en Gemini je beter kunnen begrijpen en je kunnen noemen.
               {!pagina.geoUitgelegd &&
                 " GEO staat voor generative engine optimization."}
             </p>

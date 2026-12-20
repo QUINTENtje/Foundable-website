@@ -40,7 +40,7 @@ export default function StartContent({
             <span className="font-semibold text-navy">
               {product.price} excl. BTW
             </span>{" "}
-            &middot; vaste prijs &middot; alles inbegrepen
+            &middot; vaste prijs
           </p>
         </div>
       </section>

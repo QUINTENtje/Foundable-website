@@ -12,32 +12,32 @@ const faqs: FAQItem[] = [
   {
     question: "Hoe werkt de audit precies?",
     answer:
-      "We analyseren je website grondig: wat AI ziet, wat AI mist en wat AI verkeerd begrijpt. Daarna leveren we een compleet pakket: herschreven teksten, een FAQ voor op je site, JSON-LD-code, een implementatiegids voor jouw platform en een analyse waar buiten je site de grootste winst te halen valt. Jij keurt de vragen en de nieuwe teksten goed. De rest doen wij.",
+      "We analyseren je website grondig: wat AI ziet, wat AI mist en wat AI verkeerd begrijpt. Daarna leveren we een compleet pakket: herschreven teksten, een FAQ voor op je site, JSON-LD-code, een implementatiegids voor jouw platform en een analyse waar buiten je site de grootste winst te halen valt. Jij keurt de vragen en de nieuwe teksten goed.",
   },
   {
     question: "Krijg ik alleen advies of doen jullie het ook?",
     answer:
-      "Wij doen het. De nieuwe teksten en de code zijn al gemaakt als je het pakket ontvangt. Het enige wat nog moet gebeuren is plaatsen. Daarvoor krijg je een gids die per punt laat zien waar het in jouw platform moet staan: kopi\u00ebren en plakken, voor jou of je websitebouwer. Je krijgt alles klaar om te plaatsen en je hoeft ons geen inloggegevens te geven. Loop je ergens vast, dan help ik je er per mail doorheen tot alles staat. Heb je geen websitebouwer en zie je op tegen het plaatsen? Dan doen wij het: bij de audit met inbouw zetten wij alles zelf op je site.",
+      "Wij maken het. De nieuwe teksten en de code zijn al gemaakt als je het pakket ontvangt. Het enige wat nog moet gebeuren is plaatsen. Daarvoor krijg je een gids die per punt laat zien waar het in jouw platform moet staan: kopi\u00ebren en plakken, voor jou of je websitebouwer. Je krijgt alles klaar om te plaatsen en je hoeft ons geen inloggegevens te geven. Loop je ergens vast, dan help ik je er per mail doorheen tot alles staat. Heb je geen websitebouwer en zie je op tegen het plaatsen? Dan doen wij het: bij de audit met inbouw zetten wij alles zelf op je site.",
   },
   {
     question: "Wat verandert er aan mijn site? Zien mijn bezoekers dat?",
     answer:
-      "Twee dingen. Je bestaande teksten worden aangescherpt waar AI ze nu niet of verkeerd leest, in jouw eigen toon, dus je site blijft gewoon jouw verhaal. Daarnaast komt er een codelaag bij die bezoekers niet zien maar AI wel leest. We bouwen geen verborgen pagina's en gebruiken geen trucs. Daar prikken deze systemen doorheen. Wat AI over je leest is precies wat je bezoekers ook zien.",
+      "Twee dingen. Je bestaande teksten worden aangescherpt waar AI ze nu niet of verkeerd leest, in jouw eigen toon, dus je site blijft gewoon jouw verhaal. Daarnaast komt er code bij met dezelfde feiten, in een vorm die AI en Google goed kunnen lezen. We bouwen geen verborgen pagina's en gebruiken geen trucs. Wat AI in die code leest, zien je bezoekers ook gewoon op je site.",
   },
   {
     question: "Wat moet ik zelf doen?",
     answer:
-      "Weinig. Vooraf vertel je welke klant of dienst je het meest wilt aantrekken via AI en kijk je de vragen voor de meting na. Daarna gaan wij aan het werk. De nieuwe teksten krijg je eerst te zien. Na levering is het plaatsen kopi\u00ebren en plakken met de gids erbij. De meeste punten zijn een paar minuten werk. Je websitebouwer kan het ook van je overnemen.",
+      "Weinig. Vooraf vertel je welke klant of dienst je het meest wilt aantrekken via AI en kijk je de vragen voor de meting na. Daarna gaan wij aan het werk. De nieuwe teksten krijg je eerst te zien. Na levering is het plaatsen kopi\u00ebren en plakken met de gids erbij. Veel punten zijn een paar minuten werk. Je websitebouwer kan het ook van je overnemen.",
   },
   {
     question: "Hoe meten jullie of het werkt?",
     answer:
-      "Met echte cijfers. Vooraf stellen we AI twintig vragen die jouw klanten zouden kunnen stellen, plus vijf vragen over jou. Elke vraag stellen we drie keer aan ChatGPT, Claude en Gemini, de drie die jouw klanten het meest gebruiken. Dat zijn samen 225 echte antwoorden, waarin we tellen hoe vaak jij genoemd wordt en lezen wat AI over je vertelt. Op dag 90 meten we opnieuw. Het werk helpt ook in systemen die we niet meten, zoals Perplexity. Hoe snel het gaat verschilt per AI-systeem.",
+      "Met echte cijfers. Vooraf stellen we AI twintig vragen die jouw klanten zouden kunnen stellen, plus vijf vragen over jou. Elke vraag stellen we drie keer aan ChatGPT, Claude en Gemini. Dat zijn samen 225 echte antwoorden, waarin we tellen hoe vaak jij genoemd wordt en lezen wat AI over je vertelt. Op dag 90 meten we opnieuw. Niet elk AI-systeem pakt een aanpassing even snel op.",
   },
   {
     question: "Kan ik eerst alleen laten meten waar ik sta?",
     answer:
-      "Ja, dat is de meting. We kijken over 225 echte antwoorden hoe vaak AI je noemt en wat AI over je vertelt. Je krijgt één A4 met die cijfers en de top 10 namen die AI in jouw vak noemt. Wij maken de vragen voor jouw vak: twintig die je klanten stellen, plus vijf over jou. Een eigen vragenlijst aanleveren kan op aanvraag. Doe je binnen 3 maanden een audit, dan telt de meting volledig als aanbetaling.",
+      "Ja, dat is de meting. We kijken over 225 echte antwoorden hoe vaak AI je noemt en wat AI over je vertelt. Je krijgt één A4 met die cijfers en de top 10 namen die AI in jouw vak noemt. Wij maken de vragen voor jouw vak: twintig die je klanten zouden stellen, plus vijf over jou. Een eigen vragenlijst aanleveren kan op aanvraag. Kies je binnen 3 maanden alsnog de audit, dan gaat de €295 van de prijs af.",
   },
   {
     question: "Wat is het verschil tussen de audit en de audit met nazorg?",
@@ -62,7 +62,7 @@ const faqs: FAQItem[] = [
   {
     question: "Garanderen jullie dat ik aanbevolen word door ChatGPT?",
     answer:
-      "Nee. Dat doet niemand die eerlijk is. Hoe prominent je verschijnt hangt ook af van externe factoren zoals reviews, concurrentie en vermeldingen. Wat we wel garanderen: we geven AI alles wat het nodig heeft om jou te begrijpen. De rest bouw je stap voor stap op met onze tips.",
+      "Nee. Dat doet niemand die eerlijk is. Hoe prominent je verschijnt hangt ook af van externe factoren zoals reviews, concurrentie en vermeldingen. Wat we wel beloven: ons werk. Je krijgt alles klaar om te plaatsen. Met inbouw zetten wij het zelf op je site. Reviews en vermeldingen bouw je daarna stap voor stap op met onze tips.",
   },
   {
     question: "Voor wie is dit geschikt?",

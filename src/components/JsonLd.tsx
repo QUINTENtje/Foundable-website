@@ -75,7 +75,7 @@ export const siteGraph = {
           "@type": "Offer",
           name: "De meting",
           description:
-            "Eenmalige AI-zichtbaarheidsmeting over 225 echte antwoorden: hoe vaak AI je noemt, wat AI over je vertelt en de top 10 namen die AI in jouw vak noemt. Foundable maakt de vragen voor het vak: twintig die klanten stellen, plus vijf over het bedrijf zelf. Gemeten op ChatGPT, Claude en Gemini. Een eigen vragenlijst aanleveren kan op aanvraag. Eén A4, geleverd per mail. Telt binnen 3 maanden volledig als aanbetaling op elke audit.",
+            "Eenmalige AI-zichtbaarheidsmeting over 225 echte antwoorden: hoe vaak AI je noemt, wat AI over je vertelt en de top 10 namen die AI in jouw vak noemt. Foundable maakt de vragen voor het vak: twintig die klanten zouden stellen, plus vijf over het bedrijf zelf. Gemeten op ChatGPT, Claude en Gemini. Een eigen vragenlijst aanleveren kan op aanvraag. Eén A4, geleverd per mail. Kies je binnen 3 maanden alsnog een audit, dan gaat de €295 van de prijs af.",
           price: "295",
           priceCurrency: "EUR",
           priceSpecification: {
@@ -90,7 +90,7 @@ export const siteGraph = {
           "@type": "Offer",
           name: "GEO-audit",
           description:
-            "Complete GEO-audit: nieuwe teksten voor de site die AI begrijpt, een FAQ voor op je site, JSON-LD-code, platformspecifieke implementatiegids en een analyse waar buiten de site de grootste winst te halen valt. Inclusief nulmeting vooraf en nameting na 90 dagen.",
+            "Complete GEO-audit: nieuwe teksten voor de site die AI goed kan lezen, een FAQ voor op je site, JSON-LD-code, platformspecifieke implementatiegids en een analyse waar buiten de site de grootste winst te halen valt. Inclusief nulmeting vooraf en nameting na 90 dagen.",
           price: "999",
           priceCurrency: "EUR",
           priceSpecification: {

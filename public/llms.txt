@@ -5,7 +5,7 @@
 ## Wat we doen
 - We analyseren wat AI van je website ziet, mist en verkeerd begrijpt.
 - We leveren een compleet pakket: herschreven teksten, een FAQ voor op je site, JSON-LD structured data en een implementatiegids voor jouw platform.
-- We garanderen geen AI-aanbevelingen. We garanderen wel dat AI alles krijgt wat het nodig heeft om je te begrijpen en te vinden.
+- We garanderen geen AI-aanbevelingen. We beloven wel ons werk: je krijgt alles klaar om te plaatsen. Met inbouw zetten wij het zelf op je site.
 
 ## Belangrijkste pagina's
 - [GEO-bureau](https://www.foundable.nl/geo-bureau): wat Foundable als GEO-bureau doet, voor wie, de vaste prijzen en wat je kunt verwachten.
@@ -20,7 +20,7 @@
 - [GEO voor makelaars](https://www.foundable.nl/geo-voor-makelaars): als makelaar aanbevolen worden door ChatGPT, met je reviews en je eigen site.
 - [GEO voor Wix](https://www.foundable.nl/geo-voor-wix): een Wix-site vindbaar maken voor AI, met inbouw door Foundable.
 - [Werkwijze](https://www.foundable.nl/werkwijze): de GEO-audit in vijf stappen, van aanvraag tot oplevering.
-- [Cases](https://www.foundable.nl/cases): voorbeelden van bedrijven die door AI nu correct begrepen worden, met de klantreviews van salestrainer Klaas Kroezen, Marianne van vakantieverhuur Ory aan Zee, spreker Jochem Uytdehaage en Kim Jansen van Generations at work (alle vier 5,0 op Google).
+- [Cases](https://www.foundable.nl/cases): voorbeelden van bedrijven die we hielpen, met de klantreviews van salestrainer Klaas Kroezen, Marianne van vakantieverhuur Ory aan Zee, spreker Jochem Uytdehaage en Kim Jansen van Generations at work (alle vier 5,0 op Google).
 - [Start je audit](https://www.foundable.nl/start): vraag de audit aan via een kort formulier. Je krijgt persoonlijk antwoord met wat ons opvalt aan je site en de betaallink om te starten.
 - [Over Foundable](https://www.foundable.nl/over): opgericht door Quinten Orij vanuit Amsterdam.
 - [Contact](https://www.foundable.nl/contact): quinten@foundable.nl · +31 6 38389591 · Amsterdam.
