@@ -5,13 +5,13 @@ const artikel: KennisArtikel = {
   slug: "waarom-ai-je-kent-maar-niet-aanraadt",
   titel: "Waarom AI je wel kent maar niet aanraadt",
   description:
-    "Ik vroeg ChatGPT, Claude en Gemini naar 81 Nederlandse experts. Omschreven kende AI er 9 van de 10. Vroeg een klant om hulp, dan noemde het 1 op de 4.",
+    "Ik vroeg ChatGPT, Claude en Gemini naar 77 Nederlandse experts. Omschreven kende AI er 9 van de 10. Vroeg een klant om hulp, dan noemde het 1 op de 4.",
   categorie: "Praktijk",
   gepubliceerd: "2026-10-11",
-  bijgewerkt: "2026-12-07",
+  bijgewerkt: "2026-12-20",
   leestijdMin: 5,
   intro:
-    "Omdat AI vooral de experts aanraadt die het tegenkomt op het moment dat een klant zoekt. Tussen 8 september en 8 oktober 2026 stelde ik ChatGPT, Claude en Gemini 1.089 vragen over 81 Nederlandse experts. Als ik iemand omschreef, wist AI in ruim 9 van de 10 antwoorden wie ik bedoelde. Vroeg ik wie ik moest inhuren voor hun vak, dan stond diezelfde expert in ongeveer een kwart van de antwoorden. Het grootste verschil zat in één ding: of AI tijdens het zoeken de eigen site van de expert tegenkwam.",
+    "Omdat AI vooral de experts aanraadt die het tegenkomt op het moment dat een klant zoekt. Tussen 8 september en 8 oktober 2026 stelde ik ChatGPT, Claude en Gemini 1.062 vragen over 77 Nederlandse experts. Als ik iemand omschreef, wist AI in ruim 9 van de 10 antwoorden wie ik bedoelde. Vroeg ik wie ik moest inhuren voor hun vak, dan stond diezelfde expert in ongeveer een kwart van de antwoorden. Het grootste verschil zat in één ding: of AI tijdens het zoeken de eigen site van de expert tegenkwam.",
   content: (
     <>
       <H2>Wat ik heb gevraagd</H2>
@@ -33,7 +33,7 @@ const artikel: KennisArtikel = {
           { waarde: "9 op 10", label: "Herkend als ik de expert omschreef" },
           { waarde: "1 op 4", label: "Genoemd als een klant om hulp vroeg" },
           {
-            waarde: "23 van 80",
+            waarde: "23 van 77",
             label: "Nooit genoemd als een klant om hulp vroeg",
           },
         ]}
@@ -42,22 +42,22 @@ const artikel: KennisArtikel = {
       <H2>AI weet wie ze zijn</H2>
       <P>
         Eerst het goede nieuws. Als ik een expert omschreef, stond zijn naam in
-        372 van de 402 antwoorden. Deze experts kent AI dus gewoon.
+        363 van de 393 antwoorden. Deze experts kent AI dus gewoon.
       </P>
 
       <H2>Maar als een klant om hulp vraagt</H2>
       <P>
         Daarna stelde ik de vraag die een klant stelt. Toen stond de expert in
-        175 van de 687 antwoorden. Dat is ongeveer een kwart. Per model
+        170 van de 669 antwoorden. Dat is ongeveer een kwart. Per model
         verschilde dat flink:
       </P>
       <UL>
         <LI>Claude noemde de expert in 30 procent van de antwoorden.</LI>
-        <LI>Gemini in 28 procent.</LI>
+        <LI>Gemini in 29 procent.</LI>
         <LI>ChatGPT in 18 procent.</LI>
       </UL>
       <P>
-        Van de 80 experts kwamen er 23 op de vraag van een klant geen enkele
+        Van de 77 experts kwamen er 23 op de vraag van een klant geen enkele
         keer voor. Twintig van hen wist AI wel goed te plaatsen als ik ze
         omschreef. AI kende ze dus prima. Het dacht alleen niet aan ze toen
         iemand om hulp vroeg.
@@ -72,24 +72,24 @@ const artikel: KennisArtikel = {
       <Kader>
         <p className="text-text-light leading-relaxed">
           <strong className="text-navy">Eigen site gevonden:</strong> de expert
-          stond in 84 van de 89 antwoorden.
+          stond in 82 van de 86 antwoorden.
         </p>
         <p className="mt-2 text-text-light leading-relaxed">
           <strong className="text-navy">Eigen site niet gevonden:</strong> de
-          expert stond in 91 van de 598 antwoorden.
+          expert stond in 88 van de 583 antwoorden.
         </p>
       </Kader>
       <P>
         Bij ChatGPT was het verschil het grootst. Dat kwam de eigen site van
-        een expert maar 14 keer tegen in 229 antwoorden. Alle 14 keer noemde
+        een expert maar 14 keer tegen in 223 antwoorden. Alle 14 keer noemde
         het de expert.
       </P>
       <P>
         Je zou kunnen denken dat het andersom werkt: dat AI eerst een naam
         kiest en dan pas de site erbij zoekt. Dat kwam weinig voor. In 13 van
-        de 89 antwoorden zocht het model ook op de naam van de expert. In de
-        andere 76 kwam de site gewoon boven bij het zoeken op de vraag zelf.
-        Daar stond de expert er 71 keer in.
+        de 86 antwoorden zocht het model ook op de naam van de expert. In de
+        andere 73 kwam de site gewoon boven bij het zoeken op de vraag zelf.
+        Daar stond de expert er 69 keer in.
       </P>
       <P>
         Bij de 23 experts die nooit genoemd werden, kwam de eigen site geen
@@ -100,8 +100,8 @@ const artikel: KennisArtikel = {
       <H2>De tweede route: plekken waar klanten al zoeken</H2>
       <P>
         Een expert kan ook genoemd worden zonder dat zijn eigen site voorbijkomt.
-        Dat gebeurde 91 keer. In 47 van die antwoorden stond een sprekersbureau
-        of boekingssite tussen de bronnen. In 21 stond Managementboek ertussen.
+        Dat gebeurde 88 keer. In 44 van die antwoorden stond een sprekersbureau
+        of boekingssite tussen de bronnen. In 18 stond Managementboek ertussen.
         AI neemt namen dus ook over van de sites waar klanten al zoeken. Een
         goed profiel op zo&rsquo;n plek telt mee.
       </P>
@@ -137,12 +137,12 @@ const artikel: KennisArtikel = {
       <UL>
         <LI>Periode: 8 september tot en met 8 oktober 2026.</LI>
         <LI>
-          81 Nederlandse experts: trainers, sprekers, auteurs, coaches en
+          77 Nederlandse experts: trainers, sprekers, auteurs, coaches en
           adviseurs.
         </LI>
         <LI>
-          165 vragen zoals een klant ze stelt en 85 vragen die de expert
-          omschrijven. Samen 1.089 antwoorden.
+          159 vragen zoals een klant ze stelt en 82 vragen die de expert
+          omschrijven. Samen 1.062 antwoorden.
         </LI>
         <LI>
           ChatGPT (GPT-5.4), Claude (Sonnet 4.5) en Gemini (3.1 Flash-Lite),
@@ -170,7 +170,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Waarom noemt ChatGPT mij niet terwijl het mij wel kent?",
       antwoord:
-        "Omdat kennen en aanraden twee verschillende vragen zijn. Op je naam vindt AI je meestal wel. Vraagt een klant om hulp, dan zoekt het op die vraag en neemt het de namen over van de pagina's die het dan vindt. In mijn meting bij 81 Nederlandse experts stond de expert in ongeveer een kwart van die antwoorden. Kwam zijn eigen site bij het zoeken voorbij, dan stond hij er bijna altijd in.",
+        "Omdat kennen en aanraden twee verschillende vragen zijn. Op je naam vindt AI je meestal wel. Vraagt een klant om hulp, dan zoekt het op die vraag en neemt het de namen over van de pagina's die het dan vindt. In mijn meting bij 77 Nederlandse experts stond de expert in ongeveer een kwart van die antwoorden. Kwam zijn eigen site bij het zoeken voorbij, dan stond hij er bijna altijd in.",
     },
     {
       vraag: "Hoe zorg ik dat AI mijn site vindt op de vraag van een klant?",
@@ -180,7 +180,7 @@ const artikel: KennisArtikel = {
     {
       vraag: "Welk model noemde experts het vaakst?",
       antwoord:
-        "In mijn meting Claude, met 30 procent van de antwoorden op de vraag van een klant. Daarna Gemini met 28 procent en ChatGPT met 18 procent. ChatGPT kwam de eigen site van een expert ook het minst vaak tegen. Elke keer dat het wel gebeurde, noemde het de expert.",
+        "In mijn meting Claude, met 30 procent van de antwoorden op de vraag van een klant. Daarna Gemini met 29 procent en ChatGPT met 18 procent. ChatGPT kwam de eigen site van een expert ook het minst vaak tegen. Elke keer dat het wel gebeurde, noemde het de expert.",
     },
   ],
 };
