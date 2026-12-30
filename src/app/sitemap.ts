@@ -8,11 +8,11 @@ const base = "https://www.foundable.nl";
    echte wijziging, dan weet Google dat opnieuw ophalen zin heeft. Een kale
    datum, zodat hij nooit in de toekomst ligt. */
 const paginasBijgewerkt: Record<string, string> = {
-  "": "2026-12-20",
+  "": "2026-12-30",
   "/werkwijze": "2026-12-20",
   "/cases": "2026-12-20",
   "/kennis": "2026-12-20",
-  "/over": "2026-12-20",
+  "/over": "2026-12-30",
   "/start": "2026-12-20",
   "/contact": "2026-11-01",
   "/privacy": "2026-11-01",

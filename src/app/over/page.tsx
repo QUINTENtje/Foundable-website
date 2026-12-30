@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
+import { verschenen } from "@/content/verschenen";
 
 export const metadata: Metadata = {
   title: "Over Foundable · GEO-specialist in Amsterdam",
@@ -90,8 +91,39 @@ export default function OverPage() {
         </div>
       </section>
 
+      {/* Verschenen in */}
+      <section
+        id="verschenen-in"
+        className="py-16 sm:py-20 bg-bg scroll-mt-20"
+      >
+        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl sm:text-3xl font-bold text-navy">
+            Verschenen in
+          </h2>
+          <ul className="mt-6 divide-y divide-border border-y border-border">
+            {verschenen.map((stuk) => (
+              <li key={stuk.link.url} className="py-6">
+                <h3 className="text-lg font-bold text-navy">{stuk.titel}</h3>
+                <p className="mt-1 text-sm text-text-light">{stuk.waar}</p>
+                <p className="mt-3 text-text-light leading-relaxed">
+                  {stuk.samenvatting}
+                </p>
+                <a
+                  href={stuk.link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-block text-sm font-semibold text-navy underline hover:text-accent transition-colors"
+                >
+                  {stuk.link.tekst}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* Over Foundable */}
-      <section className="py-16 sm:py-20 bg-bg">
+      <section className="py-16 sm:py-20 bg-bg-alt">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl sm:text-3xl font-bold text-navy">
             Over Foundable
@@ -115,7 +147,7 @@ export default function OverPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-16 sm:py-24 bg-bg-alt">
+      <section className="py-16 sm:py-24 bg-bg">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 text-center">
           <Link
             href="/werkwijze"

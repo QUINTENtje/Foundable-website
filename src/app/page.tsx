@@ -63,6 +63,17 @@ function Hero() {
             <span className="font-semibold text-navy">&euro;999 excl. BTW</span>.
             Vaste prijs.
           </p>
+
+          <p className="mt-2 text-sm text-text-light">
+            Quinten Orij van Foundable schreef in{" "}
+            <Link
+              href="/over#verschenen-in"
+              className="underline hover:text-accent transition-colors"
+            >
+              ZiPconomy en Meeting Magazine
+            </Link>{" "}
+            over AI-antwoorden.
+          </p>
         </div>
       </div>
     </section>
